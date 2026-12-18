@@ -1,0 +1,262 @@
+{
+  "summary": {
+    "runs": 36,
+    "log_requests": 955,
+    "har_entries": 955,
+    "runs_with_identical_host_sets": 36
+  },
+  "runs": [
+    {
+      "run": "compliant.test/control/2",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/control/1",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/control/0",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/reject/0",
+      "log_requests": 26,
+      "har_entries": 26,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/control/2",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/accept/0",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/reject/1",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/reject/2",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/control/2",
+      "log_requests": 60,
+      "har_entries": 60,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/control/0",
+      "log_requests": 60,
+      "har_entries": 60,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/accept/2",
+      "log_requests": 60,
+      "har_entries": 60,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/accept/0",
+      "log_requests": 61,
+      "har_entries": 61,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/reject/1",
+      "log_requests": 26,
+      "har_entries": 26,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/control/1",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/accept/1",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/control/0",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/accept/0",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/reject/2",
+      "log_requests": 26,
+      "har_entries": 26,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/reject/0",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/accept/0",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/control/2",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/reject/0",
+      "log_requests": 34,
+      "har_entries": 34,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/reject/0",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/accept/1",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/accept/1",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/accept/2",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/reject/1",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/reject/2",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "compliant.test/accept/2",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/accept/2",
+      "log_requests": 36,
+      "har_entries": 36,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "leaky.test/control/0",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "prefcenter.test/control/1",
+      "log_requests": 6,
+      "har_entries": 6,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/reject/1",
+      "log_requests": 34,
+      "har_entries": 34,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/reject/2",
+      "log_requests": 34,
+      "har_entries": 34,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/control/1",
+      "log_requests": 60,
+      "har_entries": 60,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    },
+    {
+      "run": "optout.test/accept/1",
+      "log_requests": 60,
+      "har_entries": 60,
+      "hosts_only_in_log": [],
+      "hosts_only_in_har": []
+    }
+  ]
+}

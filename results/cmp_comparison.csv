@@ -1,0 +1,5 @@
+group,sites_crawled,usable,med_reject_trk,med_control_trk,med_accept_trk,med_reject_cookies,med_accept_cookies,sites_trackers_after_reject,sites_tracking_before_choice,sites_clean_opt_in,sites_reduces,sites_no_effect_or_higher,sites_no_trackers,sites_decision_not_recorded
+OneTrust,33,30,1.25,0.0,9.0,0.0,4.5,16,22,11,8,8,3,3
+Cookiebot,32,30,1.25,0.0,21.25,0.0,16.75,19,20,10,17,2,1,2
+CookieYes (choice banner),23,21,0.0,0.0,20.5,0.0,15.0,7,14,14,7,0,0,2
+CookieYes (US opt-out only),15,11,10.5,1.0,2.0,0.0,0.0,10,11,0,0,10,1,4

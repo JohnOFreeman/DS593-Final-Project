@@ -1,0 +1,7 @@
+.venv/
+playwright.venv/
+__pycache__/
+*.pyc
+results/*/har/
+.venv-audit/
+*.zip

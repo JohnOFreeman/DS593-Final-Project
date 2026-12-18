@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-12-07T19:27:22+00:00",
+  "sites": 50,
+  "arms": [
+    "reject",
+    "accept",
+    "control"
+  ],
+  "repeats": 2,
+  "pre_s": 8,
+  "post_s": 20,
+  "concurrency": 6,
+  "banner_timeout_s": 10,
+  "locale": "en-US",
+  "allow_js_api": true,
+  "headless": true,
+  "jobs_total": 300,
+  "jobs_skipped_resume": 0,
+  "python": "3.12.3",
+  "browser_version": "159.0.8154.6",
+  "wall_clock_s": 1671.1,
+  "finished_utc": "2026-12-07T19:55:13+00:00"
+}

@@ -1,0 +1,5 @@
+name,url
+Cookiebot (mock),http://www.cookiebot.test:8765/
+CookieYes (mock),http://www.cookieyes.test:8765/
+CookieYes leaky (mock),http://www.cookieyesleak.test:8765/
+CookieYes US opt-out (mock),http://www.cookieyesus.test:8765/

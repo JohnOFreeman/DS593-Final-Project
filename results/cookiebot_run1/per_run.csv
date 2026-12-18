@@ -1,0 +1,190 @@
+site,name,arm,rep,status,action_method,consent_verified,cmp,onetrust_banner_visible,banner_visible,duration_s,failed_requests,pre_requests,pre_3p_requests,pre_3p_domains,pre_tracker_requests,pre_tracker_domains,post_requests,post_3p_requests,post_3p_domains,post_tracker_requests,post_tracker_domains,post_cookies_added,post_3p_cookies_added,post_tracker_cookies_added,post_tracker_cookies_present,cookie_expiry_refreshes,post_tracker_domains_list
+siteground.com,siteground.com,accept,1,ok,banner_button,verified,cookiebot,False,True,62.55,1,114,4,1,0,0,71,66,22,38,12,43,26,36,36,0,ads-twitter.com bing.com doubleclick.net facebook.net google.com licdn.com linkedin.com pinterest.com reddit.com redditstatic.com t.co twitter.com
+experian.com,developer.experian.com,accept,0,ok,banner_button,verified,cookiebot,False,True,64.22,4,98,76,14,56,6,14,14,2,11,1,2,0,1,19,0,6sc.co
+bt.dk,bt.dk,control,0,ok,none,verified,cookiebot,False,True,65.97,3,79,53,15,3,1,0,0,0,0,0,0,0,0,2,0,
+siteimprove.com,siteimprove.com,control,1,ok,none,verified,cookiebot,False,True,66.34,4,124,50,21,21,6,1,1,1,0,0,0,0,0,34,0,
+medius.com,medius.com,reject,1,ok,js_api,verified,cookiebot,False,True,68.38,2,165,92,21,13,2,44,42,4,20,1,0,0,0,2,0,6sc.co
+medius.com,medius.com,accept,1,ok,js_api,verified,cookiebot,False,True,69.03,4,175,102,21,17,2,81,78,16,53,11,39,25,36,39,0,6sc.co bing.com clarity.ms doubleclick.net google-analytics.com google.com hotjar.com hotjar.io licdn.com linkedin.com stackadapt.com
+mclaren.com,collectibles.mclaren.com,accept,0,ok,generic_text,verified,cookiebot,False,True,69.17,7,100,83,13,0,0,22,22,7,9,3,16,12,16,17,0,bing.com clarity.ms google-analytics.com
+manh.com,manh.com,accept,0,ok,preference_center_toggles_opened_via_api,verified,cookiebot,False,True,112.11,3,196,143,38,61,14,42,42,14,22,7,7,2,6,48,8,bing.com google-analytics.com google.com hotjar.com hotjar.io linkedin.com zoominfo.com
+hosting.com,hosting.com,accept,0,ok,banner_button,verified,cookiebot,False,True,47.41,3,265,88,7,1,1,79,71,15,27,5,28,6,12,17,0,doubleclick.net facebook.net google.com tiktok.com tiktokw.us
+curriculumassociates.com,curriculumassociates.com,control,0,ok,none,verified,cookiebot,False,True,52.92,1,96,15,6,4,2,0,0,0,0,0,0,0,0,0,0,
+mclaren.com,collectibles.mclaren.com,control,1,ok,none,verified,cookiebot,False,True,49.61,7,105,88,13,0,0,0,0,0,0,0,0,0,0,5,0,
+emburse.com,emburse.com,control,1,ok,none,verified,cookiebot,False,True,49.56,0,132,67,18,15,6,6,6,1,0,0,0,0,0,11,1,
+smith-nephew.com,smith-nephew.com,reject,0,ok,banner_button,verified,cookiebot,False,True,57.34,0,49,33,6,2,1,3,3,2,0,0,0,0,0,1,0,
+ekstrabladet.dk,ekstrabladet.dk,accept,1,ok,banner_button,verified,cookiebot,False,True,53.94,9,71,34,9,0,0,336,334,61,170,21,107,99,99,100,0,adform.net adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net casalemedia.com criteo.com demdex.net doubleclick.net everesttech.net googlesyndication.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com sharethrough.com stackadapt.com tapad.com turn.com yahoo.com
+elementor.com,elementor.com,reject,1,ok,js_api,verified,cookiebot,False,True,52.75,1,161,46,15,17,7,6,5,2,0,0,1,0,0,8,0,
+kantar.com,kantar.com,control,1,ok,none,verified,cookiebot,False,True,35.25,0,64,11,5,0,0,0,0,0,0,0,0,0,0,0,0,
+experian.com,developer.experian.com,control,1,ok,none,verified,cookiebot,False,True,38.81,4,97,74,14,54,6,7,7,1,7,1,0,0,0,18,0,6sc.co
+queue-it.com,queue-it.com,control,1,ok,none,verified,cookiebot,False,True,36.92,0,85,19,6,7,1,24,10,4,5,3,3,0,3,8,0,doubleclick.net google.com googleadservices.com
+ramboll.com,ramboll.com,reject,1,ok,banner_button,verified,cookiebot,False,True,37.03,2,159,17,8,8,2,12,9,2,6,1,0,0,0,8,0,clarity.ms
+senuto.com,senuto.com,reject,1,ok,preference_center,verified,cookiebot,False,True,39.94,0,82,11,5,3,2,3,3,1,0,0,0,0,0,0,0,
+codecanyon.net,codecanyon.net,control,0,ok,none,verified,cookiebot,False,True,38.28,0,52,48,3,0,0,0,0,0,0,0,0,0,0,1,0,
+dr.dk,dr.dk,accept,0,ok,js_api,verified,cookiebot,False,True,41.89,0,130,12,2,0,0,39,20,7,0,0,13,5,6,6,0,
+ekstrabladet.dk,ekstrabladet.dk,control,1,ok,none,verified,cookiebot,False,True,33.11,0,71,34,9,0,0,0,0,0,0,0,0,0,0,1,0,
+kantar.com,kantar.com,control,0,ok,none,verified,cookiebot,False,True,44.12,0,51,10,5,0,0,13,1,1,0,0,0,0,0,0,0,
+hosting.com,hosting.com,reject,1,ok,failed,unknown,unknown,False,False,53.44,3,102,58,4,0,0,81,17,6,1,1,1,0,0,0,0,google.com
+manh.com,manh.com,control,0,ok,none,contradicted,cookiebot,False,True,58.38,4,133,80,26,37,9,40,40,17,9,6,1,0,0,9,0,bing.com facebook.net hotjar.com linkedin.com optimizely.com rlcdn.com
+isg-one.com,isg-one.com,control,1,ok,none,verified,cookiebot,False,True,68.97,2,90,47,19,11,5,1,1,1,0,0,0,0,0,18,0,
+kantar.com,kantar.com,accept,1,ok,banner_button,verified,cookiebot,False,True,57.94,0,64,11,5,0,0,34,34,10,20,6,24,14,19,19,0,doubleclick.net google.com hotjar.com licdn.com linkedin.com stackadapt.com
+envato.com,elements.envato.com,accept,0,ok,js_api,verified,cookiebot,False,True,121.44,2,119,94,8,5,3,94,91,10,57,7,12,1,8,8,0,amplitude.com contentsquare.net doubleclick.net google-analytics.com google.com googleadservices.com googlesyndication.com
+queue-it.com,queue-it.com,reject,0,ok,generic_text,verified,cookiebot,False,True,68.69,0,78,18,6,7,1,63,45,9,7,4,0,0,0,3,0,bing.com doubleclick.net google.com googleadservices.com
+envato.com,elements.envato.com,reject,0,ok,js_api,verified,cookiebot,False,False,94.34,0,116,92,7,4,2,25,22,6,16,2,1,0,0,0,1,google-analytics.com googlesyndication.com
+waystar.com,waystar.com,accept,1,ok,banner_button,verified,cookiebot,False,True,81.11,3,130,128,12,1,1,104,104,32,22,10,51,32,38,44,1,bing.com casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com
+databank.com,databank.com,reject,1,ok,js_api,verified,cookiebot,False,True,152.83,12,99,25,8,4,2,28,7,3,1,1,1,1,1,1,0,doubleclick.net
+stryker.com,careers.stryker.com,reject,0,ok,js_api,verified,cookiebot,False,True,132.08,0,198,184,17,36,6,79,79,11,4,2,2,2,2,13,0,facebook.net linkedin.com
+manh.com,manh.com,reject,0,ok,banner_button,verified,cookiebot,False,True,79.69,2,211,158,38,67,15,9,9,7,4,4,1,0,1,37,0,google-analytics.com hotjar.io linkedin.com zoominfo.com
+vub.be,vub.be,accept,0,ok,banner_button,verified,cookiebot,False,True,37.89,1,44,12,4,0,0,70,68,13,53,10,25,14,23,23,0,doubleclick.net facebook.net google.com licdn.com linkedin.com sc-static.net snapchat.com tapad.com tiktok.com tiktokw.us
+envato.com,elements.envato.com,accept,1,ok,preference_center_opened_via_api,verified,cookiebot,False,False,68.47,1,133,108,8,18,3,62,61,9,32,6,12,1,8,8,0,amplitude.com contentsquare.net doubleclick.net google-analytics.com google.com googleadservices.com
+emburse.com,emburse.com,accept,0,ok,banner_button,verified,cookiebot,False,True,45.28,1,131,66,18,15,6,37,37,10,14,4,4,1,4,15,2,bing.com doubleclick.net google.com reddit.com
+hosting.com,hosting.com,accept,1,ok,banner_button,verified,cookiebot,False,True,45.22,3,266,89,8,1,1,77,69,15,27,5,27,6,12,17,0,doubleclick.net facebook.net google.com tiktok.com tiktokw.us
+codecanyon.net,codecanyon.net,reject,0,ok,generic_text,verified,cookiebot,False,True,43.95,0,52,48,3,0,0,2,2,1,0,0,0,0,0,1,0,
+stryker.com,careers.stryker.com,control,0,ok,none,verified,cookiebot,False,True,42.2,0,259,245,20,39,6,15,15,4,0,0,1,0,0,23,0,
+experian.com,developer.experian.com,reject,1,ok,banner_button,verified,cookiebot,False,True,34.14,4,97,74,14,54,6,11,11,2,8,1,2,0,1,12,0,6sc.co
+betterworks.com,betterworks.com,reject,1,ok,banner_button,verified,cookiebot,False,True,34.0,2,71,24,9,0,0,3,3,1,0,0,0,0,0,3,0,
+shift-technology.com,shift-technology.com,control,1,ok,none,verified,cookiebot,False,True,31.83,0,74,27,6,0,0,1,1,1,0,0,0,0,0,4,0,
+shift-technology.com,shift-technology.com,control,0,ok,none,verified,cookiebot,False,True,33.72,0,74,27,6,0,0,1,1,1,0,0,0,0,0,4,0,
+waystar.com,waystar.com,accept,0,ok,banner_button,verified,cookiebot,False,True,38.05,7,127,125,12,1,1,127,127,32,23,10,56,34,40,46,1,bing.com casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com
+toggl.com,toggl.com,reject,0,ok,banner_button,verified,cookiebot,False,True,32.25,0,60,41,5,1,1,28,28,15,17,9,27,24,25,25,0,casalemedia.com googlesyndication.com licdn.com linkedin.com pubmatic.com reddit.com redditstatic.com rlcdn.com rubiconproject.com
+moodys.com,events.moodys.com,control,1,ok,none,verified,cookiebot,False,True,39.19,1,110,106,20,8,3,2,2,2,1,1,0,0,0,7,0,google-analytics.com
+manh.com,manh.com,accept,1,ok,banner_button,verified,cookiebot,False,True,42.2,3,210,157,39,68,16,18,18,11,13,6,1,0,1,49,9,bing.com facebook.com google-analytics.com hotjar.io linkedin.com zoominfo.com
+siteground.com,siteground.com,reject,0,ok,banner_button,verified,cookiebot,False,True,36.11,0,114,4,1,0,0,2,2,1,0,0,0,0,0,0,0,
+dr.dk,dr.dk,accept,1,ok,js_api,verified,cookiebot,False,True,42.36,0,131,12,2,0,0,40,21,7,0,0,13,5,6,6,0,
+curriculumassociates.com,curriculumassociates.com,reject,1,ok,banner_button,verified,cookiebot,False,True,37.23,1,96,15,6,4,2,14,14,4,9,2,10,8,10,10,0,bing.com clarity.ms
+ramboll.com,ramboll.com,accept,1,ok,banner_button,verified,cookiebot,False,True,32.56,2,159,17,8,8,2,89,82,19,38,8,38,15,23,33,1,bing.com clarity.ms doubleclick.net facebook.net google.com googleadservices.com licdn.com linkedin.com
+codecanyon.net,codecanyon.net,control,1,ok,none,verified,cookiebot,False,True,30.59,0,52,48,3,0,0,0,0,0,0,0,0,0,0,1,0,
+queue-it.com,queue-it.com,control,0,ok,none,verified,cookiebot,False,True,30.58,0,129,19,6,8,1,14,0,0,0,0,0,0,0,5,0,
+betterworks.com,betterworks.com,accept,0,ok,banner_button,verified,cookiebot,False,True,32.09,4,72,25,9,0,0,68,68,23,36,7,31,18,26,29,0,6sc.co adnxs.com bing.com doubleclick.net google.com licdn.com linkedin.com
+curriculumassociates.com,curriculumassociates.com,accept,1,ok,banner_button,verified,cookiebot,False,True,34.89,2,96,15,6,4,2,63,63,15,52,10,43,25,34,34,0,6sc.co adnxs.com bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com stackadapt.com
+elementor.com,elementor.com,accept,0,ok,generic_text,verified,cookiebot,False,True,41.03,1,163,48,15,19,7,5,4,2,1,1,1,0,0,15,0,bing.com
+moodys.com,events.moodys.com,control,0,ok,none,verified,cookiebot,False,True,34.34,1,109,105,20,8,3,2,2,2,1,1,0,0,0,7,0,google-analytics.com
+bunny.net,bunny.net,accept,1,ok,banner_button,verified,cookiebot,False,True,32.77,1,142,26,5,1,1,23,17,6,3,2,6,1,3,3,0,doubleclick.net mixpanel.com
+kantar.com,kantar.com,reject,0,ok,banner_button,verified,cookiebot,False,True,32.06,0,64,11,5,0,0,3,3,1,0,0,0,0,0,0,0,
+shift-technology.com,shift-technology.com,reject,1,ok,banner_button,verified,cookiebot,False,True,30.59,0,73,26,6,0,0,4,4,2,0,0,0,0,0,4,0,
+emburse.com,emburse.com,reject,0,ok,banner_button,verified,cookiebot,False,True,34.8,0,132,67,18,15,6,11,11,4,1,1,0,0,0,7,1,bing.com
+siteimprove.com,siteimprove.com,accept,0,ok,banner_button,verified,cookiebot,False,True,35.14,4,124,50,21,21,6,76,76,22,48,6,19,3,5,38,0,6sc.co adnxs.com bing.com doubleclick.net facebook.net linkedin.com
+moodys.com,events.moodys.com,accept,0,ok,banner_button,verified,cookiebot,False,True,35.31,1,110,106,20,8,3,19,19,12,8,5,12,2,7,14,0,demdex.net doubleclick.net everesttech.net google-analytics.com linkedin.com
+toggl.com,toggl.com,reject,1,ok,banner_button,verified,cookiebot,False,True,32.58,0,60,41,5,1,1,28,28,15,17,9,27,24,25,25,0,casalemedia.com googlesyndication.com licdn.com linkedin.com pubmatic.com reddit.com redditstatic.com rlcdn.com rubiconproject.com
+moodys.com,events.moodys.com,reject,0,ok,banner_button,verified,cookiebot,False,True,36.33,1,111,107,20,8,3,9,9,7,2,2,0,0,0,7,0,google-analytics.com linkedin.com
+betterworks.com,betterworks.com,control,1,ok,none,verified,cookiebot,False,True,31.41,2,72,25,9,0,0,0,0,0,0,0,0,0,0,3,0,
+whitepress.com,whitepress.com,control,1,ok,none,verified,cookiebot,False,True,30.86,0,49,6,2,0,0,0,0,0,0,0,0,0,0,0,0,
+waystar.com,waystar.com,reject,1,ok,generic_text,verified,cookiebot,False,True,38.72,1,146,144,12,1,1,34,34,8,6,3,0,0,0,5,0,bing.com google-analytics.com googlesyndication.com
+moodys.com,events.moodys.com,accept,1,ok,banner_button,verified,cookiebot,False,True,36.01,1,110,106,20,8,3,19,19,12,8,5,12,2,7,14,0,demdex.net doubleclick.net everesttech.net google-analytics.com linkedin.com
+elementor.com,elementor.com,control,0,ok,none,verified,cookiebot,False,True,40.45,1,163,48,15,19,7,0,0,0,0,0,0,0,0,15,0,
+vub.be,vub.be,reject,1,ok,banner_button,verified,cookiebot,False,True,37.53,0,44,12,4,0,0,5,4,2,0,0,0,0,0,0,0,
+emburse.com,emburse.com,reject,1,ok,banner_button,verified,cookiebot,False,True,39.67,0,131,66,18,15,6,13,13,4,1,1,0,0,0,7,1,bing.com
+ramboll.com,ramboll.com,control,0,ok,none,verified,cookiebot,False,True,32.27,2,159,17,8,8,2,7,4,1,4,1,0,0,0,10,0,clarity.ms
+isg-one.com,isg-one.com,accept,0,ok,banner_button,verified,cookiebot,False,True,33.97,8,96,47,19,11,5,32,31,16,9,6,11,6,9,27,0,adsrvr.org doubleclick.net google.com hotjar.com linkedin.com zoominfo.com
+dr.dk,dr.dk,reject,1,ok,js_api,verified,cookiebot,False,True,37.42,0,131,12,2,0,0,27,8,3,0,0,1,0,1,1,0,
+curriculumassociates.com,curriculumassociates.com,accept,0,ok,banner_button,verified,cookiebot,False,True,34.11,2,96,15,6,4,2,62,62,15,51,10,43,25,34,34,0,6sc.co adnxs.com bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com stackadapt.com
+manh.com,manh.com,control,1,ok,none,contradicted,cookiebot,False,True,41.89,2,210,157,40,65,16,2,2,2,1,1,0,0,0,49,0,zoominfo.com
+stryker.com,careers.stryker.com,accept,0,ok,banner_button,verified,cookiebot,False,True,41.94,0,256,242,20,39,6,22,22,7,1,1,2,1,1,23,0,linkedin.com
+medius.com,medius.com,control,1,ok,none,verified,cookiebot,False,False,70.73,2,121,54,19,1,1,37,32,7,11,2,3,1,1,3,0,6sc.co google-analytics.com
+strava.com,strava.com,reject,1,ok,js_api,verified,cookiebot,False,True,96.7,0,78,27,10,6,2,7,6,4,1,1,0,0,0,1,0,googlesyndication.com
+databank.com,databank.com,accept,0,ok,js_api,verified,cookiebot,False,True,107.69,11,76,26,8,4,2,52,38,14,17,5,30,16,21,25,0,bing.com hotjar.com hotjar.io licdn.com linkedin.com
+emburse.com,emburse.com,accept,1,ok,generic_text,verified,cookiebot,False,True,95.88,1,106,42,16,13,6,59,58,13,17,4,8,4,7,15,1,bing.com doubleclick.net google.com reddit.com
+moodys.com,events.moodys.com,reject,1,ok,banner_button,verified,cookiebot,False,True,66.66,1,106,102,20,8,3,8,8,6,2,2,0,0,0,7,0,google-analytics.com linkedin.com
+hosting.com,hosting.com,control,0,ok,none,verified,cookiebot,False,True,44.86,3,265,88,7,1,1,2,2,1,0,0,0,0,0,5,0,
+dr.dk,dr.dk,control,1,ok,none,verified,cookiebot,False,True,45.66,0,132,12,2,0,0,0,0,0,0,0,0,0,0,0,0,
+isg-one.com,isg-one.com,accept,1,ok,banner_button,verified,cookiebot,False,True,42.58,9,99,48,19,11,5,31,31,16,9,6,11,6,9,27,0,adsrvr.org doubleclick.net google.com hotjar.com linkedin.com zoominfo.com
+ekstrabladet.dk,ekstrabladet.dk,accept,0,ok,preference_center_toggles_opened_via_api,verified,cookiebot,False,True,170.2,46,73,36,9,0,0,728,725,94,391,26,163,155,155,156,0,3lift.com adform.net adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net contextweb.com criteo.com crwdcntrl.net demdex.net doubleclick.net everesttech.net googlesyndication.com linkedin.com media.net openx.net outbrain.com pubmatic.com rlcdn.com rubiconproject.com sharethrough.com smartadserver.com stackadapt.com tapad.com yahoo.com
+senuto.com,senuto.com,control,1,ok,none,verified,cookiebot,False,True,33.12,0,82,11,5,3,2,0,0,0,0,0,0,0,0,0,0,
+betterworks.com,betterworks.com,reject,0,ok,banner_button,verified,cookiebot,False,True,33.03,1,75,26,10,0,0,3,3,1,0,0,0,0,0,3,0,
+siteimprove.com,siteimprove.com,control,0,ok,none,verified,cookiebot,False,True,36.16,5,124,50,21,21,6,1,1,1,0,0,0,0,0,34,0,
+mclaren.com,collectibles.mclaren.com,accept,1,ok,banner_button,verified,cookiebot,False,True,38.59,7,102,85,12,0,0,18,18,8,8,3,15,11,15,17,0,bing.com clarity.ms google-analytics.com
+hosting.com,hosting.com,control,1,ok,none,verified,cookiebot,False,True,38.61,4,266,89,7,1,1,4,4,2,0,0,1,0,0,5,0,
+siteground.com,siteground.com,accept,0,ok,banner_button,verified,cookiebot,False,True,38.44,1,114,4,1,0,0,79,74,22,38,12,43,26,36,36,0,ads-twitter.com bing.com doubleclick.net facebook.net google.com licdn.com linkedin.com pinterest.com reddit.com redditstatic.com t.co twitter.com
+whitepress.com,whitepress.com,control,0,ok,none,verified,cookiebot,False,True,36.78,0,49,6,2,0,0,0,0,0,0,0,0,0,0,0,0,
+shift-technology.com,shift-technology.com,reject,0,ok,banner_button,verified,cookiebot,False,True,37.44,2,75,29,6,0,0,4,4,2,0,0,0,0,0,4,0,
+databank.com,databank.com,control,1,ok,none,verified,cookiebot,False,True,37.48,0,76,26,8,4,2,4,0,0,0,0,0,0,0,4,0,
+curriculumassociates.com,curriculumassociates.com,control,1,ok,none,verified,cookiebot,False,True,46.14,1,97,16,6,4,2,0,0,0,0,0,0,0,0,0,0,
+codecanyon.net,codecanyon.net,accept,0,ok,banner_button,verified,cookiebot,False,True,43.77,0,52,48,3,0,0,35,35,6,10,3,5,1,4,5,0,bing.com doubleclick.net google.com
+siteimprove.com,siteimprove.com,reject,0,ok,banner_button,verified,cookiebot,False,True,55.7,4,123,49,21,20,6,8,8,6,2,2,2,2,2,26,0,linkedin.com zoominfo.com
+databank.com,databank.com,accept,1,ok,js_api,verified,cookiebot,False,True,77.92,19,104,26,8,4,2,57,36,14,15,5,32,19,24,28,0,bing.com hotjar.com hotjar.io licdn.com linkedin.com
+medius.com,medius.com,accept,0,ok,js_api,verified,cookiebot,False,True,101.69,4,166,91,21,13,2,102,100,18,55,11,39,25,36,39,0,6sc.co bing.com clarity.ms doubleclick.net google-analytics.com google.com hotjar.com hotjar.io licdn.com linkedin.com stackadapt.com
+bunny.net,bunny.net,reject,0,ok,generic_text,verified,cookiebot,False,True,69.08,0,135,19,5,1,1,16,12,2,0,0,0,0,0,0,0,
+senuto.com,senuto.com,accept,1,ok,banner_button,verified,cookiebot,False,True,55.66,0,82,11,5,3,2,20,20,8,12,5,17,8,12,12,0,doubleclick.net facebook.net google.com licdn.com linkedin.com
+databank.com,databank.com,reject,0,ok,banner_button,verified,cookiebot,False,True,41.95,10,76,26,8,4,2,16,3,1,0,0,0,0,0,1,0,
+elementor.com,elementor.com,reject,0,ok,js_api,verified,cookiebot,False,True,50.16,1,163,48,15,19,7,6,5,2,0,0,1,0,0,8,0,
+betterworks.com,betterworks.com,accept,1,ok,banner_button,verified,cookiebot,False,True,41.48,3,75,26,10,0,0,61,61,23,34,7,30,17,25,28,0,6sc.co adnxs.com bing.com doubleclick.net google.com licdn.com linkedin.com
+experian.com,developer.experian.com,accept,1,ok,banner_button,verified,cookiebot,False,True,40.2,5,95,72,14,52,6,11,11,2,8,1,2,0,1,19,0,6sc.co
+ramboll.com,ramboll.com,accept,0,ok,banner_button,verified,cookiebot,False,True,38.41,2,158,17,8,8,2,89,81,19,38,8,38,15,23,33,1,bing.com clarity.ms doubleclick.net facebook.net google.com googleadservices.com licdn.com linkedin.com
+medius.com,medius.com,control,0,ok,none,verified,cookiebot,False,True,38.09,2,180,106,21,19,2,17,17,3,7,1,0,0,0,3,0,6sc.co
+isg-one.com,isg-one.com,reject,0,ok,banner_button,verified,cookiebot,False,True,35.48,8,96,48,19,11,5,5,4,3,1,1,0,0,0,14,0,linkedin.com
+envato.com,elements.envato.com,control,1,ok,none,verified,cookiebot,False,True,34.92,0,133,108,8,18,3,0,0,0,0,0,0,0,0,0,0,
+vub.be,vub.be,control,0,ok,none,verified,cookiebot,False,True,35.39,0,44,12,4,0,0,2,1,1,0,0,0,0,0,0,0,
+emburse.com,emburse.com,control,0,ok,none,verified,cookiebot,False,True,35.78,0,131,66,18,15,6,7,7,1,0,0,0,0,0,11,1,
+smith-nephew.com,smith-nephew.com,accept,0,ok,banner_button,verified,cookiebot,False,True,32.52,0,48,32,6,2,1,93,93,15,25,6,21,13,20,21,1,bing.com clarity.ms doubleclick.net facebook.net hotjar.com licdn.com
+whitepress.com,whitepress.com,accept,0,ok,banner_button,verified,cookiebot,False,True,32.53,0,49,6,2,0,0,23,23,13,10,5,20,13,18,18,0,doubleclick.net facebook.net google.com licdn.com linkedin.com
+waystar.com,waystar.com,control,1,ok,none,verified,cookiebot,False,True,38.78,1,141,139,12,1,1,14,14,1,0,0,0,0,0,6,0,
+waystar.com,waystar.com,reject,0,ok,generic_text,verified,cookiebot,False,True,41.83,1,141,139,12,1,1,32,32,8,6,3,0,0,0,5,0,bing.com google-analytics.com googlesyndication.com
+bunny.net,bunny.net,control,0,ok,none,verified,cookiebot,False,True,35.19,0,142,26,5,1,1,0,0,0,0,0,0,0,0,0,0,
+kantar.com,kantar.com,reject,1,ok,banner_button,verified,cookiebot,False,True,34.31,0,64,11,5,0,0,3,3,1,0,0,0,0,0,0,0,
+bt.dk,bt.dk,accept,0,ok,banner_button,verified,cookiebot,False,True,40.95,21,80,54,15,3,1,655,652,129,355,35,261,234,238,240,0,3lift.com adform.net adnxs.com adroll.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net bing.com casalemedia.com clarity.ms contextweb.com criteo.com criteo.net crwdcntrl.net demdex.net doubleclick.net everesttech.net facebook.net googlesyndication.com linkedin.com mathtag.com media.net openx.net outbrain.com pubmatic.com quantserve.com rfihub.com rlcdn.com rubiconproject.com smartadserver.com stackadapt.com tapad.com turn.com yahoo.com
+whitepress.com,whitepress.com,accept,1,ok,banner_button,verified,cookiebot,False,True,32.27,0,49,6,2,0,0,23,23,13,10,5,20,13,18,18,0,doubleclick.net facebook.net google.com licdn.com linkedin.com
+ramboll.com,ramboll.com,control,1,ok,none,verified,cookiebot,False,True,33.84,2,158,17,8,8,2,7,3,1,3,1,0,0,0,10,0,clarity.ms
+mclaren.com,collectibles.mclaren.com,reject,0,ok,banner_button,verified,cookiebot,False,True,39.31,7,105,88,12,0,0,7,7,4,0,0,2,2,2,5,0,
+siteimprove.com,siteimprove.com,accept,1,ok,banner_button,verified,cookiebot,False,True,38.12,4,124,50,21,21,6,74,74,22,46,6,19,3,5,38,0,6sc.co adnxs.com bing.com doubleclick.net facebook.net linkedin.com
+isg-one.com,isg-one.com,reject,1,ok,banner_button,verified,cookiebot,False,True,48.72,7,97,47,19,11,5,6,4,3,1,1,0,0,0,14,0,linkedin.com
+senuto.com,senuto.com,reject,0,ok,preference_center,verified,cookiebot,False,True,47.11,0,82,11,5,3,2,3,3,1,0,0,0,0,0,0,0,
+bt.dk,bt.dk,accept,1,ok,banner_button,verified,cookiebot,False,True,43.38,12,80,54,15,3,1,532,529,115,291,36,235,208,212,214,0,3lift.com adform.net adnxs.com adroll.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net bing.com casalemedia.com clarity.ms contextweb.com criteo.com criteo.net crwdcntrl.net demdex.net doubleclick.net everesttech.net facebook.net googlesyndication.com linkedin.com mathtag.com media.net openx.net outbrain.com pubmatic.com quantserve.com rfihub.com rlcdn.com rubiconproject.com sharethrough.com smartadserver.com stackadapt.com tapad.com turn.com yahoo.com
+stryker.com,careers.stryker.com,reject,1,ok,generic_text,verified,cookiebot,False,True,50.03,0,265,251,21,39,6,9,9,4,1,1,0,0,0,13,0,linkedin.com
+toggl.com,toggl.com,control,0,ok,none,verified,cookiebot,False,True,33.28,0,60,41,5,1,1,0,0,0,0,0,0,0,0,0,0,
+vub.be,vub.be,control,1,ok,none,verified,cookiebot,False,True,39.53,0,44,12,4,0,0,2,1,1,0,0,0,0,0,0,0,
+databank.com,databank.com,control,0,ok,none,verified,cookiebot,False,True,37.25,6,76,26,8,4,2,11,0,0,0,0,0,0,0,4,0,
+siteground.com,siteground.com,control,0,ok,none,verified,cookiebot,False,True,41.28,0,114,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+elementor.com,elementor.com,accept,1,ok,generic_text,verified,cookiebot,False,True,61.39,1,163,48,15,19,7,5,4,2,1,1,1,0,0,15,0,bing.com
+dr.dk,dr.dk,reject,0,ok,js_api,verified,cookiebot,False,True,64.11,0,141,19,2,0,0,32,11,4,0,0,1,0,1,1,0,
+whitepress.com,whitepress.com,reject,1,ok,banner_button,verified,cookiebot,False,True,31.77,0,49,6,2,0,0,4,4,3,1,1,0,0,0,0,0,google-analytics.com
+experian.com,developer.experian.com,control,0,ok,none,verified,cookiebot,False,True,32.56,4,96,73,14,53,6,8,8,1,8,1,0,0,0,18,0,6sc.co
+whitepress.com,whitepress.com,reject,0,ok,banner_button,verified,cookiebot,False,True,31.48,0,49,6,2,0,0,4,4,3,1,1,0,0,0,0,0,google-analytics.com
+queue-it.com,queue-it.com,accept,1,ok,banner_button,verified,cookiebot,False,True,31.12,0,110,18,6,7,1,117,103,27,43,10,39,19,28,33,0,amazon-adsystem.com bing.com doubleclick.net google.com hotjar.com hotjar.io licdn.com linkedin.com reddit.com redditstatic.com
+toggl.com,toggl.com,accept,0,ok,banner_button,verified,cookiebot,False,True,32.03,0,60,41,5,1,1,79,78,29,22,11,55,37,45,45,0,casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com pubmatic.com reddit.com redditstatic.com rlcdn.com rubiconproject.com
+ekstrabladet.dk,ekstrabladet.dk,reject,1,ok,banner_button,verified,cookiebot,False,True,33.74,6,71,34,9,0,0,326,324,59,172,22,102,96,96,97,0,adform.net adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net casalemedia.com contextweb.com criteo.com demdex.net doubleclick.net everesttech.net googlesyndication.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com smartadserver.com stackadapt.com tapad.com turn.com yahoo.com
+queue-it.com,queue-it.com,reject,1,ok,banner_button,verified,cookiebot,False,True,33.8,0,110,18,6,7,1,31,15,5,2,1,0,0,0,3,0,bing.com
+envato.com,elements.envato.com,reject,1,ok,generic_text,verified,cookiebot,False,True,37.75,0,133,108,8,18,3,5,4,2,2,1,1,0,0,0,0,google-analytics.com
+betterworks.com,betterworks.com,control,0,ok,none,verified,cookiebot,False,True,34.41,2,72,25,9,0,0,0,0,0,0,0,0,0,0,3,0,
+smith-nephew.com,smith-nephew.com,accept,1,ok,banner_button,verified,cookiebot,False,True,33.78,0,48,32,6,2,1,95,95,15,26,6,21,13,20,21,0,bing.com clarity.ms doubleclick.net facebook.net hotjar.com licdn.com
+siteground.com,siteground.com,control,1,ok,none,verified,cookiebot,False,True,31.95,0,110,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+bt.dk,bt.dk,control,1,ok,none,verified,cookiebot,False,True,36.56,3,80,54,15,3,1,0,0,0,0,0,0,0,0,2,0,
+shift-technology.com,shift-technology.com,accept,1,ok,banner_button,verified,cookiebot,False,True,33.44,2,76,29,6,0,0,76,75,24,40,11,43,31,38,42,0,6sc.co bing.com casalemedia.com doubleclick.net google.com hotjar.com licdn.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com
+ekstrabladet.dk,ekstrabladet.dk,control,0,ok,none,verified,cookiebot,False,True,34.59,0,71,34,9,0,0,0,0,0,0,0,0,0,0,1,0,
+stryker.com,careers.stryker.com,control,1,ok,none,verified,cookiebot,False,True,46.42,0,263,249,21,41,6,3,3,1,0,0,0,0,0,23,0,
+kantar.com,kantar.com,accept,0,ok,banner_button,verified,cookiebot,False,True,32.66,0,64,11,5,0,0,35,35,10,21,6,24,14,19,19,0,doubleclick.net google.com hotjar.com licdn.com linkedin.com stackadapt.com
+strava.com,strava.com,accept,0,ok,generic_text,verified,cookiebot,False,True,36.22,0,80,29,10,6,2,56,53,11,32,7,17,4,11,12,0,doubleclick.net facebook.net google.com reddit.com redditstatic.com tiktok.com tiktokw.us
+vub.be,vub.be,reject,0,ok,banner_button,verified,cookiebot,False,True,33.66,0,44,12,4,0,0,5,4,2,0,0,0,0,0,0,0,
+strava.com,strava.com,control,0,ok,none,verified,cookiebot,False,True,31.73,0,80,29,10,6,2,0,0,0,0,0,0,0,0,1,0,
+vub.be,vub.be,accept,1,ok,banner_button,verified,cookiebot,False,True,34.27,2,44,12,4,0,0,70,68,13,53,10,25,14,23,23,0,doubleclick.net facebook.net google.com licdn.com linkedin.com sc-static.net snapchat.com tapad.com tiktok.com tiktokw.us
+senuto.com,senuto.com,control,0,ok,none,verified,cookiebot,False,True,32.34,0,82,11,5,3,2,0,0,0,0,0,0,0,0,0,0,
+isg-one.com,isg-one.com,control,0,ok,none,verified,cookiebot,False,True,35.5,9,100,47,19,11,5,1,0,0,0,0,0,0,0,18,0,
+manh.com,manh.com,reject,1,ok,preference_center_opened_via_api,verified,cookiebot,False,True,42.22,2,200,147,37,65,15,26,26,10,9,5,3,1,3,37,0,google-analytics.com google.com hotjar.io linkedin.com zoominfo.com
+waystar.com,waystar.com,control,0,ok,none,verified,cookiebot,False,True,39.78,1,141,139,12,1,1,14,14,1,0,0,0,0,0,6,0,
+ekstrabladet.dk,ekstrabladet.dk,reject,0,ok,banner_button,verified,cookiebot,False,True,35.26,11,71,34,9,0,0,373,371,62,186,22,107,101,101,102,0,adform.net adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net casalemedia.com criteo.com demdex.net doubleclick.net everesttech.net googlesyndication.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com sharethrough.com smartadserver.com stackadapt.com tapad.com turn.com yahoo.com
+dr.dk,dr.dk,control,0,ok,none,verified,cookiebot,False,True,38.91,0,159,21,2,0,0,0,0,0,0,0,0,0,0,0,0,
+queue-it.com,queue-it.com,accept,0,ok,banner_button,verified,cookiebot,False,True,33.0,0,113,18,6,7,1,119,103,27,43,10,39,19,28,33,0,amazon-adsystem.com bing.com doubleclick.net google.com hotjar.com hotjar.io licdn.com linkedin.com reddit.com redditstatic.com
+toggl.com,toggl.com,control,1,ok,none,verified,cookiebot,False,True,31.22,0,60,41,5,1,1,0,0,0,0,0,0,0,0,0,0,
+mclaren.com,collectibles.mclaren.com,reject,1,ok,preference_center_opened_via_api,verified,cookiebot,False,True,42.11,7,105,88,12,0,0,7,7,4,0,0,2,2,2,5,0,
+strava.com,strava.com,control,1,ok,none,verified,cookiebot,False,True,36.05,2,80,29,10,6,2,0,0,0,0,0,0,0,0,1,0,
+toggl.com,toggl.com,accept,1,ok,banner_button,verified,cookiebot,False,True,40.62,0,61,42,5,1,1,80,79,29,22,11,55,37,45,45,0,casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com pubmatic.com reddit.com redditstatic.com rlcdn.com rubiconproject.com
+mclaren.com,collectibles.mclaren.com,control,0,ok,none,verified,cookiebot,False,True,34.56,7,88,81,12,0,0,19,9,3,0,0,2,2,2,5,0,
+ramboll.com,ramboll.com,reject,0,ok,banner_button,verified,cookiebot,False,True,37.08,2,159,17,8,8,2,13,10,2,7,1,0,0,0,8,0,clarity.ms
+strava.com,strava.com,reject,0,ok,js_api,verified,cookiebot,False,True,43.69,0,78,27,10,5,2,7,6,4,2,2,0,0,0,1,0,google-analytics.com googlesyndication.com
+shift-technology.com,shift-technology.com,accept,0,ok,banner_button,verified,cookiebot,False,True,31.05,0,74,27,6,0,0,77,76,24,41,11,43,31,38,42,0,6sc.co bing.com casalemedia.com doubleclick.net google.com hotjar.com licdn.com linkedin.com pubmatic.com rlcdn.com rubiconproject.com
+bunny.net,bunny.net,reject,1,ok,banner_button,verified,cookiebot,False,True,33.11,0,137,21,5,1,1,7,3,1,0,0,0,0,0,0,0,
+experian.com,developer.experian.com,reject,0,ok,banner_button,verified,cookiebot,False,True,32.16,4,96,73,14,53,6,12,12,2,9,1,2,0,1,12,0,6sc.co
+medius.com,medius.com,reject,0,ok,js_api,verified,cookiebot,False,True,39.02,2,187,104,21,19,2,32,27,4,11,1,0,0,0,2,0,6sc.co
+bunny.net,bunny.net,accept,0,ok,banner_button,verified,cookiebot,False,True,34.59,1,137,21,5,1,1,23,17,6,3,2,6,1,3,3,0,doubleclick.net mixpanel.com
+bt.dk,bt.dk,reject,0,ok,js_api,verified,cookiebot,False,True,549.8,3,66,43,13,3,1,57,54,28,23,9,20,15,15,17,0,adsrvr.org amazon-adsystem.com criteo.com criteo.net crwdcntrl.net doubleclick.net openx.net pubmatic.com yahoo.com
+bt.dk,bt.dk,reject,1,ok,js_api,verified,cookiebot,False,True,848.27,42,79,53,15,3,1,636,635,125,322,32,228,216,216,218,0,3lift.com adform.net adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net casalemedia.com contextweb.com criteo.com criteo.net crwdcntrl.net demdex.net doubleclick.net everesttech.net googlesyndication.com linkedin.com mathtag.com media.net openx.net outbrain.com pubmatic.com quantserve.com rfihub.com rlcdn.com rubiconproject.com sharethrough.com smartadserver.com stackadapt.com tapad.com turn.com yahoo.com
+siteimprove.com,siteimprove.com,reject,1,ok,banner_button,verified,cookiebot,False,True,36.64,4,124,50,21,21,6,7,7,5,1,1,0,0,0,26,0,linkedin.com
+codecanyon.net,codecanyon.net,accept,1,ok,banner_button,verified,cookiebot,False,True,33.55,0,52,48,3,0,0,37,37,6,13,3,9,3,8,9,0,bing.com doubleclick.net google.com
+strava.com,strava.com,accept,1,ok,generic_text,verified,cookiebot,False,True,38.08,0,79,28,10,6,2,56,53,11,32,7,17,4,11,12,0,doubleclick.net facebook.net google.com reddit.com redditstatic.com tiktok.com tiktokw.us
+bunny.net,bunny.net,control,1,ok,none,verified,cookiebot,False,True,33.62,0,137,21,5,1,1,0,0,0,0,0,0,0,0,0,0,
+elementor.com,elementor.com,control,1,ok,none,verified,cookiebot,False,True,40.48,1,163,48,15,19,7,0,0,0,0,0,0,0,0,15,0,
+stryker.com,careers.stryker.com,accept,1,ok,banner_button,verified,cookiebot,False,True,41.41,0,272,258,21,39,6,5,5,3,1,1,0,0,0,23,0,linkedin.com
+siteground.com,siteground.com,reject,1,ok,banner_button,verified,cookiebot,False,True,32.28,0,114,4,1,0,0,2,2,1,0,0,0,0,0,0,0,
+curriculumassociates.com,curriculumassociates.com,reject,0,ok,banner_button,verified,cookiebot,False,True,33.62,1,96,15,6,4,2,14,14,4,9,2,10,8,10,10,0,bing.com clarity.ms
+codecanyon.net,codecanyon.net,reject,1,ok,generic_text,verified,cookiebot,False,True,33.62,0,52,48,3,0,0,2,2,1,0,0,0,0,0,1,0,
+senuto.com,senuto.com,accept,0,ok,banner_button,verified,cookiebot,False,True,31.59,0,82,11,5,3,2,20,20,8,12,5,17,8,12,12,0,doubleclick.net facebook.net google.com licdn.com linkedin.com
+envato.com,elements.envato.com,control,0,ok,none,verified,cookiebot,False,True,36.59,0,133,108,8,18,3,0,0,0,0,0,0,0,0,0,0,
+hosting.com,hosting.com,reject,0,ok,js_api,verified,cookiebot,False,True,42.69,3,265,88,8,1,1,7,7,3,0,0,0,0,0,4,0,

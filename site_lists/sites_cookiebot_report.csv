@@ -1,0 +1,88 @@
+name,url,source,final_url,cmp,cmps_present,banner_visible,status,error,decision
+bunny.net,https://bunny.net/,wmtips.com top sites,https://bunny.net/,cookiebot,cookiebot,True,ok,,kept
+ekstrabladet.dk,https://ekstrabladet.dk/,wmtips.com top sites,https://ekstrabladet.dk/,cookiebot,cookiebot,True,ok,,kept
+bt.dk,https://bt.dk/,wmtips.com top sites,https://www.bt.dk/,cookiebot,cookiebot,True,ok,,kept
+strava.com,https://strava.com/,wmtips.com top sites,https://www.strava.com/,cookiebot,cookiebot,True,ok,,kept
+vub.be,https://vub.be/,wmtips.com top sites,https://www.vub.be/en,cookiebot,cookiebot,True,ok,,kept
+elevenlabs.io,https://elevenlabs.io/,wmtips.com top sites,https://elevenlabs.io/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+alchemer.com,https://alchemer.com/,wmtips.com top sites,https://alchemer.com/,unknown,,False,ok,,dropped: cookiebot not found
+dr.dk,https://dr.dk/,wmtips.com top sites,https://www.dr.dk/,cookiebot,cookiebot,True,ok,,kept
+ub.edu,https://ub.edu/,wmtips.com top sites,https://web.ub.edu/web/ub/,unknown,,False,ok,,dropped: cookiebot not found
+loteriasyapuestas.es,https://www.loteriasyapuestas.es/,wmtips.com top sites,https://www.loteriasyapuestas.es/,unknown,,False,ok,,dropped: cookiebot not found
+kantar.com,https://kantar.com/,wmtips.com top sites,https://www.kantar.com/,cookiebot,cookiebot,True,ok,,kept
+thingiverse.com,https://thingiverse.com/,wmtips.com top sites,https://www.thingiverse.com/,unknown,,False,ok,,dropped: cookiebot not found
+curriculumassociates.com,https://curriculumassociates.com/,wmtips.com top sites,https://www.curriculumassociates.com/,cookiebot,cookiebot,True,ok,,kept
+cloudinary.com,https://cloudinary.com/,wmtips.com top sites,https://cloudinary.com/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+15min.lt,https://15min.lt/,wmtips.com top sites,https://15min.lt/,unknown,,False,ok,,dropped: cookiebot not found
+toyota.com,https://toyota.com/,wmtips.com top sites,https://www.toyota.com/,unknown,,False,ok,,dropped: cookiebot not found
+delfi.lt,https://delfi.lt/,wmtips.com top sites,https://www.delfi.lt/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+lidl.de,https://lidl.de/,wmtips.com top sites,https://www.lidl.de/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+queue-it.com,https://queue-it.com/,wmtips.com top sites,https://queue-it.com/,cookiebot,cookiebot,True,ok,,kept
+lidl.com,https://lidl.com/,wmtips.com top sites,https://www.lidl.com/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+cookiebot.com,https://cookiebot.com/,BuiltWith website list,https://www.cookiebot.com/us/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+userway.org,https://userway.org/,BuiltWith website list,https://userway.org/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+careers.stryker.com,https://careers.stryker.com/,BuiltWith website list,https://careers.stryker.com/,cookiebot,cookiebot,True,ok,,kept
+zeiss.com,https://zeiss.com/,BuiltWith website list,https://www.zeiss.com/corporate/en/home.html,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+store.ferrari.com,https://store.ferrari.com/,BuiltWith website list,https://store.ferrari.com/,unknown,,False,ok,,dropped: cookiebot not found
+events.moodys.com,https://events.moodys.com/,BuiltWith website list,https://events.moodys.com/,cookiebot,cookiebot,True,ok,,kept
+manh.com,https://manh.com/,BuiltWith website list,https://www.manh.com/,cookiebot,cookiebot,True,ok,,kept
+databank.com,https://databank.com/,BuiltWith website list,https://www.databank.com/,cookiebot,cookiebot,True,ok,,kept
+developer.experian.com,https://developer.experian.com/,BuiltWith website list,https://developer.experian.com/,cookiebot,cookiebot,True,ok,,kept
+careers.converse.com,https://careers.converse.com/,BuiltWith website list,https://careers.converse.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+grundfos.com,https://grundfos.com/,BuiltWith website list,,,,False,error,"Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.grundfos.com/
+Call log:
+  - navigating to ""https://www.grundfos.",dropped: site did not load
+yokogawa.com,https://yokogawa.com/,BuiltWith website list,https://www.yokogawa.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+isg-one.com,https://isg-one.com/,BuiltWith website list,https://isg-one.com/,cookiebot,cookiebot,True,ok,,kept
+medius.com,https://medius.com/,BuiltWith website list,https://www.medius.com/,cookiebot,cookiebot,True,ok,,kept
+lowercanada.finalsite.com,https://lowercanada.finalsite.com/,BuiltWith website list,https://lowercanada.finalsite.com/,unknown,,False,ok,,dropped: cookiebot not found
+greenpeace.org,https://greenpeace.org/,BuiltWith website list,https://www.greenpeace.org/global/,unknown,,False,ok,,dropped: cookiebot not found
+trust.sinch.com,https://trust.sinch.com/,BuiltWith website list,https://trust.sinch.com/,unknown,,False,ok,,dropped: cookiebot not found
+emburse.com,https://emburse.com/,BuiltWith website list,https://www.emburse.com/,cookiebot,cookiebot,True,ok,,kept
+idc.com,https://idc.com/,BuiltWith website list,https://www.idc.com/,unknown,,False,ok,,dropped: cookiebot not found
+rightworks.com,https://rightworks.com/,BuiltWith website list,https://www.rightworks.com/,unknown,,False,ok,,dropped: cookiebot not found
+cegid.com,https://cegid.com/,BuiltWith website list,https://www.cegid.com/global/,unknown,,False,ok,,dropped: cookiebot not found
+corpay.com,https://corpay.com/,BuiltWith website list,https://www.corpay.com/,onetrust,onetrust,False,ok,,dropped: cookiebot not found (found onetrust)
+supportnetwork.heart.org,https://supportnetwork.heart.org/,BuiltWith website list,https://supportnetwork.heart.org/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+careers.tiaa.org,https://careers.tiaa.org/,BuiltWith website list,https://careers.tiaa.org/,unknown,,False,ok,,dropped: cookiebot not found
+civitaslearning.com,https://civitaslearning.com/,BuiltWith website list,https://civitaslearning.com/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+sonatype.com,https://sonatype.com/,BuiltWith website list,https://www.sonatype.com/,unknown,,False,ok,,dropped: cookiebot not found
+pingidentity.com,https://pingidentity.com/,BuiltWith website list,https://www.pingidentity.com/en.html,unknown,,False,ok,,dropped: cookiebot not found
+collectibles.mclaren.com,https://collectibles.mclaren.com/,BuiltWith website list,https://www.collectibles.mclaren.com/,cookiebot,cookiebot,True,ok,,kept
+terryberry.com,https://terryberry.com/,BuiltWith website list,https://www.terryberry.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+workhuman.com,https://workhuman.com/,BuiltWith website list,https://www.workhuman.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+ramboll.com,https://ramboll.com/,BuiltWith website list,https://www.ramboll.com/,cookiebot,cookiebot,True,ok,,kept
+alteryx.com,https://alteryx.com/,BuiltWith website list,https://www.alteryx.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+everbridge.com,https://everbridge.com/,BuiltWith website list,https://www.everbridge.com/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+betterworks.com,https://betterworks.com/,BuiltWith website list,https://www.betterworks.com/,cookiebot,cookiebot,True,ok,,kept
+smith-nephew.com,https://smith-nephew.com/,BuiltWith website list,https://www.smith-nephew.com/en-us/,cookiebot,cookiebot,True,ok,,kept
+newforma.com,https://newforma.com/,BuiltWith website list,https://www.newforma.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+regenerative.dentsplysirona.com,https://regenerative.dentsplysirona.com/,BuiltWith website list,https://regenerative.dentsplysirona.com/,unknown,,False,ok,,dropped: cookiebot not found
+bevi.co,https://bevi.co/,BuiltWith website list,https://bevi.co/,unknown,,False,ok,,dropped: cookiebot not found
+fticonsulting.com,https://fticonsulting.com/,BuiltWith website list,https://www.fticonsulting.com/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+digitalinsights.qiagen.com,https://digitalinsights.qiagen.com/,BuiltWith website list,https://digitalinsights.qiagen.com/,unknown,,False,ok,,dropped: cookiebot not found
+siteimprove.com,https://siteimprove.com/,BuiltWith website list,https://www.siteimprove.com/,cookiebot,cookiebot,True,ok,,kept
+dolcegabbana.com,https://dolcegabbana.com/,BuiltWith website list,https://www.dolcegabbana.com/en-us/,onetrust,onetrust,True,ok,,dropped: cookiebot not found (found onetrust)
+waystar.com,https://waystar.com/,BuiltWith website list,https://www.waystar.com/,cookiebot,cookiebot,True,ok,,kept
+shift-technology.com,https://shift-technology.com/,BuiltWith website list,https://www.shift-technology.com/,cookiebot,cookiebot,True,ok,,kept
+academy.hackthebox.com,https://academy.hackthebox.com/,Wappalyzer top sites,https://academy.hackthebox.com/,unknown,,False,ok,,dropped: cookiebot not found
+themeforest.net,https://themeforest.net/,Wappalyzer top sites,https://themeforest.net/,unknown,,False,ok,,dropped: cookiebot not found
+codecanyon.net,https://codecanyon.net/,Wappalyzer top sites,https://codecanyon.net/,cookiebot,cookiebot,True,ok,,kept
+tinypng.com,https://tinypng.com/,Wappalyzer top sites,https://tinypng.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+mailtrap.io,https://mailtrap.io/,Wappalyzer top sites,https://mailtrap.io/,unknown,,False,ok,,dropped: cookiebot not found
+nexusmods.com,https://nexusmods.com/,Wappalyzer top sites,https://www.nexusmods.com/,unknown,,False,ok,,dropped: cookiebot not found
+marketing.criteo.com,https://marketing.criteo.com/,Wappalyzer top sites,https://login.criteo.com/oauth2/default/v1/authorize?client_id=cpp000&scope=openid%20profile%20email&response_type=code&redirect_uri=https%3A%2F%2Fmarketing.criteo.com%2Fshell-auth&state=homepage,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+mentimeter.com,https://mentimeter.com/,Wappalyzer top sites,https://www.mentimeter.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+seranking.com,https://seranking.com/,Wappalyzer top sites,https://seranking.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+siteground.com,https://siteground.com/,Wappalyzer top sites,https://www.siteground.com/,cookiebot,cookiebot,True,ok,,kept
+teamleader.eu,https://teamleader.eu/,Wappalyzer top sites,https://www.teamleader.eu/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+elements.envato.com,https://elements.envato.com/,Wappalyzer top sites,https://elements.envato.com/,cookiebot,cookiebot,True,ok,,kept
+mailerlite.com,https://mailerlite.com/,Wappalyzer top sites,https://www.mailerlite.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region
+elementor.com,https://elementor.com/,Wappalyzer top sites,https://elementor.com/,cookiebot,cookiebot,True,ok,,kept
+whitepress.com,https://whitepress.com/,Wappalyzer top sites,https://www.whitepress.com/,cookiebot,cookiebot,True,ok,,kept
+fliphtml5.com,https://fliphtml5.com/,Wappalyzer top sites,https://fliphtml5.com/,unknown,,False,ok,,dropped: cookiebot not found
+senuto.com,https://senuto.com/,Wappalyzer top sites,https://www.senuto.com/,cookiebot,cookiebot,True,ok,,kept
+toggl.com,https://toggl.com/,Wappalyzer top sites,https://toggl.com/,cookiebot,cookiebot,True,ok,,kept
+snov.io,https://snov.io/,Wappalyzer top sites,https://snov.io/,unknown,,False,ok,,dropped: cookiebot not found
+hosting.com,https://hosting.com/,Wappalyzer top sites,https://hosting.com/,cookiebot,cookiebot,True,ok,,kept
+offsec.com,https://offsec.com/,Wappalyzer top sites,https://www.offsec.com/,cookiebot,cookiebot,False,ok,,dropped: no banner shown in this region

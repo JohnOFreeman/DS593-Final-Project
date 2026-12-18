@@ -1,0 +1,107 @@
+{
+  "sites_total": 1,
+  "sites_cmp_detected": 1,
+  "sites_banner_seen": 1,
+  "sites_reject_verified": 1,
+  "sites_accept_verified": 1,
+  "sites_usable": 1,
+  "action_methods_reject": [
+    [
+      "preference_center_toggles",
+      1
+    ]
+  ],
+  "classes": [
+    [
+      "reject_reduces_but_trackers_remain",
+      1
+    ]
+  ],
+  "runs_total": 3,
+  "runs_ok": 3,
+  "median_run_seconds": 73.88,
+  "median_reject_post_3p_requests": 203,
+  "median_reject_post_3p_domains": 25,
+  "median_reject_post_tracker_requests": 63,
+  "median_reject_post_tracker_domains": 12,
+  "median_reject_post_tracker_cookies_added": 24,
+  "median_reject_post_tracker_cookies_present": 44,
+  "median_reject_pre_3p_requests": 115,
+  "median_accept_post_3p_requests": 279,
+  "median_accept_post_3p_domains": 33,
+  "median_accept_post_tracker_requests": 107,
+  "median_accept_post_tracker_domains": 20,
+  "median_accept_post_tracker_cookies_added": 38,
+  "median_accept_post_tracker_cookies_present": 58,
+  "median_accept_pre_3p_requests": 113,
+  "median_control_post_3p_requests": 196,
+  "median_control_post_3p_domains": 23,
+  "median_control_post_tracker_requests": 63,
+  "median_control_post_tracker_domains": 11,
+  "median_control_post_tracker_cookies_added": 23,
+  "median_control_post_tracker_cookies_present": 43,
+  "median_control_pre_3p_requests": 116,
+  "sites_with_tracker_requests_after_reject": 1,
+  "sites_with_tracking_before_decision": 1,
+  "median_control_pre_tracker_requests": 26,
+  "sites_with_new_tracker_domains_after_reject": 1,
+  "top_tracker_domains_after_reject": [
+    [
+      "adnxs.com",
+      1
+    ],
+    [
+      "demdex.net",
+      1
+    ],
+    [
+      "doubleclick.net",
+      1
+    ],
+    [
+      "googleadservices.com",
+      1
+    ],
+    [
+      "pinterest.com",
+      1
+    ],
+    [
+      "casalemedia.com",
+      1
+    ],
+    [
+      "google-analytics.com",
+      1
+    ],
+    [
+      "amazon-adsystem.com",
+      1
+    ]
+  ],
+  "top_domains_new_after_reject": [
+    [
+      "adsrvr.org",
+      1
+    ],
+    [
+      "amazon-adsystem.com",
+      1
+    ],
+    [
+      "casalemedia.com",
+      1
+    ],
+    [
+      "google-analytics.com",
+      1
+    ],
+    [
+      "rubiconproject.com",
+      1
+    ]
+  ],
+  "wilcoxon_error": "No module named 'scipy'",
+  "pre_window_relative_spread_median": 0.02586206896551724,
+  "repeats": 1
+}

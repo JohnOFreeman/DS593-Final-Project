@@ -1,0 +1,5 @@
+name,url
+Compliant (mock),http://www.compliant.test:8765/
+Leaky (mock),http://www.leaky.test:8765/
+Preference-centre-only (mock),http://www.prefcenter.test:8765/
+Opt-out US-style (mock),http://www.optout.test:8765/

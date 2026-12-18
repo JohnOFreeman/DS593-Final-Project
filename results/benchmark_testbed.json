@@ -1,0 +1,5 @@
+{
+  "note": "Same 3 mock sites (compliant, leaky, prefcenter) served by testbed/mock_server.py, same machine. Legacy = legacy_main.run_test with input() auto-answered (a human would add time for the manual prompt it raised on prefcenter.test).",
+  "legacy": {"arms": 6, "wall_clock_s": 182.1, "seconds_per_arm": 30.3, "arms_needing_manual_action": 1, "arms_without_decision": 1},
+  "new": {"arms": 36, "sites": 4, "repeats": 3, "wall_clock_s": 109.8, "seconds_per_arm_effective": 3.05, "concurrency": 12, "arms_needing_manual_action": 0, "arms_without_decision": 0}
+}

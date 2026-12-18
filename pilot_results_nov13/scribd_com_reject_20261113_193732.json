@@ -1,0 +1,1308 @@
+{
+    "website": "https://scribd.com",
+    "date": "2026-11-13T19:37:32.637162",
+    "intended_decision": "reject",
+    "actual_action": "unavailable",
+    "action_method": "manual",
+    "banner_detected": false,
+    "consent_option_found": false,
+    "before_consent": {
+        "total_requests": 59,
+        "different_hostname_requests": 58,
+        "unique_external_hosts": 11,
+        "cookies": [
+            {
+                "name": "scribd_ubtc",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176593.026592,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "statsig.stable_id.3094802910",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152593,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_fs_sample_user",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1797208594,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_dd_s",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1794617507,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:36:32.951627",
+                "phase": "before_consent",
+                "hostname": "scribd.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": false
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.032068",
+                "phase": "before_consent",
+                "hostname": "www.scribd.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.114052",
+                "phase": "before_consent",
+                "hostname": "cmp.osano.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.118300",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.119603",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.120164",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.121195",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.121195",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.122603",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.122603",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.123110",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.123110",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.124597",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.124597",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.125490",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.125490",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.125490",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.126488",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.127938",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.127938",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.127938",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.127938",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.129223",
+                "phase": "before_consent",
+                "hostname": "js.stripe.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.129223",
+                "phase": "before_consent",
+                "hostname": "cdn.jsdelivr.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:33.254397",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.278181",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.278181",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.278181",
+                "phase": "before_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.278181",
+                "phase": "before_consent",
+                "hostname": "o127091.ingest.us.sentry.io",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.294594",
+                "phase": "before_consent",
+                "hostname": "featureassets.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.295910",
+                "phase": "before_consent",
+                "hostname": "prodregistryv2.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.295910",
+                "phase": "before_consent",
+                "hostname": "prodregistryv2.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.296761",
+                "phase": "before_consent",
+                "hostname": "prodregistryv2.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.299130",
+                "phase": "before_consent",
+                "hostname": "cmp.osano.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.300214",
+                "phase": "before_consent",
+                "hostname": "prodregistryv2.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.301221",
+                "phase": "before_consent",
+                "hostname": "prodregistryv2.org",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.302283",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.303291",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.303291",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.305853",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.306865",
+                "phase": "before_consent",
+                "hostname": "www.google-analytics.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.307878",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.310982",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.310982",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.312462",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.315250",
+                "phase": "before_consent",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.316390",
+                "phase": "before_consent",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.316390",
+                "phase": "before_consent",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.316390",
+                "phase": "before_consent",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.317691",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.317691",
+                "phase": "before_consent",
+                "hostname": "pagead2.googlesyndication.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.322494",
+                "phase": "before_consent",
+                "hostname": "js.stripe.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:36:48.328509",
+                "phase": "before_consent",
+                "hostname": "js.stripe.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "after_consent": {
+        "total_requests": 10,
+        "different_hostname_requests": 10,
+        "unique_external_hosts": 8,
+        "cookies": [
+            {
+                "name": "scribd_ubtc",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176593.026592,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "statsig.stable_id.3094802910",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152593,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_fs_sample_user",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1797208594,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "osano_consentmanager_uuid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152608.34421,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "osano_consentmanager",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152608.347086,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392608,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176608.478704,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794703008,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gat_UA-443684-29",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794616668,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "test_cookie",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1794617508.558228,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935645,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935767,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935817,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935872,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v4",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935941,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v4",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.936011,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": 1794618408.943317,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__pdst",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152608,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_rdt_uuid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "sa-user-id-v4",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__obref",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152609.12886,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "rbu",
+                "domain": ".reddit.com",
+                "path": "/",
+                "expires": 1828312609.175486,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_uetsid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794703009,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1828312609,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312610.35727,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221410.35735,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "m",
+                "domain": "m.stripe.com",
+                "path": "/",
+                "expires": 1829176619.972034,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392609,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__stripe_mid",
+                "domain": ".www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "__stripe_sid",
+                "domain": ".www.scribd.com",
+                "path": "/",
+                "expires": 1794618409,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392609.641828,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": 1794618410.864933,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga_Z4ZC50DED6",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176621.649559,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga_8KZ8BV0P5W",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176621.66006,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_dd_s",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1794617551,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "s-f.scribdassets.com",
+                "method": "GET",
+                "resource_type": "other",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "bzr.openai.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "m.stripe.com",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "tags.srv.stackadapt.com",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "assets.production.scribd.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "wa.scribd.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.623011",
+                "phase": "after_consent",
+                "hostname": "tattle.api.osano.com",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.637162",
+                "phase": "after_consent",
+                "hostname": "analytics.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:37:32.637162",
+                "phase": "after_consent",
+                "hostname": "analytics.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "cookie_changes": {
+        "added": [
+            {
+                "name": "sa-user-id-v4",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.936011,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "m",
+                "domain": "m.stripe.com",
+                "path": "/",
+                "expires": 1829176619.972034,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v4",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935941,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__stripe_mid",
+                "domain": ".www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935645,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "rbu",
+                "domain": ".reddit.com",
+                "path": "/",
+                "expires": 1828312609.175486,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gat_UA-443684-29",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794616668,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "osano_consentmanager_uuid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152608.34421,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "sa-user-id",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935767,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392609,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392608,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221410.35735,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": 1794618408.943317,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": "tags.srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935817,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "sa-user-id-v2",
+                "domain": ".srv.stackadapt.com",
+                "path": "/",
+                "expires": 1826152608.935872,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__obref",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152609.12886,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga_8KZ8BV0P5W",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176621.66006,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312610.35727,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "test_cookie",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1794617508.558228,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176608.478704,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__pdst",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152608,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_uetsid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794703009,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1794703008,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1828312609,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": 1794618410.864933,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "osano_consentmanager",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1826152608.347086,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__stripe_sid",
+                "domain": ".www.scribd.com",
+                "path": "/",
+                "expires": 1794618409,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "sa-user-id-v4",
+                "domain": "www.scribd.com",
+                "path": "/",
+                "expires": 1826152609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392609.641828,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_rdt_uuid",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1802392609,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_ga_Z4ZC50DED6",
+                "domain": ".scribd.com",
+                "path": "/",
+                "expires": 1829176621.649559,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            }
+        ],
+        "removed": [],
+        "changed": [
+            {
+                "before": {
+                    "name": "_dd_s",
+                    "domain": "www.scribd.com",
+                    "path": "/",
+                    "expires": 1794617507,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Strict"
+                },
+                "after": {
+                    "name": "_dd_s",
+                    "domain": "www.scribd.com",
+                    "path": "/",
+                    "expires": 1794617551,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Strict"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,87 @@
+name,url,source,final_url,cmp,cmps_present,banner_visible,status,error,decision
+smartschool.be,https://smartschool.be/,wmtips.com top sites,https://www.smartschool.be/,unknown,,False,ok,,dropped: cookieyes not found
+wunderkind.co,https://wunderkind.co/,wmtips.com top sites,https://www.wunderkind.co/,cookieyes,cookieyes,True,ok,,kept
+idealindustries.com,https://idealindustries.com/,BuiltWith website list,https://www.idealindustries.com/,cookieyes,cookieyes,True,ok,,kept
+atb.com,https://atb.com/,BuiltWith website list,https://www.atb.com/personal/,unknown,,False,ok,,dropped: cookieyes not found
+quantummetric.com,https://quantummetric.com/,BuiltWith website list,https://www.quantummetric.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+jetaviation.com,https://jetaviation.com/,BuiltWith website list,https://www.jetaviation.com/,cookieyes,cookieyes,True,ok,,kept
+mvcustom.be,https://mvcustom.be/,BuiltWith website list,https://mvcustom.be/,unknown,,False,ok,,dropped: cookieyes not found
+languageline.com,https://languageline.com/,BuiltWith website list,https://www.languageline.com/,cookieyes,cookieyes,True,ok,,kept
+agorapulse.com,https://agorapulse.com/,BuiltWith website list,https://www.agorapulse.com/,unknown,,False,ok,,dropped: cookieyes not found
+vantaca.com,https://vantaca.com/,BuiltWith website list,https://www.vantaca.com/,unknown,,False,ok,,dropped: cookieyes not found
+bloomreach.com,https://bloomreach.com/,BuiltWith website list,https://bloomreach.com/,unknown,,False,ok,,dropped: cookieyes not found
+panopto.com,https://panopto.com/,BuiltWith website list,https://www.panopto.com/,cookieyes,cookieyes,True,ok,,kept
+insuranceinsider.com,https://insuranceinsider.com/,BuiltWith website list,https://www.insuranceinsider.com/,unknown,,False,ok,,dropped: cookieyes not found
+jobvite.com,https://jobvite.com/,BuiltWith website list,https://www.jobvite.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+aramex.com,https://www.aramex.com/,BuiltWith website list,https://www.aramex.com/,unknown,,False,ok,,dropped: cookieyes not found
+cin7.com,https://cin7.com/,BuiltWith website list,https://www.cin7.com/,cookieyes,cookieyes,True,ok,,kept
+siliconexpert.com,https://siliconexpert.com/,BuiltWith website list,https://www.siliconexpert.com/,unknown,,False,ok,,dropped: cookieyes not found
+ostro.veeva.com,https://ostro.veeva.com/,BuiltWith website list,https://ostro.veeva.com/,onetrust,onetrust,True,ok,,dropped: cookieyes not found (found onetrust)
+blackcloak.io,https://blackcloak.io/,BuiltWith website list,https://blackcloak.io/,unknown,,False,ok,,dropped: cookieyes not found
+resonate.com,https://resonate.com/,BuiltWith website list,https://www.resonate.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+incidentiq.com,https://incidentiq.com/,BuiltWith website list,https://www.incidentiq.com/,cookieyes,cookieyes,True,ok,,kept
+gwi.com,https://gwi.com/,BuiltWith website list,https://www.gwi.com/,cookieyes,cookieyes,True,ok,,kept
+linq.com,https://linq.com/,BuiltWith website list,https://www.linq.com/,cookieyes,cookieyes,True,ok,,kept
+aprio.com,https://aprio.com/,BuiltWith website list,https://www.aprio.com/,cookieyes,cookieyes,True,ok,,kept
+ibisworld.com,https://ibisworld.com/,BuiltWith website list,https://www.ibisworld.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+flywire.com,https://flywire.com/,BuiltWith website list,https://www.flywire.com/,cookieyes,cookieyes,True,ok,,kept
+inspiringwomen.airliquide.com,https://inspiringwomen.airliquide.com/,BuiltWith website list,https://inspiringwomen.airliquide.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+firemon.com,https://firemon.com/,BuiltWith website list,https://www.firemon.com/,cookieyes,cookieyes,True,ok,,kept
+craftlink.pcl.com,https://craftlink.pcl.com/,BuiltWith website list,https://craftlink.pcl.com/en-US/jobs,cookieyes,cookieyes,True,ok,,kept
+press.himss.org,https://press.himss.org/,BuiltWith website list,,,,False,error,"Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://press.himss.org/
+Call log:
+  - navigating to ""https://press.himss.or",dropped: site did not load
+avidxchange.com,https://avidxchange.com/,BuiltWith website list,https://www.avidxchange.com/,cookieyes,cookieyes,True,ok,,kept
+qualys.com,https://qualys.com/,BuiltWith website list,https://www.qualys.com/,cookiebot,cookiebot,True,ok,,dropped: cookieyes not found (found cookiebot)
+teachingstrategies.com,https://teachingstrategies.com/,BuiltWith website list,https://teachingstrategies.com/,cookieyes,cookieyes,True,ok,,kept
+mindtickle.com,https://mindtickle.com/,BuiltWith website list,https://mindtickle.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+mortgage.sirva.com,https://mortgage.sirva.com/,BuiltWith website list,https://mortgage.sirva.com/,cookieyes,cookieyes,True,ok,,kept
+dws.hcltech.com,https://dws.hcltech.com/,BuiltWith website list,https://dws.hcltech.com/,cookieyes,cookieyes,True,ok,,kept
+pindrop.com,https://pindrop.com/,BuiltWith website list,https://www.pindrop.com/,cookieyes,cookieyes,True,ok,,kept
+quickjack.com,https://quickjack.com/,BuiltWith website list,https://www.quickjack.com/,unknown,,False,ok,,dropped: cookieyes not found
+gocanvas.com,https://gocanvas.com/,BuiltWith website list,https://www.gocanvas.com/,cookieyes,cookieyes,True,ok,,kept
+appliedsystems.com,https://appliedsystems.com/,BuiltWith website list,https://www1.appliedsystems.com/en-us/,cookieyes,cookieyes,True,ok,,kept
+exclusive-networks.com,https://exclusive-networks.com/,BuiltWith website list,https://www.exclusive-networks.com/,cookiebot,cookiebot,True,ok,,dropped: cookieyes not found (found cookiebot)
+mountain.com,https://mountain.com/,BuiltWith website list,https://mountain.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+coralogix.com,https://coralogix.com/,BuiltWith website list,https://coralogix.com/,cookieyes,cookieyes,True,ok,,kept
+usertesting.com,https://usertesting.com/,BuiltWith website list,https://www.usertesting.com/,unknown,,False,ok,,dropped: cookieyes not found
+legitscript.com,https://legitscript.com/,BuiltWith website list,https://www.legitscript.com/,cookieyes,cookieyes,True,ok,,kept
+ecoonline.com,https://ecoonline.com/,BuiltWith website list,https://www.ecoonline.com/,cookieyes,cookieyes,True,ok,,kept
+use.rently.com,https://use.rently.com/,BuiltWith website list,https://use.rently.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+vasion.com,https://vasion.com/,BuiltWith website list,https://vasion.com/,cookieyes,cookieyes,True,ok,,kept
+andersonpower.com,https://andersonpower.com/,BuiltWith website list,https://www.andersonpower.com/,cookieyes,cookieyes,True,ok,,kept
+synd.io,https://synd.io/,BuiltWith website list,https://synd.io/,cookieyes,cookieyes,True,ok,,kept
+honeycomb.io,https://honeycomb.io/,BuiltWith website list,https://www.honeycomb.io/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+businessinsurance.com,https://businessinsurance.com/,BuiltWith website list,https://www.businessinsurance.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+berkshiregrey.com,https://berkshiregrey.com/,BuiltWith website list,https://www.berkshiregrey.com/,cookieyes,cookieyes,True,ok,,kept
+phorest.com,https://phorest.com/,BuiltWith website list,https://www.phorest.com/,cookieyes,cookieyes,True,ok,,kept
+futuregoals.nhl.com,https://futuregoals.nhl.com/,BuiltWith website list,https://futuregoals.nhl.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+insuranceinsiderus.com,https://insuranceinsiderus.com/,BuiltWith website list,https://www.insuranceinsiderus.com/login?returnUrl=%2F&zephr_sso_ott=b5yi8N,cookieyes,cookieyes,True,ok,,kept
+ooma.com,https://ooma.com/,BuiltWith website list,https://www.ooma.com/,unknown,,False,ok,,dropped: cookieyes not found
+archerirm.com,https://archerirm.com/,BuiltWith website list,https://www.archerirm.com/,cookieyes,cookieyes,True,ok,,kept
+impartner.com,https://impartner.com/,BuiltWith website list,https://impartner.com/,cookieyes,cookieyes,True,ok,,kept
+rmi.org,https://rmi.org/,BuiltWith website list,https://rmi.org/,cookieyes,cookieyes,True,ok,,kept
+eroad.com,https://eroad.com/,BuiltWith website list,https://www.eroad.com/,unknown,,False,ok,,dropped: cookieyes not found
+adelfibanking.com,https://adelfibanking.com/,BuiltWith website list,https://www.adelfibanking.com/,cookieyes,cookieyes,True,ok,,kept
+c3.ai,https://c3.ai/,BuiltWith website list,https://c3.ai/,cookieyes,cookieyes,True,ok,,kept
+icszurich.finalsite.com,https://icszurich.finalsite.com/,BuiltWith website list,https://icszurich.finalsite.com/,unknown,,False,ok,,dropped: cookieyes not found
+printables.com,https://printables.com/,Wappalyzer top sites,https://www.printables.com/,unknown,,False,ok,,dropped: cookieyes not found
+roadmap.sh,https://roadmap.sh/,Wappalyzer top sites,https://roadmap.sh/,cookieyes,cookieyes,True,ok,,kept
+freelancehunt.com,https://freelancehunt.com/,Wappalyzer top sites,https://freelancehunt.com/,unknown,,False,ok,,dropped: cookieyes not found
+pentest-tools.com,https://pentest-tools.com/,Wappalyzer top sites,https://pentest-tools.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+kie.ai,https://kie.ai/,Wappalyzer top sites,https://kie.ai/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+dataforseo.com,https://dataforseo.com/,Wappalyzer top sites,https://dataforseo.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+plaud.ai,https://plaud.ai/,Wappalyzer top sites,https://www.plaud.ai/,unknown,,False,ok,,dropped: cookieyes not found
+timetreeapp.com,https://timetreeapp.com/,Wappalyzer top sites,https://timetreeapp.com/intl/en,cookieyes,cookieyes,True,ok,,kept
+intigriti.com,https://intigriti.com/,Wappalyzer top sites,https://www.intigriti.com/,cookieyes,cookieyes,True,ok,,kept
+dribbble.com,https://dribbble.com/,Wappalyzer top sites,https://dribbble.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+ahrefs.com,https://ahrefs.com/,Wappalyzer top sites,https://ahrefs.com/,cookieyes,cookieyes,True,ok,,kept
+mxtoolbox.com,https://mxtoolbox.com/,Wappalyzer top sites,https://mxtoolbox.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+tldv.io,https://tldv.io/,Wappalyzer top sites,https://tldv.io/,cookieyes,cookieyes,True,ok,,kept
+appsumo.com,https://appsumo.com/,Wappalyzer top sites,https://appsumo.com/,cookieyes,cookieyes,False,ok,,dropped: no banner shown in this region
+levels.fyi,https://levels.fyi/,Wappalyzer top sites,https://www.levels.fyi/,unknown,,False,ok,,dropped: cookieyes not found
+whatagraph.com,https://whatagraph.com/,Wappalyzer top sites,https://whatagraph.com/,cookieyes,cookieyes,True,ok,,kept
+comeup.com,https://comeup.com/,Wappalyzer top sites,https://comeup.com/en/,cookieyes,cookieyes,True,ok,,kept
+domaintools.com,https://domaintools.com/,Wappalyzer top sites,https://www.domaintools.com/,cookieyes,cookieyes,True,ok,,kept
+creativemarket.com,https://creativemarket.com/,Wappalyzer top sites,https://creativemarket.com/,unknown,,False,ok,,dropped: cookieyes not found
+ui8.net,https://ui8.net/,Wappalyzer top sites,https://ui8.net/,unknown,,False,ok,,dropped: cookieyes not found

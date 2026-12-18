@@ -1,0 +1,201 @@
+{
+  "sites_total": 50,
+  "sites_cmp_detected": 33,
+  "sites_banner_seen": 33,
+  "sites_reject_verified": 30,
+  "sites_accept_verified": 46,
+  "sites_usable": 30,
+  "action_methods_reject": [
+    [
+      "banner_button",
+      23
+    ],
+    [
+      "failed",
+      13
+    ],
+    [
+      "preference_center_toggles",
+      5
+    ],
+    [
+      null,
+      4
+    ],
+    [
+      "preference_center",
+      3
+    ],
+    [
+      "preference_center_toggles_opened_via_api",
+      1
+    ],
+    [
+      "preference_center_opened_via_api",
+      1
+    ]
+  ],
+  "classes": [
+    [
+      "excluded",
+      20
+    ],
+    [
+      "opt_in (control\u2248reject<accept)",
+      11
+    ],
+    [
+      "reject_reduces_but_trackers_remain",
+      8
+    ],
+    [
+      "reject_no_effect (reject\u2248accept)",
+      4
+    ],
+    [
+      "reject_higher_than_accept",
+      4
+    ],
+    [
+      "no_trackers_observed",
+      3
+    ]
+  ],
+  "runs_total": 300,
+  "runs_ok": 276,
+  "median_run_seconds": 34.12,
+  "median_reject_post_3p_requests": 9.25,
+  "median_reject_post_3p_domains": 4.0,
+  "median_reject_post_tracker_requests": 1.25,
+  "median_reject_post_tracker_domains": 1.25,
+  "median_reject_post_tracker_cookies_added": 0.0,
+  "median_reject_post_tracker_cookies_present": 14.5,
+  "median_reject_pre_3p_requests": 66.5,
+  "median_accept_post_3p_requests": 18.75,
+  "median_accept_post_3p_domains": 8.5,
+  "median_accept_post_tracker_requests": 9.0,
+  "median_accept_post_tracker_domains": 4.0,
+  "median_accept_post_tracker_cookies_added": 4.5,
+  "median_accept_post_tracker_cookies_present": 24.5,
+  "median_accept_pre_3p_requests": 68.25,
+  "median_control_post_3p_requests": 1.5,
+  "median_control_post_3p_domains": 1.0,
+  "median_control_post_tracker_requests": 0.0,
+  "median_control_post_tracker_domains": 0.0,
+  "median_control_post_tracker_cookies_added": 0.0,
+  "median_control_post_tracker_cookies_present": 14.75,
+  "median_control_pre_3p_requests": 69.25,
+  "sites_with_tracker_requests_after_reject": 16,
+  "sites_with_tracking_before_decision": 22,
+  "median_control_pre_tracker_requests": 17.25,
+  "sites_with_new_tracker_domains_after_reject": 2,
+  "top_tracker_domains_after_reject": [
+    [
+      "linkedin.com",
+      9
+    ],
+    [
+      "clarity.ms",
+      8
+    ],
+    [
+      "tiktok.com",
+      5
+    ],
+    [
+      "doubleclick.net",
+      4
+    ],
+    [
+      "googlesyndication.com",
+      4
+    ],
+    [
+      "bing.com",
+      3
+    ],
+    [
+      "google-analytics.com",
+      3
+    ],
+    [
+      "google.com",
+      3
+    ]
+  ],
+  "top_domains_new_after_reject": [
+    [
+      "googlesyndication.com",
+      2
+    ],
+    [
+      "adsrvr.org",
+      1
+    ],
+    [
+      "amazon-adsystem.com",
+      1
+    ],
+    [
+      "casalemedia.com",
+      1
+    ],
+    [
+      "google-analytics.com",
+      1
+    ],
+    [
+      "reddit.com",
+      1
+    ],
+    [
+      "redditstatic.com",
+      1
+    ],
+    [
+      "rubiconproject.com",
+      1
+    ],
+    [
+      "t.co",
+      1
+    ],
+    [
+      "tapad.com",
+      1
+    ]
+  ],
+  "wilcoxon_reject_vs_accept_post_tracker_requests": {
+    "n": 30,
+    "median_diff": -5.25,
+    "p": 0.0011768659106247401
+  },
+  "wilcoxon_reject_vs_accept_post_3p_requests": {
+    "n": 30,
+    "median_diff": -9.5,
+    "p": 0.00037434919228201453
+  },
+  "wilcoxon_reject_vs_control_post_tracker_requests": {
+    "n": 30,
+    "median_diff": 0.0,
+    "p": 0.0008854922673572252
+  },
+  "wilcoxon_reject_vs_control_post_3p_requests": {
+    "n": 30,
+    "median_diff": 4.25,
+    "p": 9.500852782339919e-05
+  },
+  "wilcoxon_accept_vs_control_post_tracker_requests": {
+    "n": 30,
+    "median_diff": 7.5,
+    "p": 8.263388776833152e-06
+  },
+  "wilcoxon_accept_vs_control_post_3p_requests": {
+    "n": 30,
+    "median_diff": 13.25,
+    "p": 1.726772765612998e-06
+  },
+  "pre_window_relative_spread_median": 0.019158835872639356,
+  "repeats": 2,
+  "sites_same_class_every_repeat": "29/30"
+}

@@ -1,0 +1,774 @@
+{
+    "website": "https://airvpn.org",
+    "date": "2026-11-13T19:12:09.945507",
+    "intended_consent_decision": "deny",
+    "actual_consent_action": "unavailable",
+    "baseline": {
+        "total_requests": 82,
+        "different_host_requests": 0,
+        "unique_external_hosts": 0,
+        "cookies": [
+            {
+                "name": "PHPSESSID",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ips4_guestTime",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__Host-referred_by",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": 1797206944.1451,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "ips4_ipsTimezone",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ips4_hasJS",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": 1794701350,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:09:03.604828",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.171519",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.172847",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.173858",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.174854",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.175853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.176852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.177853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.178854",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.180857",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.181853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.182852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.183853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.183853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.183853",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.184852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.184852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.184852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.184852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.184852",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.185851",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.185851",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.185851",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.185851",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.186851",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.187366",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.187366",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.187366",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.187366",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.187366",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.188432",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.188432",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.189757",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.189757",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.190939",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.190939",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.190939",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.190939",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.191952",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.192950",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.192950",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.192950",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.192950",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.192950",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.193951",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.195349",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.195349",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.195349",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.195349",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.195349",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.196348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.197348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.197348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.197348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.197348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.197348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:04.198348",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:05.029057",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:05.030059",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:10.177420",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:09:40.261609",
+                "phase": "baseline",
+                "hostname": "airvpn.org",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            }
+        ]
+    },
+    "after_consent_decision": {
+        "total_requests": 0,
+        "different_host_requests": 0,
+        "unique_external_hosts": 0,
+        "cookies": [
+            {
+                "name": "PHPSESSID",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ips4_guestTime",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__Host-referred_by",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": 1797206944.1451,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "ips4_ipsTimezone",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ips4_hasJS",
+                "domain": "airvpn.org",
+                "path": "/",
+                "expires": 1794701350,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            }
+        ],
+        "requests": []
+    },
+    "cookie_changes": {
+        "added": [],
+        "removed": [],
+        "changed": []
+    }
+}

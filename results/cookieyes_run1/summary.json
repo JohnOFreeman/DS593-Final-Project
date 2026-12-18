@@ -1,0 +1,136 @@
+{
+  "sites_total": 42,
+  "sites_cmp_detected": 42,
+  "sites_banner_seen": 42,
+  "sites_reject_verified": 21,
+  "sites_accept_verified": 38,
+  "sites_usable": 21,
+  "action_methods_reject": [
+    [
+      "banner_button",
+      17
+    ],
+    [
+      "generic_text",
+      15
+    ],
+    [
+      "preference_center_toggles",
+      6
+    ],
+    [
+      "failed",
+      4
+    ]
+  ],
+  "classes": [
+    [
+      "excluded",
+      21
+    ],
+    [
+      "opt_in (control\u2248reject<accept)",
+      14
+    ],
+    [
+      "reject_reduces_but_trackers_remain",
+      7
+    ]
+  ],
+  "runs_total": 252,
+  "runs_ok": 252,
+  "median_run_seconds": 34.735,
+  "median_reject_post_3p_requests": 3.0,
+  "median_reject_post_3p_domains": 2.0,
+  "median_reject_post_tracker_requests": 0.0,
+  "median_reject_post_tracker_domains": 0.0,
+  "median_reject_post_tracker_cookies_added": 0.0,
+  "median_reject_post_tracker_cookies_present": 4.0,
+  "median_reject_pre_3p_requests": 56.0,
+  "median_accept_post_3p_requests": 43.0,
+  "median_accept_post_3p_domains": 14.5,
+  "median_accept_post_tracker_requests": 20.5,
+  "median_accept_post_tracker_domains": 8.0,
+  "median_accept_post_tracker_cookies_added": 15.0,
+  "median_accept_post_tracker_cookies_present": 29.0,
+  "median_accept_pre_3p_requests": 57.0,
+  "median_control_post_3p_requests": 0.0,
+  "median_control_post_3p_domains": 0.0,
+  "median_control_post_tracker_requests": 0.0,
+  "median_control_post_tracker_domains": 0.0,
+  "median_control_post_tracker_cookies_added": 0.0,
+  "median_control_post_tracker_cookies_present": 5.0,
+  "median_control_pre_3p_requests": 57.0,
+  "sites_with_tracker_requests_after_reject": 7,
+  "sites_with_tracking_before_decision": 14,
+  "median_control_pre_tracker_requests": 3.0,
+  "sites_with_new_tracker_domains_after_reject": 0,
+  "top_tracker_domains_after_reject": [
+    [
+      "googlesyndication.com",
+      4
+    ],
+    [
+      "zoominfo.com",
+      2
+    ],
+    [
+      "hotjar.com",
+      2
+    ],
+    [
+      "google-analytics.com",
+      2
+    ],
+    [
+      "linkedin.com",
+      2
+    ],
+    [
+      "hotjar.io",
+      2
+    ],
+    [
+      "licdn.com",
+      1
+    ],
+    [
+      "reddit.com",
+      1
+    ]
+  ],
+  "top_domains_new_after_reject": [],
+  "wilcoxon_reject_vs_accept_post_tracker_requests": {
+    "n": 21,
+    "median_diff": -19.5,
+    "p": 5.949326652303364e-05
+  },
+  "wilcoxon_reject_vs_accept_post_3p_requests": {
+    "n": 21,
+    "median_diff": -33.0,
+    "p": 5.941682973416533e-05
+  },
+  "wilcoxon_reject_vs_control_post_tracker_requests": {
+    "n": 21,
+    "median_diff": 0.0,
+    "p": 0.23672357063785732
+  },
+  "wilcoxon_reject_vs_control_post_3p_requests": {
+    "n": 21,
+    "median_diff": 2.5,
+    "p": 0.0004949705565151897
+  },
+  "wilcoxon_accept_vs_control_post_tracker_requests": {
+    "n": 21,
+    "median_diff": 19.5,
+    "p": 9.5367431640625e-07
+  },
+  "wilcoxon_accept_vs_control_post_3p_requests": {
+    "n": 21,
+    "median_diff": 38.0,
+    "p": 9.5367431640625e-07
+  },
+  "pre_window_relative_spread_median": 0.006289308176100629,
+  "repeats": 2,
+  "sites_same_class_every_repeat": "20/21"
+}

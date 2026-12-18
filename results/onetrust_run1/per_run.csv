@@ -1,0 +1,301 @@
+site,name,arm,rep,status,action_method,consent_verified,cmp,onetrust_banner_visible,banner_visible,duration_s,failed_requests,pre_requests,pre_3p_requests,pre_3p_domains,pre_tracker_requests,pre_tracker_domains,post_requests,post_3p_requests,post_3p_domains,post_tracker_requests,post_tracker_domains,post_cookies_added,post_3p_cookies_added,post_tracker_cookies_added,post_tracker_cookies_present,cookie_expiry_refreshes,post_tracker_domains_list
+orangetheory.com,Orange Theory Fitness,reject,0,ok,banner_button,verified,onetrust,True,,36.41,1,274,222,46,86,23,12,11,3,11,3,1,0,0,66,1,bing.com clarity.ms tiktok.com
+amplifonusa.com,Amplifon,control,1,ok,none,verified,onetrust,True,,38.77,4,242,124,28,53,11,0,0,0,0,0,0,0,0,24,0,
+bt.com,BT Group,accept,1,ok,banner_button,verified,onetrust,True,,38.8,1,56,14,3,0,0,4,4,3,3,2,2,0,2,2,0,doubleclick.net google.com
+honda.com,Honda,reject,1,ok,failed,unknown,unknown,False,,41.55,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+protiviti.com,Protiviti,accept,0,ok,preference_center_toggles,verified,onetrust,True,,43.98,2,107,56,19,38,13,11,11,5,9,4,0,0,0,44,2,adsrvr.org clarity.ms google.com linkedin.com
+electrolux.com,Electrolux,reject,1,error,,,,,,1.08,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+copeland.com,Copeland LP,control,1,ok,none,verified,unknown,False,,45.2,2,247,153,20,82,12,2,2,1,2,1,0,0,0,31,0,stackadapt.com
+alpiq.com,Alpiq,reject,0,ok,banner_button,verified,onetrust,True,,30.28,0,28,8,2,0,0,1,1,1,0,0,0,0,0,0,0,
+grantthornton.com,Grant Thornton,accept,1,ok,banner_button,verified,onetrust,True,,33.42,1,163,108,31,34,15,12,12,10,5,5,2,1,2,50,3,2o7.net clarity.ms doubleclick.net google-analytics.com linkedin.com
+deloitte.com,Deloitte,control,1,ok,none,verified,onetrust,True,,35.17,0,116,41,13,5,3,0,0,0,0,0,0,0,0,7,0,
+deloitte.com,Deloitte,accept,1,ok,banner_button,verified,onetrust,True,,34.97,0,131,56,13,5,3,2,2,1,0,0,0,0,0,7,0,
+deloitte.com,Deloitte,accept,0,ok,banner_button,verified,onetrust,True,,34.8,0,117,41,13,5,3,0,0,0,0,0,0,0,0,7,0,
+andanet.com,Anda,reject,1,ok,banner_button,verified,onetrust,True,,35.23,3,117,100,23,32,10,8,8,5,5,3,0,0,0,30,0,clarity.ms doubleclick.net linkedin.com
+alpiq.com,Alpiq,accept,1,ok,banner_button,verified,onetrust,True,,30.39,1,28,8,2,0,0,10,10,6,7,4,8,6,8,8,0,doubleclick.net google.com licdn.com linkedin.com
+vfsglobal.com,VFS Global,control,0,ok,none,verified,onetrust,True,,32.25,0,83,17,5,2,1,0,0,0,0,0,0,0,0,1,0,
+ingrammicro.com,Ingram Micro,control,1,error,,,,,,0.3,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+amplifonusa.com,Amplifon,accept,1,ok,banner_button,verified,onetrust,True,,32.64,11,227,129,28,53,11,117,117,22,43,8,28,14,23,47,1,adsrvr.org bing.com clarity.ms doubleclick.net facebook.net licdn.com tapad.com zoominfo.com
+iberia.com,Iberia,control,0,ok,none,verified,onetrust,True,,31.16,1,96,85,14,52,9,10,10,3,8,2,0,0,0,9,0,quantummetric.com tiktok.com
+migros.ch,Migros,reject,1,ok,failed,unknown,unknown,False,,38.98,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+aircanada.com,Air Canada,accept,1,ok,banner_button,verified,unknown,False,,41.2,0,258,158,22,64,9,21,18,5,5,1,0,0,0,28,3,tiktok.com
+mews.com,Mews,accept,1,ok,failed,default_on,unknown,False,,41.0,5,166,81,28,30,11,2,2,1,2,1,0,0,0,45,0,clarity.ms
+grantthornton.com,Grant Thornton,reject,1,ok,banner_button,verified,onetrust,True,,33.5,1,164,109,31,34,15,8,8,6,4,4,1,1,1,36,0,clarity.ms doubleclick.net google-analytics.com linkedin.com
+mews.com,Mews,reject,1,ok,failed,unknown,unknown,False,,39.67,7,167,81,28,30,11,3,3,2,2,1,0,0,0,45,0,clarity.ms
+web.com,Web.com,accept,0,ok,failed,default_on,unknown,False,,40.05,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+smartpension.co.uk,Smart Pension,accept,1,ok,failed,default_on,unknown,False,,45.0,0,81,80,18,20,7,4,4,1,4,1,0,0,0,19,0,clarity.ms
+cleverbridge.com,Cleverbridge,accept,0,ok,banner_button,verified,onetrust,True,,41.05,3,132,65,19,24,8,14,14,8,5,3,2,0,0,33,4,clarity.ms linkedin.com reddit.com
+mews.com,Mews,reject,0,ok,failed,unknown,unknown,False,,41.95,6,166,80,28,29,11,3,3,1,3,1,0,0,0,45,0,clarity.ms
+copeland.com,Copeland LP,control,0,ok,none,verified,unknown,False,,42.94,2,248,154,20,83,12,2,2,1,2,1,0,0,0,31,0,stackadapt.com
+ingrammicro.com,Ingram Micro,accept,1,error,,,,,,1.38,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+mews.com,Mews,control,0,ok,none,verified,unknown,False,,42.28,6,167,81,28,30,11,2,2,1,2,1,0,0,0,45,0,clarity.ms
+randstadusa.com,Randstad,reject,0,ok,banner_button,verified,onetrust,True,,35.53,0,55,15,3,0,0,1,1,1,0,0,0,0,0,0,0,
+carrefour.com,Carrefour,reject,0,ok,banner_button,verified,onetrust,True,,31.58,0,66,18,6,0,0,4,4,3,0,0,0,0,0,0,0,
+dhl.com,DHL,control,1,error,,,,,,0.66,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+dhl.com,DHL,accept,0,error,,,,,,0.48,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+hyundaiusa.com,Hyundai,reject,0,ok,preference_center_toggles,verified,onetrust,True,,51.66,8,365,315,63,113,29,228,189,18,26,4,1,0,1,86,1,doubleclick.net google.com snapchat.com tiktok.com
+britishcouncil.us,British Council,reject,0,error,,,,,,0.48,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+bt.com,BT Group,control,0,ok,none,verified,onetrust,True,,35.34,2,57,14,3,0,0,0,0,0,0,0,0,0,0,0,0,
+alpiq.com,Alpiq,control,1,ok,none,verified,onetrust,True,,31.74,0,28,8,2,0,0,0,0,0,0,0,0,0,0,0,0,
+neuillysurseine.fr,City of Neuilly,control,0,ok,none,verified,onetrust,True,,32.27,0,59,18,4,0,0,0,0,0,0,0,0,0,0,0,0,
+iberia.com,Iberia,accept,0,ok,banner_button,verified,onetrust,True,,33.7,2,104,93,14,60,9,74,72,11,52,6,18,8,13,22,3,adnxs.com doubleclick.net google.com googleadservices.com quantummetric.com tiktok.com
+cemig.com.br,Cemig,reject,1,ok,failed,unknown,unknown,False,,43.75,0,52,3,2,0,0,5,0,0,0,0,0,0,0,0,0,
+jll.com,JLL Industries,reject,0,ok,banner_button,verified,onetrust,True,,31.61,1,71,47,8,2,1,19,19,1,0,0,0,0,0,0,0,
+britishcouncil.us,British Council,accept,0,error,,,,,,0.36,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+anthonynolan.org,Anthony Nolan,reject,1,ok,banner_button,verified,onetrust,True,,31.05,0,72,32,9,2,1,1,1,1,0,0,0,0,0,5,0,
+eolo.it,Eolo,accept,1,ok,banner_button,verified,onetrust,True,,32.75,0,107,63,17,8,3,66,60,14,39,7,26,6,14,20,0,amazon-adsystem.com bing.com doubleclick.net facebook.net hotjar.com tiktok.com tiktokw.us
+neuillysurseine.fr,City of Neuilly,accept,0,ok,banner_button,verified,onetrust,True,,30.77,0,59,18,4,0,0,1,1,1,0,0,0,0,0,0,0,
+web.com,Web.com,control,1,ok,none,verified,unknown,False,,38.78,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+grantthornton.com,Grant Thornton,control,0,ok,none,verified,onetrust,True,,30.64,1,163,108,31,34,15,3,3,1,3,1,0,0,0,48,0,clarity.ms
+cleverbridge.com,Cleverbridge,reject,1,ok,banner_button,contradicted,onetrust,True,,32.06,2,127,65,19,24,8,14,14,8,5,3,2,0,0,33,4,clarity.ms linkedin.com reddit.com
+progress.com,Progress Software,reject,1,ok,preference_center_toggles,verified,onetrust,True,,35.19,1,107,73,22,21,8,21,19,7,14,5,0,0,0,21,1,bing.com clarity.ms google.com t.co twitter.com
+vanquis.com,Vanquis Banking,control,1,ok,none,verified,unknown,False,,39.12,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+gore.com,WL Gore,reject,1,ok,banner_button,verified,onetrust,True,,34.17,1,152,81,20,19,8,23,21,2,20,1,0,0,0,16,0,googlesyndication.com
+web.com,Web.com,reject,1,ok,failed,unknown,unknown,False,,40.41,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+smartpension.co.uk,Smart Pension,reject,0,ok,failed,unknown,unknown,False,,44.95,0,80,79,17,19,6,3,3,1,3,1,0,0,0,19,0,clarity.ms
+eolo.it,Eolo,reject,0,ok,banner_button,verified,onetrust,True,,33.41,1,107,63,17,8,3,9,9,4,0,0,0,0,0,6,0,
+wipro.com,Wipro,control,0,ok,none,verified,onetrust,True,,33.08,1,93,36,7,0,0,0,0,0,0,0,0,0,0,1,0,
+hyundaiusa.com,Hyundai,reject,1,ok,preference_center_toggles,verified,onetrust,True,,48.86,8,364,314,62,110,28,247,205,18,33,4,1,0,1,84,2,doubleclick.net google.com snapchat.com tiktok.com
+migros.ch,Migros,control,1,ok,none,verified,unknown,False,,39.25,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+orangetheory.com,Orange Theory Fitness,reject,1,ok,banner_button,verified,onetrust,True,,32.0,1,278,226,47,87,23,11,10,4,10,4,1,0,0,66,1,adroll.com bing.com clarity.ms tiktok.com
+pfizer.com,Pfizer,accept,0,ok,failed,default_on,unknown,False,,38.59,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+millerknoll.com,Miller Knoll,accept,1,ok,failed,default_on,unknown,False,,39.12,2,54,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+boehringer-ingelheim.com,Boehringer Ingelheim,reject,1,ok,failed,unknown,unknown,False,,38.66,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+wipro.com,Wipro,reject,1,ok,banner_button,verified,onetrust,True,,31.39,3,93,36,7,0,0,92,35,7,0,0,0,0,0,1,1,
+bt.com,BT Group,accept,0,ok,banner_button,verified,onetrust,True,,31.56,2,59,14,3,0,0,5,4,3,3,2,2,0,2,2,0,doubleclick.net google.com
+mews.com,Mews,control,1,ok,none,verified,unknown,False,,39.06,7,166,80,28,29,11,4,4,2,3,1,0,0,0,45,0,clarity.ms
+grantthornton.com,Grant Thornton,reject,0,ok,banner_button,verified,onetrust,True,,31.16,1,152,97,29,23,13,7,7,5,3,3,1,1,1,27,0,doubleclick.net google-analytics.com linkedin.com
+kaercher.com,Kärcher,reject,1,ok,banner_button,verified,onetrust,True,,29.86,0,43,40,4,0,0,1,1,1,0,0,0,0,0,0,0,
+andanet.com,Anda,reject,0,ok,banner_button,verified,onetrust,True,,32.39,3,116,98,22,32,10,8,8,5,5,3,0,0,0,30,0,clarity.ms doubleclick.net linkedin.com
+southwest.com,Southwest,reject,1,ok,preference_center_opened_via_api,contradicted,onetrust,True,,38.47,1,232,140,29,57,13,6,5,3,2,1,1,0,1,20,3,quantummetric.com
+onetrust.com,OneTrust,reject,1,ok,banner_button,verified,onetrust,True,,30.5,0,146,98,26,38,11,22,20,6,16,4,0,0,0,24,1,6sc.co clarity.ms googlesyndication.com linkedin.com
+progress.com,Progress Software,control,0,ok,none,verified,onetrust,True,,30.12,1,116,82,22,21,8,5,5,3,5,3,0,0,0,29,1,clarity.ms t.co twitter.com
+dhl.com,DHL,control,0,error,,,,,,0.48,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+migros.ch,Migros,reject,0,ok,failed,unknown,unknown,False,,39.09,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+bt.com,BT Group,reject,1,ok,banner_button,verified,onetrust,True,,31.44,2,57,14,3,0,0,0,0,0,0,0,0,0,0,0,0,
+boehringer-ingelheim.com,Boehringer Ingelheim,control,1,ok,none,verified,unknown,False,,38.83,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+resmed.com,ResMed,control,0,ok,none,verified,unknown,False,,38.42,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+eolo.it,Eolo,accept,0,ok,banner_button,verified,onetrust,True,,32.31,1,107,64,17,8,3,73,67,14,39,7,26,6,14,20,0,amazon-adsystem.com bing.com doubleclick.net facebook.net hotjar.com tiktok.com tiktokw.us
+kaercher.com,Kärcher,accept,0,ok,banner_button,verified,onetrust,True,,30.05,1,43,40,4,0,0,27,25,10,16,6,29,10,17,17,0,demdex.net doubleclick.net everesttech.net facebook.net licdn.com linkedin.com
+southwest.com,Southwest,accept,0,ok,banner_button,verified,onetrust,True,,36.2,1,213,123,28,41,12,6,5,3,2,1,1,0,1,20,3,quantummetric.com
+orangetheory.com,Orange Theory Fitness,accept,1,ok,banner_button,verified,onetrust,True,,31.17,1,277,225,46,87,23,8,7,3,7,3,1,0,0,66,2,adroll.com clarity.ms tiktok.com
+serco.com,Serco,accept,1,ok,failed,default_on,unknown,False,,38.64,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+eolo.it,Eolo,control,0,ok,none,verified,onetrust,True,,31.94,1,108,64,17,8,3,5,5,1,0,0,0,0,0,6,0,
+cemig.com.br,Cemig,accept,0,ok,failed,default_on,unknown,False,,40.36,0,52,3,2,0,0,4,0,0,0,0,0,0,0,0,0,
+southwest.com,Southwest,accept,1,ok,banner_button,verified,onetrust,True,,36.53,2,232,139,29,57,13,6,5,3,2,1,1,0,1,20,3,quantummetric.com
+copeland.com,Copeland LP,accept,1,ok,banner_button,verified,onetrust,True,,39.5,2,247,153,20,82,12,16,16,8,11,6,3,0,3,34,0,clarity.ms doubleclick.net google-analytics.com google.com linkedin.com stackadapt.com
+carrefour.com,Carrefour,control,1,ok,none,verified,onetrust,True,,30.47,0,66,18,6,0,0,0,0,0,0,0,0,0,0,0,0,
+neuillysurseine.fr,City of Neuilly,reject,1,ok,banner_button,verified,onetrust,True,,31.27,0,59,18,4,0,0,1,1,1,0,0,0,0,0,0,0,
+wipro.com,Wipro,accept,0,ok,banner_button,verified,onetrust,True,,31.19,15,93,36,7,0,0,192,121,23,49,10,29,17,25,26,0,6sc.co adnxs.com bing.com clarity.ms doubleclick.net google.com hotjar.com licdn.com linkedin.com omtrdc.net
+barnesandnoble.com,Barnes & Noble,accept,0,ok,banner_button,verified,onetrust,True,,41.34,1,336,327,18,4,2,14,13,5,3,2,1,1,1,4,1,doubleclick.net google-analytics.com
+vanquis.com,Vanquis Banking,accept,0,ok,failed,default_on,unknown,False,,39.02,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+millerknoll.com,Miller Knoll,control,0,ok,none,verified,unknown,False,,39.22,2,54,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+grantthornton.com,Grant Thornton,control,1,ok,none,verified,onetrust,True,,29.98,1,163,108,31,34,15,4,4,1,4,1,0,0,0,48,0,clarity.ms
+iberia.com,Iberia,accept,1,ok,banner_button,verified,onetrust,True,,31.5,2,95,84,14,51,9,59,57,11,37,6,18,8,13,22,3,adnxs.com doubleclick.net google.com googleadservices.com quantummetric.com tiktok.com
+cemig.com.br,Cemig,reject,0,ok,failed,unknown,unknown,False,,40.95,0,50,3,2,0,0,4,0,0,0,0,0,0,0,0,0,
+hyundaiusa.com,Hyundai,control,1,ok,none,verified,onetrust,True,,37.38,8,382,332,64,125,29,4,4,2,2,1,0,0,0,87,0,tiktok.com
+migros.ch,Migros,accept,0,ok,failed,default_on,unknown,False,,38.59,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+southwest.com,Southwest,control,0,ok,none,verified,onetrust,True,,35.94,1,232,136,29,55,13,2,2,1,2,1,0,0,0,19,0,quantummetric.com
+electrolux.com,Electrolux,accept,1,error,,,,,,0.89,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+web.com,Web.com,accept,1,ok,failed,default_on,unknown,False,,38.92,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+amplifonusa.com,Amplifon,control,0,ok,none,verified,onetrust,True,,30.72,5,281,143,28,53,11,0,0,0,0,0,0,0,0,23,0,
+mtch.com,Match Group,control,0,ok,none,verified,onetrust,True,,31.33,0,140,20,7,0,0,0,0,0,0,0,0,0,0,1,0,
+copeland.com,Copeland LP,reject,0,ok,banner_button,contradicted,onetrust,True,,36.88,2,247,153,18,64,10,11,11,7,7,5,0,0,0,31,0,clarity.ms doubleclick.net google-analytics.com linkedin.com stackadapt.com
+alpiq.com,Alpiq,accept,0,ok,banner_button,verified,onetrust,True,,31.66,1,28,8,2,0,0,10,10,6,7,4,8,6,8,8,0,doubleclick.net google.com licdn.com linkedin.com
+barnesandnoble.com,Barnes & Noble,control,1,ok,none,verified,onetrust,True,,40.39,1,335,325,18,4,2,1,1,1,0,0,0,0,0,4,0,
+jll.com,JLL Industries,accept,0,ok,banner_button,verified,onetrust,True,,34.83,2,70,46,8,2,1,132,125,22,61,13,56,30,37,37,0,6sc.co bing.com clarity.ms demdex.net doubleclick.net facebook.net licdn.com linkedin.com optimizely.com qualtrics.com reddit.com redditstatic.com stackadapt.com
+iberia.com,Iberia,reject,0,ok,preference_center,verified,onetrust,True,,34.41,1,96,85,14,52,9,16,16,4,11,2,0,0,0,9,1,quantummetric.com tiktok.com
+onetrust.com,OneTrust,accept,1,ok,banner_button,verified,onetrust,True,,30.59,0,146,98,26,38,11,59,54,14,37,9,1,1,1,24,6,6sc.co adnxs.com bing.com clarity.ms doubleclick.net googleadservices.com linkedin.com reddit.com zoominfo.com
+carrefour.com,Carrefour,accept,1,ok,banner_button,verified,onetrust,True,,29.77,1,66,18,6,0,0,14,14,8,5,3,5,0,5,5,0,doubleclick.net google-analytics.com google.com
+pfizer.com,Pfizer,accept,1,ok,failed,default_on,unknown,False,,38.55,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+cleardata.com,ClearData,control,0,ok,none,verified,onetrust,True,,33.27,1,174,143,36,33,8,13,13,3,0,0,0,0,0,43,0,
+serco.com,Serco,accept,0,ok,failed,default_on,unknown,False,,38.56,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+amtrak.com,Amtrak,accept,0,ok,preference_center_opened_via_api,verified,onetrust,True,,43.7,0,412,298,44,104,23,111,105,13,32,7,14,0,5,58,3,doubleclick.net googleadservices.com linkedin.com pinterest.com snapchat.com t.co twitter.com
+millerknoll.com,Miller Knoll,control,1,ok,none,verified,unknown,False,,38.94,2,54,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+britishcouncil.us,British Council,accept,1,error,,,,,,1.31,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+southwest.com,Southwest,reject,0,ok,preference_center_opened_via_api,contradicted,onetrust,True,,37.61,1,207,116,28,41,12,9,8,4,2,1,1,0,1,20,3,quantummetric.com
+copeland.com,Copeland LP,accept,0,ok,banner_button,verified,onetrust,True,,38.58,2,249,155,18,66,10,14,14,8,9,6,3,0,3,34,0,clarity.ms doubleclick.net google-analytics.com google.com linkedin.com stackadapt.com
+electrolux.com,Electrolux,accept,0,error,,,,,,1.2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+deloitte.com,Deloitte,reject,1,ok,banner_button,verified,onetrust,True,,31.73,0,117,41,13,5,3,0,0,0,0,0,0,0,0,6,0,
+drax.com,Drax Group,control,0,ok,none,verified,onetrust,True,,29.89,7,161,97,18,50,12,15,15,3,15,3,0,0,0,25,1,6sc.co t.co twitter.com
+westrock.com,WestRock,accept,0,ok,banner_button,verified,onetrust,True,,32.66,1,117,54,21,14,6,7,6,5,2,2,0,0,0,22,0,bing.com stackadapt.com
+bond.edu.au,Bond University,control,0,ok,none,verified,onetrust,True,,35.28,6,123,74,20,39,10,13,13,5,5,3,0,0,0,21,0,outbrain.com snapchat.com tiktok.com
+pfizer.com,Pfizer,control,0,ok,none,verified,unknown,False,,40.95,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+serco.com,Serco,control,1,ok,none,verified,unknown,False,,39.39,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+andanet.com,Anda,accept,0,ok,banner_button,verified,onetrust,True,,36.67,1,97,79,19,30,10,6,6,3,4,2,0,0,0,27,0,clarity.ms linkedin.com
+deloitte.com,Deloitte,control,0,ok,none,verified,onetrust,True,,35.25,0,117,41,13,5,3,0,0,0,0,0,0,0,0,7,0,
+grantthornton.com,Grant Thornton,accept,0,ok,banner_button,verified,onetrust,True,,30.45,1,152,97,29,23,13,11,11,9,4,4,2,1,2,37,3,2o7.net doubleclick.net google-analytics.com linkedin.com
+neuillysurseine.fr,City of Neuilly,control,1,ok,none,verified,onetrust,True,,30.48,0,59,18,4,0,0,0,0,0,0,0,0,0,0,0,0,
+cleverbridge.com,Cleverbridge,control,0,ok,none,verified,onetrust,True,,30.72,9,125,65,19,24,8,0,0,0,0,0,0,0,0,33,0,
+vanquis.com,Vanquis Banking,reject,0,ok,failed,unknown,unknown,False,,38.78,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+schindler.com,Schindler,reject,0,ok,failed,unknown,unknown,False,,38.72,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+millerknoll.com,Miller Knoll,reject,0,ok,failed,unknown,unknown,False,,39.16,2,54,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+anthonynolan.org,Anthony Nolan,accept,0,ok,banner_button,verified,onetrust,True,,30.56,0,72,32,9,2,1,114,109,32,64,17,57,26,37,41,5,ads-twitter.com bing.com clarity.ms doubleclick.net facebook.net google.com hotjar.com licdn.com pinterest.com quantserve.com reddit.com redditstatic.com stackadapt.com t.co tiktok.com tiktokw.us twitter.com
+aircanada.com,Air Canada,control,0,ok,none,verified,onetrust,True,,34.89,0,231,144,23,62,10,23,12,5,3,2,4,0,1,28,3,demdex.net tiktok.com
+vfsglobal.com,VFS Global,reject,1,ok,banner_button,verified,onetrust,True,,33.03,0,83,17,5,2,1,0,0,0,0,0,0,0,0,1,0,
+neuillysurseine.fr,City of Neuilly,reject,0,ok,banner_button,verified,onetrust,True,,31.31,0,59,18,4,0,0,1,1,1,0,0,0,0,0,0,0,
+vfsglobal.com,VFS Global,accept,1,ok,banner_button,verified,onetrust,True,,32.78,0,83,17,5,2,1,21,21,5,14,4,13,8,13,14,0,bing.com clarity.ms doubleclick.net google.com
+dhl.com,DHL,reject,0,error,,,,,,0.41,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+resmed.com,ResMed,reject,0,ok,failed,unknown,unknown,False,,38.56,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+vanquis.com,Vanquis Banking,reject,1,ok,failed,unknown,unknown,False,,39.25,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+amplifonusa.com,Amplifon,reject,1,ok,banner_button,partial,onetrust,True,,30.5,3,241,143,28,53,11,19,19,2,1,1,3,0,1,25,0,googlesyndication.com
+westrock.com,WestRock,reject,1,ok,banner_button,verified,onetrust,True,,33.31,1,124,61,21,15,6,12,11,6,1,1,0,0,0,22,0,bing.com
+onetrust.com,OneTrust,control,1,ok,none,verified,onetrust,True,,30.08,0,146,98,26,38,11,17,16,5,12,3,0,0,0,24,0,6sc.co doubleclick.net googleadservices.com
+westrock.com,WestRock,reject,0,ok,banner_button,verified,onetrust,True,,32.14,1,117,54,21,14,6,8,7,6,2,2,0,0,0,22,0,bing.com stackadapt.com
+britishcouncil.us,British Council,reject,1,error,,,,,,0.45,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+alpiq.com,Alpiq,control,0,ok,none,verified,onetrust,True,,30.72,0,28,8,2,0,0,0,0,0,0,0,0,0,0,0,0,
+amplifonusa.com,Amplifon,accept,0,ok,banner_button,verified,onetrust,True,,32.19,12,256,138,28,53,11,108,108,22,43,8,28,14,23,46,1,adsrvr.org bing.com clarity.ms doubleclick.net facebook.net licdn.com tapad.com zoominfo.com
+westrock.com,WestRock,control,1,ok,none,verified,onetrust,True,,31.11,1,117,54,21,14,6,2,2,2,1,1,0,0,0,22,0,stackadapt.com
+web.com,Web.com,reject,0,ok,failed,unknown,unknown,False,,38.73,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+andanet.com,Anda,accept,1,ok,banner_button,verified,onetrust,True,,30.42,1,96,78,19,30,10,7,7,3,4,2,0,0,0,27,0,clarity.ms linkedin.com
+boehringer-ingelheim.com,Boehringer Ingelheim,control,0,ok,none,verified,unknown,False,,38.5,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+bond.edu.au,Bond University,accept,1,ok,banner_button,verified,onetrust,True,,30.47,7,124,75,19,38,9,21,18,9,5,4,5,1,4,24,0,doubleclick.net linkedin.com outbrain.com snapchat.com
+schindler.com,Schindler,control,0,ok,none,verified,unknown,False,,38.36,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+drax.com,Drax Group,accept,0,ok,banner_button,verified,onetrust,True,,30.36,7,161,97,18,50,12,23,23,4,23,4,0,0,0,25,1,6sc.co linkedin.com t.co twitter.com
+ingrammicro.com,Ingram Micro,reject,0,error,,,,,,0.42,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+mtch.com,Match Group,reject,1,ok,preference_center,verified,onetrust,True,,32.31,0,142,20,7,0,0,4,4,2,0,0,0,0,0,1,0,
+vfsglobal.com,VFS Global,accept,0,ok,banner_button,verified,onetrust,True,,34.45,0,83,17,5,2,1,19,19,5,13,4,13,8,13,14,0,bing.com clarity.ms doubleclick.net google.com
+serco.com,Serco,reject,0,ok,failed,unknown,unknown,False,,38.98,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+pfizer.com,Pfizer,control,1,ok,none,verified,unknown,False,,38.8,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+amtrak.com,Amtrak,accept,1,ok,banner_button,verified,onetrust,True,,40.16,1,278,162,33,40,15,239,235,28,92,15,33,17,24,51,6,adnxs.com adsrvr.org amazon-adsystem.com demdex.net doubleclick.net facebook.net google-analytics.com googleadservices.com linkedin.com pinterest.com sc-static.net snapchat.com t.co tapad.com twitter.com
+electrolux.com,Electrolux,control,0,error,,,,,,0.7,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+onetrust.com,OneTrust,accept,0,ok,banner_button,verified,onetrust,True,,30.61,0,146,98,26,38,11,58,54,14,37,9,1,1,1,24,6,6sc.co adnxs.com bing.com clarity.ms doubleclick.net googleadservices.com linkedin.com reddit.com zoominfo.com
+resmed.com,ResMed,accept,0,ok,failed,default_on,unknown,False,,38.5,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+electrolux.com,Electrolux,reject,0,error,,,,,,0.67,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+gore.com,WL Gore,control,0,ok,none,verified,onetrust,True,,33.06,1,159,88,15,11,5,46,44,8,36,6,21,16,21,21,0,bing.com clarity.ms facebook.net google-analytics.com googlesyndication.com linkedin.com
+drax.com,Drax Group,reject,1,ok,banner_button,verified,onetrust,True,,37.14,7,153,96,18,50,12,17,17,4,17,4,0,0,0,25,1,6sc.co linkedin.com t.co twitter.com
+honda.com,Honda,reject,0,ok,failed,unknown,unknown,False,,39.3,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+barnesandnoble.com,Barnes & Noble,control,0,ok,none,verified,unknown,False,,41.11,1,336,326,18,4,2,1,1,1,0,0,0,0,0,4,0,
+andanet.com,Anda,control,1,ok,none,verified,onetrust,True,,34.17,3,118,100,22,32,10,7,7,2,4,1,0,0,0,30,0,clarity.ms
+mtch.com,Match Group,accept,1,ok,banner_button,verified,onetrust,True,,34.8,0,142,20,7,0,0,5,5,4,1,1,2,0,2,3,0,google-analytics.com
+cemig.com.br,Cemig,control,1,ok,none,verified,unknown,False,,47.42,0,52,3,2,0,0,3,0,0,0,0,0,0,0,0,0,
+gore.com,WL Gore,accept,1,ok,banner_button,verified,onetrust,True,,30.75,1,184,130,26,53,14,121,119,9,56,7,5,1,5,42,0,bing.com clarity.ms doubleclick.net google-analytics.com google.com googlesyndication.com linkedin.com
+vanquis.com,Vanquis Banking,accept,1,ok,failed,default_on,unknown,False,,39.8,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+onetrust.com,OneTrust,control,0,ok,none,verified,onetrust,True,,30.25,0,145,97,26,37,11,17,16,5,12,3,0,0,0,24,0,6sc.co doubleclick.net googleadservices.com
+gore.com,WL Gore,accept,0,ok,banner_button,verified,onetrust,True,,30.91,1,184,130,26,53,14,122,120,9,57,7,5,1,5,42,0,bing.com clarity.ms doubleclick.net google-analytics.com google.com googlesyndication.com linkedin.com
+serco.com,Serco,reject,1,ok,failed,unknown,unknown,False,,38.81,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+bond.edu.au,Bond University,reject,0,ok,banner_button,verified,onetrust,True,,34.12,6,120,71,19,38,9,22,21,8,8,4,0,0,0,20,0,linkedin.com outbrain.com snapchat.com tiktok.com
+progress.com,Progress Software,accept,1,ok,banner_button,verified,onetrust,True,,32.58,3,106,72,22,20,8,13,12,7,9,4,0,0,0,29,2,clarity.ms google.com t.co twitter.com
+mtch.com,Match Group,reject,0,ok,preference_center,verified,onetrust,True,,37.03,0,140,20,7,0,0,4,4,2,0,0,0,0,0,1,0,
+amtrak.com,Amtrak,reject,1,ok,preference_center_toggles_opened_via_api,verified,onetrust,True,,59.14,0,273,159,32,46,15,235,231,29,82,16,35,22,26,53,5,adnxs.com adsrvr.org amazon-adsystem.com casalemedia.com demdex.net doubleclick.net facebook.net google-analytics.com googleadservices.com googlesyndication.com linkedin.com pinterest.com rubiconproject.com t.co tapad.com twitter.com
+vanquis.com,Vanquis Banking,control,0,ok,none,verified,unknown,False,,39.25,0,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+randstadusa.com,Randstad,accept,1,ok,banner_button,verified,onetrust,True,,30.59,0,55,15,3,0,0,66,61,12,0,0,26,10,13,13,0,
+ingrammicro.com,Ingram Micro,control,0,error,,,,,,0.66,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+millerknoll.com,Miller Knoll,reject,1,ok,failed,unknown,unknown,False,,39.64,26,52,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+resmed.com,ResMed,reject,1,ok,failed,unknown,unknown,False,,38.52,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+migros.ch,Migros,accept,1,ok,failed,default_on,unknown,False,,38.69,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+drax.com,Drax Group,reject,0,ok,banner_button,verified,onetrust,True,,29.81,8,161,97,18,50,12,18,18,4,18,4,0,0,0,25,1,6sc.co linkedin.com t.co twitter.com
+kaercher.com,Kärcher,reject,0,ok,banner_button,verified,onetrust,True,,30.16,0,43,40,4,0,0,1,1,1,0,0,0,0,0,0,0,
+gore.com,WL Gore,control,1,ok,none,verified,onetrust,True,,31.11,1,150,79,19,31,10,55,53,13,24,6,17,16,16,37,0,casalemedia.com clarity.ms googlesyndication.com pubmatic.com rlcdn.com rubiconproject.com
+carrefour.com,Carrefour,reject,1,ok,banner_button,verified,onetrust,True,,33.59,0,66,18,6,0,0,4,4,3,0,0,0,0,0,0,0,
+pfizer.com,Pfizer,reject,0,ok,failed,unknown,unknown,False,,39.48,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+drax.com,Drax Group,accept,1,ok,banner_button,verified,onetrust,True,,30.42,7,161,97,18,50,12,23,23,4,23,4,0,0,0,25,1,6sc.co linkedin.com t.co twitter.com
+resmed.com,ResMed,accept,1,ok,failed,default_on,unknown,False,,38.81,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+honda.com,Honda,control,0,ok,none,verified,unknown,False,,38.48,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+barnesandnoble.com,Barnes & Noble,accept,1,ok,banner_button,verified,onetrust,False,,42.36,1,335,325,17,4,2,15,14,6,3,2,2,1,1,4,1,doubleclick.net google-analytics.com
+bt.com,BT Group,reject,0,ok,banner_button,verified,onetrust,True,,35.75,1,56,14,3,0,0,0,0,0,0,0,0,0,0,0,0,
+randstadusa.com,Randstad,control,0,ok,none,verified,onetrust,True,,33.12,0,55,15,3,0,0,0,0,0,0,0,0,0,0,0,0,
+jll.com,JLL Industries,control,0,ok,none,verified,onetrust,True,,31.66,1,67,43,8,2,1,0,0,0,0,0,0,0,0,0,0,
+vfsglobal.com,VFS Global,reject,0,ok,banner_button,verified,onetrust,True,,31.2,0,83,17,5,2,1,0,0,0,0,0,0,0,0,1,0,
+electrolux.com,Electrolux,control,1,error,,,,,,0.5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+protiviti.com,Protiviti,accept,1,ok,preference_center_toggles,verified,onetrust,True,,33.59,2,108,57,18,38,12,12,12,5,10,4,0,0,0,44,2,adsrvr.org clarity.ms google.com linkedin.com
+kaercher.com,Kärcher,accept,1,ok,banner_button,verified,onetrust,True,,29.59,0,43,40,4,0,0,26,24,10,15,6,29,10,17,17,0,demdex.net doubleclick.net everesttech.net facebook.net licdn.com linkedin.com
+boehringer-ingelheim.com,Boehringer Ingelheim,accept,1,ok,failed,default_on,unknown,False,,38.8,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+aircanada.com,Air Canada,reject,1,ok,preference_center_toggles,verified,onetrust,True,,39.5,0,235,146,22,63,9,34,19,7,7,2,4,0,1,28,4,demdex.net tiktok.com
+randstadusa.com,Randstad,control,1,ok,none,verified,onetrust,True,,31.39,0,55,15,3,0,0,0,0,0,0,0,0,0,0,0,0,
+hyundaiusa.com,Hyundai,accept,0,ok,preference_center_toggles,verified,onetrust,True,,42.06,10,250,201,40,42,13,324,281,46,88,24,52,25,39,87,8,adnxs.com adsrvr.org agkn.com amazon-adsystem.com bidswitch.net bing.com casalemedia.com doubleclick.net everesttech.net facebook.net google-analytics.com google.com hotjar.com omtrdc.net pubmatic.com reddit.com redditstatic.com rlcdn.com rubiconproject.com sc-static.net snapchat.com tapad.com tiktok.com tiktokw.us
+dhl.com,DHL,reject,1,error,,,,,,0.97,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+ingrammicro.com,Ingram Micro,accept,0,error,,,,,,1.36,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+iberia.com,Iberia,control,1,ok,none,verified,onetrust,True,,31.64,1,92,81,14,48,9,13,13,3,11,2,0,0,0,9,0,quantummetric.com tiktok.com
+gore.com,WL Gore,reject,0,ok,banner_button,verified,onetrust,True,,32.05,1,182,111,26,34,14,43,41,6,39,4,2,2,2,35,0,clarity.ms google-analytics.com googlesyndication.com linkedin.com
+andanet.com,Anda,control,0,ok,none,verified,onetrust,True,,31.92,2,99,81,19,32,10,5,5,2,3,1,0,0,0,27,0,clarity.ms
+alpiq.com,Alpiq,reject,1,ok,banner_button,verified,onetrust,True,,32.0,0,28,8,2,0,0,1,1,1,0,0,0,0,0,0,0,
+carrefour.com,Carrefour,accept,0,ok,banner_button,verified,onetrust,True,,34.52,1,66,18,6,0,0,14,14,8,5,3,5,0,5,5,0,doubleclick.net google-analytics.com google.com
+amtrak.com,Amtrak,reject,0,ok,banner_button,verified,onetrust,True,,43.8,0,236,122,28,27,11,136,132,27,82,16,35,24,26,46,5,adnxs.com adsrvr.org amazon-adsystem.com casalemedia.com demdex.net doubleclick.net facebook.net google-analytics.com googlesyndication.com linkedin.com pinterest.com reddit.com redditstatic.com rubiconproject.com t.co twitter.com
+aircanada.com,Air Canada,reject,0,ok,preference_center_toggles,verified,unknown,False,,47.52,0,248,148,22,63,9,20,16,5,7,1,0,0,0,24,3,tiktok.com
+britishcouncil.us,British Council,control,0,error,,,,,,0.33,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+mtch.com,Match Group,accept,0,ok,banner_button,verified,onetrust,True,,31.52,0,140,20,7,0,0,5,5,4,1,1,2,0,2,3,0,google-analytics.com
+randstadusa.com,Randstad,reject,1,ok,banner_button,verified,onetrust,True,,30.39,0,55,15,3,0,0,1,1,1,0,0,0,0,0,0,0,
+randstadusa.com,Randstad,accept,0,ok,banner_button,verified,onetrust,True,,30.39,0,55,15,3,0,0,58,53,12,0,0,26,10,13,13,0,
+cleardata.com,ClearData,accept,1,ok,banner_button,verified,onetrust,True,,33.41,1,176,145,36,33,8,119,119,38,77,24,55,46,48,90,0,3lift.com adnxs.com adroll.com ads-twitter.com adsrvr.org bidswitch.net casalemedia.com clarity.ms doubleclick.net google.com googleadservices.com linkedin.com openx.net outbrain.com pubmatic.com rlcdn.com rubiconproject.com smartadserver.com t.co taboola.com tapad.com twitter.com yahoo.com zoominfo.com
+westrock.com,WestRock,control,0,ok,none,verified,onetrust,True,,31.38,1,117,54,21,14,6,2,2,2,1,1,0,0,0,22,0,stackadapt.com
+millerknoll.com,Miller Knoll,accept,0,ok,failed,default_on,unknown,False,,39.17,2,54,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+schindler.com,Schindler,accept,0,ok,failed,default_on,unknown,False,,38.36,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+jll.com,JLL Industries,reject,1,ok,banner_button,verified,onetrust,True,,30.88,1,67,43,8,2,1,0,0,0,0,0,0,0,0,0,0,
+anthonynolan.org,Anthony Nolan,control,1,ok,none,verified,onetrust,True,,30.03,0,72,32,9,2,1,0,0,0,0,0,0,0,0,5,0,
+orangetheory.com,Orange Theory Fitness,control,1,ok,none,verified,onetrust,True,,32.36,1,279,227,47,87,23,2,2,1,2,1,1,0,0,69,0,tiktok.com
+barnesandnoble.com,Barnes & Noble,reject,0,ok,preference_center_toggles,verified,onetrust,True,,40.45,1,335,326,18,4,2,4,1,1,0,0,0,0,0,4,0,
+orangetheory.com,Orange Theory Fitness,control,0,ok,none,verified,onetrust,True,,31.7,1,283,231,47,91,24,2,2,1,2,1,1,0,0,67,0,tiktok.com
+aircanada.com,Air Canada,accept,0,ok,banner_button,verified,unknown,False,,42.72,0,242,149,22,64,9,23,13,4,5,1,0,0,0,28,4,tiktok.com
+dhl.com,DHL,accept,1,error,,,,,,0.36,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+southwest.com,Southwest,control,1,ok,none,verified,onetrust,True,,37.88,1,227,132,29,55,13,1,1,1,1,1,0,0,0,19,0,quantummetric.com
+barnesandnoble.com,Barnes & Noble,reject,1,ok,preference_center_toggles,verified,onetrust,True,,41.75,1,335,326,18,4,2,5,1,1,0,0,0,0,0,4,0,
+vfsglobal.com,VFS Global,control,1,ok,none,verified,onetrust,True,,32.31,0,83,17,5,2,1,0,0,0,0,0,0,0,0,1,0,
+wipro.com,Wipro,control,1,ok,none,verified,onetrust,True,,31.55,1,93,36,7,0,0,0,0,0,0,0,0,0,0,1,0,
+progress.com,Progress Software,reject,0,ok,preference_center_toggles,verified,onetrust,True,,34.11,1,106,72,22,20,8,22,20,7,15,5,0,0,0,21,1,bing.com clarity.ms google.com t.co twitter.com
+schindler.com,Schindler,control,1,ok,none,verified,unknown,False,,38.45,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+cleverbridge.com,Cleverbridge,accept,1,ok,banner_button,verified,onetrust,True,,35.33,3,132,66,20,25,9,14,14,8,5,3,2,0,0,33,4,clarity.ms linkedin.com reddit.com
+ingrammicro.com,Ingram Micro,reject,1,error,,,,,,0.64,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+hyundaiusa.com,Hyundai,accept,1,ok,preference_center_toggles,verified,onetrust,True,,57.06,9,369,319,62,113,28,274,232,38,71,17,5,4,5,88,16,adsrvr.org agkn.com amazon-adsystem.com bing.com doubleclick.net facebook.net google-analytics.com google.com hotjar.com omtrdc.net pubmatic.com reddit.com redditstatic.com rlcdn.com sc-static.net snapchat.com tiktok.com
+wipro.com,Wipro,reject,0,ok,banner_button,verified,onetrust,True,,38.34,3,93,36,7,0,0,92,35,7,0,0,0,0,0,1,1,
+orangetheory.com,Orange Theory Fitness,accept,0,ok,banner_button,verified,onetrust,True,,33.98,1,274,222,46,86,23,7,6,2,6,2,1,0,0,67,2,clarity.ms tiktok.com
+amtrak.com,Amtrak,control,1,ok,none,verified,onetrust,True,,46.86,0,228,112,27,24,10,212,207,28,70,16,41,26,30,50,5,adnxs.com ads-twitter.com adsrvr.org amazon-adsystem.com casalemedia.com demdex.net doubleclick.net facebook.net google-analytics.com googleadservices.com linkedin.com pinterest.com rubiconproject.com t.co tapad.com twitter.com
+smartpension.co.uk,Smart Pension,control,1,ok,none,verified,unknown,False,,46.56,0,80,79,17,19,6,3,3,1,3,1,0,0,0,19,0,clarity.ms
+bond.edu.au,Bond University,reject,1,ok,banner_button,verified,onetrust,True,,34.12,6,120,71,19,38,9,22,21,8,8,4,0,0,0,20,0,linkedin.com outbrain.com snapchat.com tiktok.com
+neuillysurseine.fr,City of Neuilly,accept,1,ok,banner_button,verified,onetrust,True,,32.31,0,59,18,4,0,0,1,1,1,0,0,0,0,0,0,0,
+smartpension.co.uk,Smart Pension,control,0,ok,none,verified,unknown,False,,42.94,0,80,79,17,19,6,3,3,1,3,1,0,0,0,19,0,clarity.ms
+protiviti.com,Protiviti,control,0,ok,none,verified,onetrust,True,,33.0,2,107,56,19,38,13,0,0,0,0,0,0,0,0,44,0,
+mtch.com,Match Group,control,1,ok,none,verified,onetrust,True,,33.73,0,140,20,7,0,0,0,0,0,0,0,0,0,0,1,0,
+cleardata.com,ClearData,control,1,ok,none,verified,onetrust,True,,34.52,1,174,143,36,32,8,10,10,3,0,0,0,0,0,43,0,
+westrock.com,WestRock,accept,1,ok,banner_button,verified,onetrust,True,,33.92,1,117,54,21,14,6,7,6,5,2,2,0,0,0,22,0,bing.com stackadapt.com
+jll.com,JLL Industries,accept,1,ok,banner_button,verified,onetrust,True,,32.16,2,68,44,8,2,1,135,127,22,61,13,56,30,37,37,0,6sc.co bing.com clarity.ms demdex.net doubleclick.net facebook.net licdn.com linkedin.com optimizely.com qualtrics.com reddit.com redditstatic.com stackadapt.com
+cleverbridge.com,Cleverbridge,reject,0,ok,banner_button,contradicted,onetrust,True,,32.95,2,137,71,19,24,8,18,18,9,5,3,2,0,0,33,4,clarity.ms linkedin.com reddit.com
+progress.com,Progress Software,control,1,ok,none,verified,onetrust,True,,32.08,1,106,72,22,20,8,5,5,3,5,3,0,0,0,29,1,clarity.ms t.co twitter.com
+resmed.com,ResMed,control,1,ok,none,verified,unknown,False,,38.53,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+amplifonusa.com,Amplifon,reject,0,ok,banner_button,partial,onetrust,True,,34.09,3,223,125,28,53,11,19,19,2,1,1,3,0,1,25,0,googlesyndication.com
+pfizer.com,Pfizer,reject,1,ok,failed,unknown,unknown,False,,39.19,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+wipro.com,Wipro,accept,1,ok,banner_button,verified,onetrust,True,,32.44,16,93,36,7,0,0,181,112,23,45,10,29,17,25,26,0,6sc.co adnxs.com bing.com clarity.ms doubleclick.net google.com hotjar.com licdn.com linkedin.com omtrdc.net
+aircanada.com,Air Canada,control,1,ok,none,verified,unknown,False,,42.61,0,246,148,23,63,10,9,9,3,2,1,0,0,0,28,0,tiktok.com
+anthonynolan.org,Anthony Nolan,accept,1,ok,banner_button,verified,onetrust,True,,31.14,0,72,32,9,2,1,115,109,32,64,17,57,26,37,41,5,ads-twitter.com bing.com clarity.ms doubleclick.net facebook.net google.com hotjar.com licdn.com pinterest.com quantserve.com reddit.com redditstatic.com stackadapt.com t.co tiktok.com tiktokw.us twitter.com
+migros.ch,Migros,control,0,ok,none,verified,unknown,False,,38.88,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+protiviti.com,Protiviti,control,1,ok,none,verified,onetrust,True,,31.55,2,106,55,19,37,13,0,0,0,0,0,0,0,0,43,0,
+bt.com,BT Group,control,1,ok,none,verified,onetrust,True,,31.25,2,57,14,3,0,0,0,0,0,0,0,0,0,0,0,0,
+protiviti.com,Protiviti,reject,1,ok,preference_center,verified,onetrust,True,,36.86,2,107,56,19,38,13,5,5,4,4,3,0,0,0,44,0,clarity.ms google.com linkedin.com
+copeland.com,Copeland LP,reject,1,ok,banner_button,contradicted,onetrust,False,,40.73,2,249,155,20,84,12,9,9,7,5,5,0,0,0,31,0,clarity.ms doubleclick.net google-analytics.com linkedin.com stackadapt.com
+honda.com,Honda,control,1,ok,none,verified,unknown,False,,38.47,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+web.com,Web.com,control,0,ok,none,verified,unknown,False,,41.72,2,11,7,1,0,0,0,0,0,0,0,0,0,0,0,0,
+anthonynolan.org,Anthony Nolan,control,0,ok,none,verified,onetrust,True,,30.19,0,72,32,9,2,1,0,0,0,0,0,0,0,0,5,0,
+honda.com,Honda,accept,1,ok,failed,default_on,unknown,False,,38.42,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+drax.com,Drax Group,control,1,ok,none,verified,onetrust,True,,30.61,7,161,97,18,50,12,15,15,3,15,3,0,0,0,25,1,6sc.co t.co twitter.com
+kaercher.com,Kärcher,control,0,ok,none,verified,onetrust,True,,30.7,0,43,40,4,0,0,0,0,0,0,0,0,0,0,0,0,
+jll.com,JLL Industries,control,1,ok,none,verified,onetrust,True,,32.27,1,67,43,8,2,1,1,1,1,0,0,0,0,0,0,0,
+schindler.com,Schindler,accept,1,ok,failed,default_on,unknown,False,,38.51,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+britishcouncil.us,British Council,control,1,error,,,,,,0.28,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+cemig.com.br,Cemig,control,0,ok,none,verified,unknown,False,,42.09,0,50,3,2,0,0,5,0,0,0,0,0,0,0,0,0,
+boehringer-ingelheim.com,Boehringer Ingelheim,reject,0,ok,failed,unknown,unknown,False,,39.39,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+bond.edu.au,Bond University,accept,0,ok,banner_button,verified,onetrust,True,,30.83,7,124,75,19,39,9,20,17,9,5,4,5,1,4,24,0,doubleclick.net linkedin.com outbrain.com snapchat.com
+iberia.com,Iberia,reject,1,ok,preference_center,verified,onetrust,True,,32.61,1,96,85,14,51,9,16,16,4,11,2,0,0,0,9,1,quantummetric.com tiktok.com
+boehringer-ingelheim.com,Boehringer Ingelheim,accept,0,ok,failed,default_on,unknown,False,,38.81,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+progress.com,Progress Software,accept,0,ok,banner_button,verified,onetrust,True,,30.31,1,108,74,22,22,8,12,11,7,8,4,0,0,0,29,2,clarity.ms google.com t.co twitter.com
+onetrust.com,OneTrust,reject,0,ok,banner_button,verified,onetrust,True,,30.89,0,145,97,26,37,11,23,21,6,17,4,0,0,0,24,1,6sc.co clarity.ms googlesyndication.com linkedin.com
+smartpension.co.uk,Smart Pension,reject,1,ok,failed,unknown,unknown,False,,42.75,0,79,78,16,18,5,3,3,1,3,1,0,0,0,19,0,clarity.ms
+carrefour.com,Carrefour,control,0,ok,none,verified,onetrust,True,,31.55,0,66,18,6,0,0,0,0,0,0,0,0,0,0,0,0,
+honda.com,Honda,accept,0,ok,failed,default_on,unknown,False,,38.45,1,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,
+deloitte.com,Deloitte,reject,0,ok,banner_button,verified,onetrust,True,,32.66,0,116,41,13,5,3,0,0,0,0,0,0,0,0,6,0,
+eolo.it,Eolo,control,1,ok,none,verified,onetrust,True,,30.95,1,109,65,17,8,3,4,4,1,0,0,0,0,0,6,0,
+cleardata.com,ClearData,reject,0,ok,preference_center_toggles,verified,onetrust,True,,34.42,1,175,144,36,32,8,22,22,7,5,2,0,0,0,43,0,clarity.ms linkedin.com
+anthonynolan.org,Anthony Nolan,reject,0,ok,banner_button,verified,onetrust,True,,30.61,0,72,32,9,2,1,1,1,1,0,0,0,0,0,5,0,
+serco.com,Serco,control,0,ok,none,verified,unknown,False,,38.84,0,6,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+smartpension.co.uk,Smart Pension,accept,0,ok,failed,default_on,unknown,False,,40.89,0,79,78,16,18,5,3,3,1,3,1,0,0,0,19,0,clarity.ms
+cleardata.com,ClearData,reject,1,ok,preference_center_toggles,verified,onetrust,True,,37.39,0,172,141,36,31,8,22,22,7,5,2,0,0,0,43,0,clarity.ms linkedin.com
+hyundaiusa.com,Hyundai,control,0,ok,none,verified,onetrust,True,,43.64,7,368,318,62,112,28,4,4,2,2,1,0,0,0,83,0,tiktok.com
+protiviti.com,Protiviti,reject,0,ok,preference_center,verified,onetrust,True,,37.75,2,106,55,19,37,13,5,5,4,4,3,0,0,0,43,0,clarity.ms google.com linkedin.com
+mews.com,Mews,accept,0,ok,failed,default_on,unknown,False,,41.5,6,169,83,28,30,11,2,2,1,2,1,0,0,0,45,0,clarity.ms
+eolo.it,Eolo,reject,1,ok,banner_button,verified,onetrust,True,,36.08,2,105,61,17,8,3,10,10,4,0,0,0,0,0,6,0,
+cleverbridge.com,Cleverbridge,control,1,ok,none,verified,onetrust,True,,35.45,2,122,65,19,24,8,0,0,0,0,0,0,0,0,33,0,
+schindler.com,Schindler,reject,1,ok,failed,unknown,unknown,False,,38.89,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+amtrak.com,Amtrak,control,0,ok,none,verified,onetrust,True,,52.5,0,389,269,37,73,16,14,12,4,0,0,3,2,2,46,1,
+bond.edu.au,Bond University,control,1,ok,none,verified,onetrust,True,,32.16,6,123,74,19,38,9,12,12,5,5,3,0,0,0,20,0,outbrain.com snapchat.com tiktok.com
+cleardata.com,ClearData,accept,0,ok,banner_button,verified,onetrust,True,,35.42,0,177,146,36,33,8,119,119,38,77,24,55,46,48,90,0,3lift.com adnxs.com adroll.com ads-twitter.com adsrvr.org bidswitch.net casalemedia.com clarity.ms doubleclick.net google.com googleadservices.com linkedin.com openx.net outbrain.com pubmatic.com rlcdn.com rubiconproject.com smartadserver.com t.co taboola.com tapad.com twitter.com yahoo.com zoominfo.com
+kaercher.com,Kärcher,control,1,ok,none,verified,onetrust,True,,29.89,0,43,40,4,0,0,0,0,0,0,0,0,0,0,0,0,
+cemig.com.br,Cemig,accept,1,ok,failed,default_on,unknown,False,,40.31,0,49,3,2,0,0,2,0,0,0,0,0,0,0,0,0,

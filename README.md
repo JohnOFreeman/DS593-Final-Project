@@ -1,0 +1,118 @@
+# consent-audit
+
+This tool measures what a browser can observe after you click **Reject all** on a cookie banner. It checks that against clicking **Accept all** and against doing nothing at all. It's the DS593 final project for John Freeman.
+
+For every site, the crawler opens three fresh, independent browser sessions:
+
+| visit | what happens |
+|---|---|
+| `reject` | clicks the CMP's "Reject all" (or the preference-centre equivalent) |
+| `accept` | clicks "Accept all" |
+| `control` | does nothing; the banner stays open |
+
+All three visits follow **the same timeline**:
+
+1. Load the page.
+2. Wait for the banner (up to 10 s).
+3. Settle for 8 s.
+4. **Make the decision.**
+5. Observe for 20 s.
+
+The comparison is made *between visits* over the identical post-decision window. It is not a comparison of the page-load burst with the quiet period that follows. The tool also reads the CMP's own consent record (OneTrust's `OptanonConsent` cookie) to **verify** that the click really registered.
+
+## Setup (once)
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python -m playwright install chromium
+```
+
+## Run the real crawl (~15 min for the 50 OneTrust sites)
+
+```bash
+python audit.py --sites OneTrust_Websites.xlsx --out results/onetrust_run1
+python analyze.py results/onetrust_run1 --figures
+python make_numbers.py results/onetrust_run1      # refreshes paper/numbers.tex + figures
+```
+
+Useful flags:
+
+- `--repeats 2` measures stability (doubles the run time).
+- `--concurrency 8` runs more browsers at once if your laptop can take it; lower it if pages time out.
+- `--limit 5` does a quick trial.
+- `--only amtrak.com,pfizer.com` runs just those sites.
+- `--headed` shows the browsers, which is useful for the live demo.
+- `--har-dir results/<run>/har` saves browser HAR files so you can cross-check with `validate_har.py`.
+- `--screenshots` saves the final page state of every run.
+
+If the crawl is interrupted, re-run the same command. Finished runs are skipped.
+
+## Other CMPs: Cookiebot and CookieYes
+
+`cmps.py` has adapters for OneTrust, Cookiebot and CookieYes. Each adapter knows the CMP's buttons and the cookie where it records your choice. The crawler detects which CMP a site uses automatically.
+
+Candidate sites come from public "sites using X" lists on BuiltWith, Wappalyzer and wmtips.com, saved in `site_lists/candidates_*.csv` with their source. Those lists can be stale, so `detect_cmps.py` loads every candidate once and keeps only sites where the CMP is present **and** shows a banner from your location. On Windows, `run_crawl_cmps.bat` does the whole thing: detection, both crawls and the analysis.
+
+```bash
+python detect_cmps.py site_lists/candidates_cookiebot.csv --expect cookiebot --out site_lists/sites_cookiebot.csv
+python audit.py --sites site_lists/sites_cookiebot.csv --out results/cookiebot_run1 --repeats 2
+python analyze.py results/cookiebot_run1 --figures
+```
+
+## Validate on the local testbed (no internet needed)
+
+`testbed/mock_server.py` serves four fake OneTrust sites with known behaviour:
+
+- `compliant.test`: rejecting stops the trackers.
+- `leaky.test`: an ad beacon keeps firing after reject.
+- `prefcenter.test`: the reject button exists only in the preference centre.
+- `optout.test`: US-style. There's no banner and trackers run by default.
+
+```bash
+cd testbed && python mock_server.py &      # serves http+https on :8765
+cd ..
+python audit.py --testbed --sites testbed/sites.csv --out results/testbed_validation \
+                --repeats 3 --har-dir results/testbed_validation/har
+python analyze.py results/testbed_validation --figures
+python validate_har.py results/testbed_validation
+# Cookiebot / CookieYes mock sites:
+python audit.py --testbed --sites testbed/sites_other_cmps.csv --out results/testbed_other_cmps
+```
+
+## Files
+
+| file | purpose |
+|---|---|
+| `audit.py` | the crawler (async Playwright, parallel, 3 visits, consent verification) |
+| `cmps.py` | CMP adapters: OneTrust, Cookiebot, CookieYes (buttons, detection, consent record) |
+| `consent_state.py` | checks the CMP's recorded consent against the intended decision |
+| `detect_cmps.py` | confirms which CMP each candidate site uses; builds the crawl lists |
+| `domains.py` | eTLD+1 grouping, tracker-domain categories, tracker cookie names |
+| `analyze.py` | per-run / per-site CSVs, behaviour classes, Wilcoxon tests, figures |
+| `validate_har.py` | cross-checks the request log against the browser's HAR export |
+| `pilot_reanalysis.py` | quantifies the problems in the November pilot data |
+| `make_numbers.py` | writes LaTeX macros + figures for the paper |
+| `paper/make_report_figures.py` | draws Figures 2-4 of the final report from `results/` |
+| `legacy_main.py` | the original November script, kept for comparison |
+| `pilot_results_nov13/` | the original pilot output |
+
+## What is stored (privacy)
+
+The tool stores hostnames, HTTP methods, resource types, relative timestamps and cookie metadata. It does not store full URLs, request bodies or cookie values. A cookie's value is kept only as a salted 12-character hash, which is used to detect changes within one run. The single exception is the OneTrust `groups=` consent field, which records which categories are on or off.
+
+## Limitations
+
+- **Browser-observable only.** The tool can't see server-side sharing.
+- **"Tracker" is a heuristic.** It's a curated domain and cookie-name list, so a request to a listed domain isn't proof that anyone was tracked.
+- **Region matters.** OneTrust geolocates the visitor, and a US IP often gets an opt-out experience with no banner. The results describe the region the crawl ran from.
+- **Headless automation.** It may be detected by some sites, and bot defences can change what a page loads.
+
+## Final report
+
+The final report is `Freeman_DS593_Final_Report.pdf` in this repository. To redraw its Figures 2-4 from the saved results (no crawling needed):
+
+```bash
+python paper/make_report_figures.py
+```

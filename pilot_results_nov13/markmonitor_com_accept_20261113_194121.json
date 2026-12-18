@@ -1,0 +1,2318 @@
+{
+    "website": "https://markmonitor.com",
+    "date": "2026-11-13T19:41:21.997924",
+    "intended_decision": "accept",
+    "actual_action": "accepted",
+    "action_method": "automatic",
+    "banner_detected": true,
+    "consent_option_found": true,
+    "before_consent": {
+        "total_requests": 86,
+        "different_hostname_requests": 85,
+        "unique_external_hosts": 10,
+        "cookies": [
+            {
+                "name": "_GRECAPTCHA",
+                "domain": "www.google.com",
+                "path": "/recaptcha",
+                "expires": 1810168852.124282,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794618650.503999,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__q_state_1dmPuCi7zii5PDYg",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176852.750262,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cookieyes-consent",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1826152852,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:40:50.353484",
+                "phase": "before_consent",
+                "hostname": "markmonitor.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": false
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.509872",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.969781",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.974205",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.976205",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.978206",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.980402",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.980959",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.981971",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.981971",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.982965",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.982965",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.983967",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.984723",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.984723",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.984723",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.984723",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.986891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.986891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.986891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.986891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.986891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.988901",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.988901",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.989839",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.990640",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.990640",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.990640",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.990640",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.991957",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.992307",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.993351",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.994351",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.995357",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.996960",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.998122",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:50.998122",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.058891",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.060906",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.062169",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.067287",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.067287",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.069300",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.069300",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.069300",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.069300",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.220432",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.307336",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.404583",
+                "phase": "before_consent",
+                "hostname": "log.cookieyes.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.405570",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.508067",
+                "phase": "before_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:51.562557",
+                "phase": "before_consent",
+                "hostname": "www.gstatic.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.640241",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.640241",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.640241",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.640241",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.640241",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.655832",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.657090",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.658453",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.661522",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.664886",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.672461",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.673517",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.674524",
+                "phase": "before_consent",
+                "hostname": "cdn-cookieyes.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.679524",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.680525",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.686095",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.687374",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.687374",
+                "phase": "before_consent",
+                "hostname": "go.markmonitor.info",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.688602",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.689610",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.689610",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.689610",
+                "phase": "before_consent",
+                "hostname": "assets.qualified.com",
+                "method": "GET",
+                "resource_type": "media",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.693753",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.705892",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.706899",
+                "phase": "before_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.708897",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.708897",
+                "phase": "before_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.714899",
+                "phase": "before_consent",
+                "hostname": "www.gstatic.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.715900",
+                "phase": "before_consent",
+                "hostname": "www.gstatic.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.719101",
+                "phase": "before_consent",
+                "hostname": "assets.qualified.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.720104",
+                "phase": "before_consent",
+                "hostname": "assets.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.720104",
+                "phase": "before_consent",
+                "hostname": "assets.qualified.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.721203",
+                "phase": "before_consent",
+                "hostname": "assets.qualified.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:06.721203",
+                "phase": "before_consent",
+                "hostname": "static.cloudflareinsights.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "after_consent": {
+        "total_requests": 82,
+        "different_hostname_requests": 82,
+        "unique_external_hosts": 37,
+        "cookies": [
+            {
+                "name": "_GRECAPTCHA",
+                "domain": "www.google.com",
+                "path": "/recaptcha",
+                "expires": 1810168852.124282,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794618650.503999,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__q_state_1dmPuCi7zii5PDYg",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176867.76662,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cookieyes-consent",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1826152868,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1802392868,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "li_sugr",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1802392868.903252,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "bcookie",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1826152868.903377,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "lidc",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1794703268.465757,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1794618668.465801,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_zitok",
+                "domain": ".www.markmonitor.com",
+                "path": "/",
+                "expires": 1826152868,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "UserMatchHistory",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1797208868.606602,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "AnalyticsSyncHistory",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1797208868.606649,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "CLID",
+                "domain": "www.clarity.ms",
+                "path": "/",
+                "expires": 1826152868.650426,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": 1794618668.730812,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "bscookie",
+                "domain": ".www.linkedin.com",
+                "path": "/",
+                "expires": 1826152868.7774,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga_0NHNCC94LY",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.780603,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.781317,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_twpid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312878.885232,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_gd_visitor",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.904118,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gd_session",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1794631268,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "muc_ads",
+                "domain": ".t.co",
+                "path": "/",
+                "expires": 1829176869.121124,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".t.co",
+                "path": "/",
+                "expires": 1794618669.121993,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "personalization_id",
+                "domain": ".twitter.com",
+                "path": "/",
+                "expires": 1829176869.14013,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".twitter.com",
+                "path": "/",
+                "expires": 1794618669.140287,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "6suuid",
+                "domain": ".6sc.co",
+                "path": "/",
+                "expires": 1829176869.242148,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_uetsid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794703269,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221670.260026,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_clck",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1826152869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": ".pardot.com",
+                "path": "/",
+                "expires": 1829176869.249815,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": ".pardot.com",
+                "path": "/",
+                "expires": 1829176869.249876,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "lpv1105752",
+                "domain": "pi.pardot.com",
+                "path": "/",
+                "expires": 1794618669.249914,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "test_cookie",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1794617769.261097,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1802392869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312869.295958,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".c.bing.com",
+                "path": "/",
+                "expires": 1795221669.296162,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "SRM_B",
+                "domain": ".c.bing.com",
+                "path": "/",
+                "expires": 1828312869.296215,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gd_svisitor",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.31556,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.320329,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.32052,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "SM",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MUID",
+                "domain": ".clarity.ms",
+                "path": "/",
+                "expires": 1828312869.368119,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": 1795221669.368176,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "ANONCHK",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": 1794617469.368199,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392869.409111,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": "go.markmonitor.info",
+                "path": "/",
+                "expires": 1829176869.474416,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": "go.markmonitor.info",
+                "path": "/",
+                "expires": 1829176869.47446,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_clsk",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794703269,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_twsid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312878.883016,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:41:21.916128",
+                "phase": "after_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.922718",
+                "phase": "after_consent",
+                "hostname": "www.gstatic.com",
+                "method": "GET",
+                "resource_type": "other",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.923745",
+                "phase": "after_consent",
+                "hostname": "o209747.ingest.us.sentry.io",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.926862",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.927926",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.928986",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.928986",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.930050",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.930050",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.930050",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.931113",
+                "phase": "after_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.931113",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.932196",
+                "phase": "after_consent",
+                "hostname": "js.qualified.com",
+                "method": "GET",
+                "resource_type": "media",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.940975",
+                "phase": "after_consent",
+                "hostname": "app.qualified.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.950478",
+                "phase": "after_consent",
+                "hostname": "js.zi-scripts.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.951707",
+                "phase": "after_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.951707",
+                "phase": "after_consent",
+                "hostname": "snap.licdn.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.951707",
+                "phase": "after_consent",
+                "hostname": "directory.cookieyes.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.952755",
+                "phase": "after_consent",
+                "hostname": "js.zi-scripts.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.952755",
+                "phase": "after_consent",
+                "hostname": "px.ads.linkedin.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.954054",
+                "phase": "after_consent",
+                "hostname": "log.cookieyes.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.954054",
+                "phase": "after_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.955109",
+                "phase": "after_consent",
+                "hostname": "www.clarity.ms",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.955109",
+                "phase": "after_consent",
+                "hostname": "static.ads-twitter.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.955109",
+                "phase": "after_consent",
+                "hostname": "connect.facebook.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.956172",
+                "phase": "after_consent",
+                "hostname": "j.6sc.co",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.956172",
+                "phase": "after_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.957230",
+                "phase": "after_consent",
+                "hostname": "ad.doubleclick.net",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.958690",
+                "phase": "after_consent",
+                "hostname": "px.ads.linkedin.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.958690",
+                "phase": "after_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.958690",
+                "phase": "after_consent",
+                "hostname": "pi.pardot.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.958690",
+                "phase": "after_consent",
+                "hostname": "px.ads.linkedin.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.959753",
+                "phase": "after_consent",
+                "hostname": "www.markmonitor.com",
+                "method": "GET",
+                "resource_type": "other",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.959753",
+                "phase": "after_consent",
+                "hostname": "ws-assets.zoominfo.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.959753",
+                "phase": "after_consent",
+                "hostname": "ws.zoominfo.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.959753",
+                "phase": "after_consent",
+                "hostname": "www.linkedin.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.960806",
+                "phase": "after_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.960806",
+                "phase": "after_consent",
+                "hostname": "analytics.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.960806",
+                "phase": "after_consent",
+                "hostname": "stats.g.doubleclick.net",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.960806",
+                "phase": "after_consent",
+                "hostname": "px.ads.linkedin.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.966292",
+                "phase": "after_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.966292",
+                "phase": "after_consent",
+                "hostname": "connect.facebook.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.966292",
+                "phase": "after_consent",
+                "hostname": "scripts.clarity.ms",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.967342",
+                "phase": "after_consent",
+                "hostname": "c.clarity.ms",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.967342",
+                "phase": "after_consent",
+                "hostname": "c.6sc.co",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.967342",
+                "phase": "after_consent",
+                "hostname": "ipv6.6sc.co",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.967342",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.967342",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.968433",
+                "phase": "after_consent",
+                "hostname": "pi.pardot.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.968433",
+                "phase": "after_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.968433",
+                "phase": "after_consent",
+                "hostname": "ws.zoominfo.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.968433",
+                "phase": "after_consent",
+                "hostname": "t.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.968433",
+                "phase": "after_consent",
+                "hostname": "analytics.twitter.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.969936",
+                "phase": "after_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.969936",
+                "phase": "after_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.972103",
+                "phase": "after_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.976090",
+                "phase": "after_consent",
+                "hostname": "c.bing.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.977146",
+                "phase": "after_consent",
+                "hostname": "c.6sc.co",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.979152",
+                "phase": "after_consent",
+                "hostname": "www.clarity.ms",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.979152",
+                "phase": "after_consent",
+                "hostname": "bat.bing.net",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.979152",
+                "phase": "after_consent",
+                "hostname": "bat.bing.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.979152",
+                "phase": "after_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.980152",
+                "phase": "after_consent",
+                "hostname": "c.6sc.co",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.981151",
+                "phase": "after_consent",
+                "hostname": "www.facebook.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.981151",
+                "phase": "after_consent",
+                "hostname": "c.clarity.ms",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.983153",
+                "phase": "after_consent",
+                "hostname": "go.markmonitor.info",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.983153",
+                "phase": "after_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.983153",
+                "phase": "after_consent",
+                "hostname": "g.clarity.ms",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.988063",
+                "phase": "after_consent",
+                "hostname": "g.clarity.ms",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.989110",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.991603",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.992655",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.993710",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.993710",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.994756",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.994756",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.994756",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.994756",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.995823",
+                "phase": "after_consent",
+                "hostname": "t.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.995823",
+                "phase": "after_consent",
+                "hostname": "analytics.twitter.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.995823",
+                "phase": "after_consent",
+                "hostname": "b.6sc.co",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:41:21.996871",
+                "phase": "after_consent",
+                "hostname": "g.clarity.ms",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "cookie_changes": {
+        "added": [
+            {
+                "name": "_uetsid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794703269,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "AnalyticsSyncHistory",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1797208868.606649,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gd_visitor",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.904118,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "personalization_id",
+                "domain": ".twitter.com",
+                "path": "/",
+                "expires": 1829176869.14013,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".twitter.com",
+                "path": "/",
+                "expires": 1794618669.140287,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "lidc",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1794703268.465757,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".t.co",
+                "path": "/",
+                "expires": 1794618669.121993,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_clck",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1826152869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_gd_svisitor",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.31556,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.320329,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": 1794618668.730812,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": "go.markmonitor.info",
+                "path": "/",
+                "expires": 1829176869.474416,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "6suuid",
+                "domain": ".6sc.co",
+                "path": "/",
+                "expires": 1829176869.242148,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": 1795221669.368176,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "li_sugr",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1802392868.903252,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".c.bing.com",
+                "path": "/",
+                "expires": 1795221669.296162,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "muc_ads",
+                "domain": ".t.co",
+                "path": "/",
+                "expires": 1829176869.121124,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221670.260026,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "ANONCHK",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": 1794617469.368199,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "lpv1105752",
+                "domain": "pi.pardot.com",
+                "path": "/",
+                "expires": 1794618669.249914,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": "go.markmonitor.info",
+                "path": "/",
+                "expires": 1829176869.47446,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gd_session",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1794631268,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": "www.markmonitor.com",
+                "path": "/",
+                "expires": 1829176869.32052,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_twsid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312878.883016,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_zitok",
+                "domain": ".www.markmonitor.com",
+                "path": "/",
+                "expires": 1826152868,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "MUID",
+                "domain": ".clarity.ms",
+                "path": "/",
+                "expires": 1828312869.368119,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_clsk",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1794703269,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "bcookie",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1826152868.903377,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "visitor_id1105752",
+                "domain": ".pardot.com",
+                "path": "/",
+                "expires": 1829176869.249815,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312869.295958,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "test_cookie",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1794617769.261097,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1794618668.465801,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "CLID",
+                "domain": "www.clarity.ms",
+                "path": "/",
+                "expires": 1826152868.650426,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1802392869,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "SRM_B",
+                "domain": ".c.bing.com",
+                "path": "/",
+                "expires": 1828312869.296215,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1802392868,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga_0NHNCC94LY",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.780603,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "visitor_id1105752-hash",
+                "domain": ".pardot.com",
+                "path": "/",
+                "expires": 1829176869.249876,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392869.409111,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "bscookie",
+                "domain": ".www.linkedin.com",
+                "path": "/",
+                "expires": 1826152868.7774,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "UserMatchHistory",
+                "domain": ".linkedin.com",
+                "path": "/",
+                "expires": 1797208868.606602,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_twpid",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1828312878.885232,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_ga",
+                "domain": ".markmonitor.com",
+                "path": "/",
+                "expires": 1829176868.781317,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "SM",
+                "domain": ".c.clarity.ms",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            }
+        ],
+        "removed": [],
+        "changed": [
+            {
+                "before": {
+                    "name": "cookieyes-consent",
+                    "domain": "www.markmonitor.com",
+                    "path": "/",
+                    "expires": 1826152852,
+                    "httpOnly": false,
+                    "secure": true,
+                    "sameSite": "Strict"
+                },
+                "after": {
+                    "name": "cookieyes-consent",
+                    "domain": "www.markmonitor.com",
+                    "path": "/",
+                    "expires": 1826152868,
+                    "httpOnly": false,
+                    "secure": true,
+                    "sameSite": "Strict"
+                }
+            },
+            {
+                "before": {
+                    "name": "__q_state_1dmPuCi7zii5PDYg",
+                    "domain": ".markmonitor.com",
+                    "path": "/",
+                    "expires": 1829176852.750262,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Lax"
+                },
+                "after": {
+                    "name": "__q_state_1dmPuCi7zii5PDYg",
+                    "domain": ".markmonitor.com",
+                    "path": "/",
+                    "expires": 1829176867.76662,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Lax"
+                }
+            }
+        ]
+    }
+}

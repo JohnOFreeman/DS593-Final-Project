@@ -1,0 +1,885 @@
+{
+    "website": "https://artbees.net",
+    "date": "2026-11-13T19:16:23.048752",
+    "intended_consent_decision": "deny",
+    "actual_consent_action": "denied",
+    "baseline": {
+        "total_requests": 89,
+        "different_host_requests": 3,
+        "unique_external_hosts": 2,
+        "cookies": [
+            {
+                "name": "cf_clearance",
+                "domain": ".artbees.net",
+                "path": "/",
+                "expires": 1826151306.492429,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:15:04.806168",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.221505",
+                "phase": "baseline",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": true
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.257250",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.258450",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.259458",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.260621",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.260621",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.262776",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.264091",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.265642",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.267529",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.268212",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.268601",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.269020",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.269406",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.271559",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.273528",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.273528",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.274298",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.274298",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.275610",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.275610",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.276272",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.276272",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.277677",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.278561",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.278561",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.279670",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.279670",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.279670",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.280315",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.280766",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.282780",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.284793",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.284793",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.284793",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.286802",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.286802",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.286802",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.288694",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.290702",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.293448",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:05.852802",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.062006",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.062006",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.063750",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.064262",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.064262",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.121364",
+                "phase": "baseline",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_host": true
+            },
+            {
+                "timestamp": "2026-11-13T19:15:06.121364",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.128389",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.129393",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.130394",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.131393",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.137620",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.139619",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "other",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.141622",
+                "phase": "baseline",
+                "hostname": "www.google-analytics.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_host": true
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.142916",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.144208",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.145206",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.145206",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            },
+            {
+                "timestamp": "2026-11-13T19:15:36.146212",
+                "phase": "baseline",
+                "hostname": "artbees.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_host": false
+            }
+        ]
+    },
+    "after_consent_decision": {
+        "total_requests": 0,
+        "different_host_requests": 0,
+        "unique_external_hosts": 0,
+        "cookies": [
+            {
+                "name": "cf_clearance",
+                "domain": ".artbees.net",
+                "path": "/",
+                "expires": 1826151306.492429,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "cmplz_banner-status",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_policy_id",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_marketing",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_statistics",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_preferences",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_functional",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_consented_services",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            }
+        ],
+        "requests": []
+    },
+    "cookie_changes": {
+        "added": [
+            {
+                "name": "cmplz_statistics",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_marketing",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_functional",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_consented_services",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_policy_id",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_preferences",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "cmplz_banner-status",
+                "domain": "artbees.net",
+                "path": "/",
+                "expires": 1826151343,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            }
+        ],
+        "removed": [],
+        "changed": []
+    }
+}

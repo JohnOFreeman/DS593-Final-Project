@@ -1,0 +1,253 @@
+site,name,arm,rep,status,action_method,consent_verified,cmp,onetrust_banner_visible,banner_visible,duration_s,failed_requests,pre_requests,pre_3p_requests,pre_3p_domains,pre_tracker_requests,pre_tracker_domains,post_requests,post_3p_requests,post_3p_domains,post_tracker_requests,post_tracker_domains,post_cookies_added,post_3p_cookies_added,post_tracker_cookies_added,post_tracker_cookies_present,cookie_expiry_refreshes,post_tracker_domains_list
+teachingstrategies.com,teachingstrategies.com,control,1,ok,none,verified,cookieyes,False,True,42.39,1,131,77,32,26,13,30,30,11,14,5,25,11,18,43,4,bing.com clarity.ms hotjar.io t.co twitter.com
+sirva.com,mortgage.sirva.com,accept,1,ok,failed,verified,cookieyes,False,True,42.59,0,67,29,10,5,3,0,0,0,0,0,0,0,0,7,0,
+whatagraph.com,whatagraph.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,44.31,0,196,22,10,4,2,3,3,2,0,0,0,0,0,8,0,
+legitscript.com,legitscript.com,control,1,ok,none,verified,cookieyes,False,True,44.44,3,172,79,26,10,5,0,0,0,0,0,0,0,0,15,0,
+vasion.com,vasion.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,45.78,1,177,127,30,35,9,10,10,4,1,1,0,0,0,32,1,zoominfo.com
+firemon.com,firemon.com,control,0,ok,none,verified,cookieyes,False,True,47.8,0,146,79,18,43,9,16,16,3,14,2,0,0,0,28,0,6sc.co clarity.ms
+avidxchange.com,avidxchange.com,accept,0,ok,preference_center,verified,cookieyes,False,True,49.12,9,80,77,5,0,0,277,266,22,20,6,29,15,23,25,0,bing.com clarity.ms doubleclick.net google.com licdn.com linkedin.com
+synd.io,synd.io,reject,1,ok,failed,contradicted,cookieyes,False,True,49.74,1,211,102,30,29,8,7,7,3,2,1,0,0,0,37,0,clarity.ms
+rmi.org,rmi.org,reject,1,ok,banner_button,verified,cookieyes,False,True,34.16,2,58,27,12,1,1,3,3,2,0,0,0,0,0,2,0,
+pcl.com,craftlink.pcl.com,accept,0,ok,banner_button,verified,cookieyes,False,True,33.44,0,54,14,5,0,0,7,7,4,4,2,2,0,2,2,0,doubleclick.net google.com
+legitscript.com,legitscript.com,control,0,ok,none,verified,cookieyes,False,True,35.64,3,172,79,26,10,5,0,0,0,0,0,0,0,0,15,0,
+sirva.com,mortgage.sirva.com,control,0,ok,none,verified,cookieyes,False,True,33.88,0,67,29,10,5,3,0,0,0,0,0,0,0,0,7,0,
+gocanvas.com,gocanvas.com,control,0,ok,none,verified,cookieyes,False,True,35.2,0,90,82,19,25,8,2,2,2,1,1,0,0,0,30,0,clarity.ms
+adelfibanking.com,adelfibanking.com,accept,1,ok,failed,verified,cookieyes,False,True,40.05,0,194,107,32,48,13,4,4,3,2,2,0,0,0,47,0,clarity.ms stackadapt.com
+panopto.com,panopto.com,accept,0,ok,failed,verified,cookieyes,False,True,37.92,4,185,117,40,54,15,8,8,1,8,1,0,0,0,54,0,6sc.co
+ecoonline.com,ecoonline.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,39.88,6,155,147,34,16,8,154,146,33,19,8,2,0,2,26,5,google-analytics.com googlesyndication.com hotjar.com hotjar.io licdn.com linkedin.com reddit.com redditstatic.com
+roadmap.sh,roadmap.sh,accept,1,ok,banner_button,verified,cookieyes,False,True,33.41,0,197,25,12,10,5,11,9,5,3,1,8,2,6,19,0,clarity.ms
+legitscript.com,legitscript.com,reject,0,ok,preference_center_toggles,verified,cookieyes,False,True,35.27,9,173,80,26,10,5,172,79,24,11,4,0,0,0,12,3,bing.com hotjar.com hotjar.io zoominfo.com
+sirva.com,mortgage.sirva.com,control,1,ok,none,verified,cookieyes,False,True,32.7,0,67,29,10,5,3,0,0,0,0,0,0,0,0,7,0,
+archerirm.com,archerirm.com,reject,1,ok,failed,contradicted,cookieyes,False,True,38.92,4,210,131,31,38,8,17,17,5,11,2,1,0,0,34,0,6sc.co clarity.ms
+ahrefs.com,ahrefs.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,34.75,1,176,31,15,15,9,6,5,3,5,3,0,0,0,19,1,linkedin.com t.co twitter.com
+incidentiq.com,incidentiq.com,control,0,ok,none,verified,cookieyes,False,True,38.41,1,181,114,31,60,14,17,17,6,16,5,0,0,0,36,0,6sc.co clarity.ms doubleclick.net googleadservices.com hotjar.io
+gocanvas.com,gocanvas.com,accept,0,ok,failed,verified,cookieyes,False,True,36.3,0,90,82,19,25,8,2,2,2,1,1,0,0,0,30,0,clarity.ms
+phorest.com,phorest.com,reject,0,ok,failed,contradicted,cookieyes,False,True,43.61,1,169,158,34,60,14,8,8,1,8,1,0,0,0,43,0,6sc.co
+coralogix.com,coralogix.com,control,0,ok,none,verified,cookieyes,False,True,30.09,1,28,10,3,0,0,0,0,0,0,0,0,0,0,0,0,
+panopto.com,panopto.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,34.61,4,184,116,40,53,15,14,14,5,13,4,0,0,0,54,0,6sc.co bing.com clarity.ms linkedin.com
+phorest.com,phorest.com,control,0,ok,none,verified,cookieyes,False,True,37.67,0,165,154,32,57,12,6,6,1,6,1,0,0,0,43,0,6sc.co
+firemon.com,firemon.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,34.83,0,146,79,18,44,9,18,18,4,15,3,0,0,0,28,0,6sc.co clarity.ms linkedin.com
+domaintools.com,domaintools.com,control,1,ok,none,verified,cookieyes,False,True,33.53,1,107,98,23,17,9,2,2,2,2,2,0,0,0,19,0,clarity.ms zoominfo.com
+panopto.com,panopto.com,control,0,ok,none,verified,cookieyes,False,True,32.17,4,185,116,41,53,16,10,10,1,10,1,0,0,0,51,0,6sc.co
+cin7.com,cin7.com,accept,0,ok,failed,verified,cookieyes,False,True,35.09,3,235,112,25,31,9,2,2,1,0,0,0,0,0,37,0,
+tldv.io,tldv.io,accept,1,ok,banner_button,unknown,cookieyes,False,True,34.92,0,63,11,4,0,0,47,44,16,24,7,36,21,29,29,1,bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com
+phorest.com,phorest.com,accept,1,ok,failed,verified,cookieyes,False,True,37.25,0,166,155,32,57,12,7,7,1,7,1,0,0,0,43,0,6sc.co
+timetreeapp.com,timetreeapp.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,33.94,0,83,29,11,6,2,1,1,1,0,0,0,0,0,10,0,
+sirva.com,mortgage.sirva.com,accept,0,ok,failed,verified,cookieyes,False,True,32.7,0,63,29,10,5,3,0,0,0,0,0,0,0,0,7,0,
+flywire.com,flywire.com,control,0,ok,none,verified,cookieyes,False,True,34.78,0,140,101,20,52,7,8,8,1,8,1,0,0,0,21,0,6sc.co
+ahrefs.com,ahrefs.com,accept,0,ok,failed,verified,cookieyes,False,True,34.17,1,179,31,15,15,9,2,2,2,2,2,0,0,0,19,1,t.co twitter.com
+appliedsystems.com,appliedsystems.com,control,1,ok,none,verified,cookieyes,False,True,39.75,1,150,85,32,20,7,1,1,1,0,0,0,0,0,18,0,
+ahrefs.com,ahrefs.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,35.2,1,170,31,15,15,9,12,5,3,5,3,0,0,0,19,1,linkedin.com t.co twitter.com
+cin7.com,cin7.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,44.5,3,238,115,25,31,9,5,5,4,2,2,0,0,0,37,0,clarity.ms linkedin.com
+andersonpower.com,andersonpower.com,reject,0,ok,banner_button,verified,cookieyes,False,True,34.67,0,77,25,5,0,0,2,2,1,0,0,0,0,0,0,0,
+berkshiregrey.com,berkshiregrey.com,accept,0,ok,banner_button,verified,cookieyes,False,True,38.19,0,134,57,12,1,1,46,46,18,26,8,35,22,32,36,0,bing.com clarity.ms contentsquare.net doubleclick.net google.com licdn.com linkedin.com zoominfo.com
+teachingstrategies.com,teachingstrategies.com,accept,0,ok,failed,unknown,cookieyes,False,True,40.22,1,154,100,33,34,14,6,6,4,5,3,5,4,5,43,3,clarity.ms t.co twitter.com
+idealindustries.com,idealindustries.com,accept,1,ok,banner_button,verified,cookieyes,False,True,31.62,0,54,21,5,0,0,31,31,11,16,5,17,9,17,17,0,bing.com clarity.ms doubleclick.net facebook.net google-analytics.com
+gwi.com,gwi.com,accept,0,ok,failed,verified,cookieyes,False,True,49.81,1,178,170,50,38,17,17,17,6,13,3,5,4,4,44,1,6sc.co t.co twitter.com
+ecoonline.com,ecoonline.com,reject,0,ok,failed,verified,cookieyes,False,False,42.41,1,140,132,31,13,6,1,1,1,0,0,0,0,0,30,1,
+whatagraph.com,whatagraph.com,accept,0,ok,banner_button,verified,cookieyes,False,True,35.83,0,195,21,9,4,2,33,29,9,21,5,30,20,27,30,1,bing.com clarity.ms doubleclick.net licdn.com linkedin.com
+timetreeapp.com,timetreeapp.com,accept,1,ok,failed,verified,cookieyes,False,True,34.38,0,83,29,11,6,2,0,0,0,0,0,0,0,0,10,0,
+berkshiregrey.com,berkshiregrey.com,control,1,ok,none,verified,cookieyes,False,True,33.12,0,136,59,12,1,1,0,0,0,0,0,0,0,0,4,0,
+domaintools.com,domaintools.com,accept,1,ok,failed,verified,cookieyes,False,True,34.88,1,105,96,23,18,9,2,2,2,2,2,0,0,0,19,0,clarity.ms zoominfo.com
+comeup.com,comeup.com,reject,1,ok,banner_button,unknown,cookieyes,False,True,32.08,0,72,20,9,2,1,2,2,1,0,0,1,0,0,1,6,
+pcl.com,craftlink.pcl.com,accept,1,ok,banner_button,verified,cookieyes,False,True,31.75,0,54,14,5,0,0,7,7,4,4,2,2,0,2,2,0,doubleclick.net google.com
+gocanvas.com,gocanvas.com,control,1,ok,none,verified,cookieyes,False,True,33.84,0,91,83,19,25,8,1,1,1,1,1,0,0,0,30,0,clarity.ms
+synd.io,synd.io,accept,1,ok,failed,verified,cookieyes,False,True,37.78,1,212,103,30,30,8,6,6,3,4,1,0,0,0,37,0,clarity.ms
+roadmap.sh,roadmap.sh,reject,0,ok,banner_button,verified,cookieyes,False,True,31.72,0,197,25,12,10,5,2,2,1,0,0,0,0,0,11,0,
+gwi.com,gwi.com,accept,1,ok,failed,verified,cookieyes,False,True,45.08,1,187,179,51,44,17,9,9,2,8,1,0,0,0,44,0,6sc.co
+ahrefs.com,ahrefs.com,accept,1,ok,failed,verified,cookieyes,False,True,31.34,1,167,31,15,15,9,3,2,2,2,2,0,0,0,19,1,t.co twitter.com
+berkshiregrey.com,berkshiregrey.com,reject,0,ok,banner_button,verified,cookieyes,False,True,32.12,0,135,58,12,1,1,2,2,1,0,0,0,0,0,4,0,
+linq.com,linq.com,reject,1,ok,banner_button,verified,cookieyes,False,True,33.42,3,99,56,24,19,6,3,3,2,0,0,0,0,0,15,0,
+whatagraph.com,whatagraph.com,accept,1,ok,banner_button,verified,cookieyes,False,True,34.75,0,196,22,10,3,2,31,27,9,20,5,27,17,24,30,0,bing.com clarity.ms doubleclick.net licdn.com linkedin.com
+domaintools.com,domaintools.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,38.52,1,105,96,23,18,9,3,3,3,3,3,0,0,0,19,0,clarity.ms linkedin.com zoominfo.com
+c3.ai,c3.ai,accept,1,ok,failed,verified,cookieyes,False,True,35.48,3,95,27,12,3,3,0,0,0,0,0,0,0,0,2,0,
+adelfibanking.com,adelfibanking.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,44.05,0,194,107,32,48,13,8,8,6,4,3,0,0,0,47,0,clarity.ms linkedin.com stackadapt.com
+aprio.com,aprio.com,accept,0,ok,failed,verified,cookieyes,False,True,41.38,5,296,246,52,111,23,20,20,4,12,1,0,0,0,75,0,6sc.co
+intigriti.com,intigriti.com,reject,1,ok,banner_button,verified,cookieyes,False,True,35.42,0,130,93,5,1,1,3,3,2,0,0,0,0,0,0,0,
+insuranceinsiderus.com,insuranceinsiderus.com,control,0,ok,none,verified,cookieyes,False,True,33.5,5,66,57,24,5,4,2,0,0,0,0,0,0,0,10,0,
+timetreeapp.com,timetreeapp.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,32.86,0,83,29,11,6,2,1,1,1,0,0,0,0,0,10,0,
+andersonpower.com,andersonpower.com,reject,1,ok,banner_button,verified,cookieyes,False,True,31.75,0,77,25,5,0,0,2,2,1,0,0,0,0,0,0,0,
+pcl.com,craftlink.pcl.com,reject,1,ok,banner_button,verified,cookieyes,False,True,31.73,0,54,14,5,0,0,2,2,1,0,0,0,0,0,0,0,
+phorest.com,phorest.com,accept,0,ok,failed,verified,cookieyes,False,True,37.09,0,166,155,32,57,12,7,7,1,7,1,0,0,0,43,0,6sc.co
+ahrefs.com,ahrefs.com,control,1,ok,none,verified,cookieyes,False,True,33.42,1,167,31,15,15,9,2,2,2,2,2,0,0,0,19,1,t.co twitter.com
+linq.com,linq.com,control,0,ok,none,verified,cookieyes,False,True,33.02,2,99,56,24,18,6,0,0,0,0,0,0,0,0,13,0,
+vasion.com,vasion.com,control,0,ok,none,verified,cookieyes,False,True,34.86,1,207,157,39,54,16,6,6,2,1,1,0,0,0,49,1,zoominfo.com
+c3.ai,c3.ai,reject,1,ok,generic_text,contradicted,cookieyes,False,True,36.39,3,96,27,12,3,3,0,0,0,0,0,0,0,0,2,0,
+avidxchange.com,avidxchange.com,reject,1,ok,banner_button,verified,cookieyes,False,True,33.45,4,80,77,5,0,0,115,112,6,0,0,1,0,0,2,0,
+teachingstrategies.com,teachingstrategies.com,reject,0,ok,generic_text,unknown,cookieyes,False,True,36.58,1,132,78,32,27,13,34,34,11,18,6,17,9,13,43,2,bing.com clarity.ms google.com linkedin.com t.co twitter.com
+cin7.com,cin7.com,control,1,ok,none,verified,cookieyes,False,True,38.19,3,239,116,25,31,9,2,2,1,0,0,0,0,0,37,0,
+hcltech.com,dws.hcltech.com,accept,0,ok,banner_button,verified,cookieyes,False,True,30.72,0,29,11,3,0,0,5,5,4,2,2,2,0,2,2,0,doubleclick.net google.com
+panopto.com,panopto.com,control,1,ok,none,verified,cookieyes,False,True,32.73,5,185,117,41,54,16,10,10,1,10,1,0,0,0,54,0,6sc.co
+vasion.com,vasion.com,reject,0,ok,preference_center_toggles,verified,cookieyes,False,True,36.47,1,172,122,28,35,9,10,10,4,1,1,0,0,0,24,1,zoominfo.com
+gwi.com,gwi.com,control,0,ok,none,verified,cookieyes,False,True,41.75,1,181,173,51,39,17,13,13,5,11,3,1,0,0,44,1,6sc.co t.co twitter.com
+intigriti.com,intigriti.com,reject,0,ok,banner_button,verified,cookieyes,False,True,33.62,0,130,93,5,1,1,3,3,2,0,0,0,0,0,0,0,
+vasion.com,vasion.com,accept,1,ok,banner_button,verified,cookieyes,False,True,36.11,1,172,122,28,35,9,43,43,13,21,10,12,6,11,35,0,bing.com doubleclick.net facebook.net google.com hotjar.com licdn.com linkedin.com reddit.com redditstatic.com zoominfo.com
+tldv.io,tldv.io,accept,0,ok,banner_button,unknown,cookieyes,False,True,34.64,0,63,11,4,0,0,47,44,16,24,7,36,21,29,29,1,bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com
+adelfibanking.com,adelfibanking.com,accept,0,ok,failed,verified,cookieyes,False,True,39.16,0,194,107,32,48,13,4,4,3,2,2,0,0,0,47,0,clarity.ms stackadapt.com
+impartner.com,impartner.com,control,1,ok,none,verified,cookieyes,False,True,33.05,1,89,26,10,4,2,6,1,1,1,1,0,0,0,5,0,googlesyndication.com
+insuranceinsiderus.com,insuranceinsiderus.com,accept,1,ok,banner_button,verified,cookieyes,False,True,35.95,5,66,57,24,5,4,15,13,8,5,4,12,5,10,20,0,doubleclick.net google.com licdn.com linkedin.com
+languageline.com,languageline.com,reject,1,ok,generic_text,unknown,cookieyes,False,True,38.41,1,163,114,25,23,9,5,5,3,3,2,0,0,0,31,0,hotjar.io linkedin.com
+whatagraph.com,whatagraph.com,control,0,ok,none,verified,cookieyes,False,True,33.48,0,197,23,10,3,2,0,0,0,0,0,0,0,0,6,0,
+berkshiregrey.com,berkshiregrey.com,reject,1,ok,banner_button,verified,cookieyes,False,True,36.05,0,135,58,12,1,1,2,2,1,0,0,0,0,0,4,0,
+gwi.com,gwi.com,control,1,ok,none,verified,cookieyes,False,True,41.59,1,186,178,51,43,17,9,9,2,8,1,0,0,0,44,0,6sc.co
+coralogix.com,coralogix.com,reject,0,ok,banner_button,verified,cookieyes,False,True,32.16,1,28,10,3,0,0,2,2,1,0,0,0,0,0,0,0,
+aprio.com,aprio.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,39.08,5,305,255,52,117,23,21,21,5,11,2,0,0,0,76,0,6sc.co linkedin.com
+aprio.com,aprio.com,accept,1,ok,failed,verified,cookieyes,False,True,36.31,5,298,248,51,114,23,19,19,4,11,1,0,0,0,72,0,6sc.co
+archerirm.com,archerirm.com,accept,1,ok,failed,verified,cookieyes,False,True,35.47,4,210,131,31,39,8,12,12,3,9,1,1,0,0,34,0,6sc.co
+appliedsystems.com,appliedsystems.com,accept,0,ok,banner_button,verified,cookieyes,False,True,36.91,1,147,84,32,23,7,25,25,10,15,6,14,8,14,34,1,bing.com clarity.ms doubleclick.net facebook.net google.com linkedin.com
+vasion.com,vasion.com,control,1,ok,none,verified,cookieyes,False,True,34.7,1,163,113,30,18,10,35,35,8,29,7,6,6,6,34,3,adnxs.com adsrvr.org casalemedia.com doubleclick.net mathtag.com rubiconproject.com zoominfo.com
+synd.io,synd.io,control,1,ok,none,verified,cookieyes,False,True,38.92,1,205,102,30,29,8,5,3,2,0,0,0,0,0,37,0,
+coralogix.com,coralogix.com,accept,0,ok,banner_button,verified,cookieyes,False,True,29.53,8,28,10,3,0,0,79,79,27,60,18,39,33,37,37,0,3lift.com adnxs.com adroll.com adsrvr.org bidswitch.net casalemedia.com doubleclick.net google.com licdn.com linkedin.com openx.net outbrain.com pubmatic.com rlcdn.com rubiconproject.com smartadserver.com taboola.com tapad.com
+hcltech.com,dws.hcltech.com,control,0,ok,none,verified,cookieyes,False,True,29.23,0,29,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+wunderkind.co,wunderkind.co,control,1,ok,none,verified,cookieyes,False,True,30.86,2,202,65,18,3,3,1,1,1,0,0,0,0,0,9,0,
+firemon.com,firemon.com,accept,1,ok,failed,verified,cookieyes,False,True,31.97,0,147,80,18,45,9,14,14,3,12,2,0,0,0,28,0,6sc.co clarity.ms
+impartner.com,impartner.com,reject,0,ok,banner_button,verified,cookieyes,False,True,31.38,3,87,26,10,4,2,99,29,10,6,2,0,0,0,5,2,facebook.net googlesyndication.com
+pindrop.com,pindrop.com,accept,1,ok,banner_button,verified,cookieyes,False,True,32.66,3,65,62,8,0,0,33,33,10,20,6,12,6,11,11,0,bing.com doubleclick.net facebook.net google.com reddit.com redditstatic.com
+coralogix.com,coralogix.com,accept,1,ok,banner_button,verified,cookieyes,False,True,31.74,9,28,10,3,0,0,79,79,28,60,18,39,33,37,37,0,3lift.com adnxs.com adroll.com adsrvr.org bidswitch.net casalemedia.com doubleclick.net google.com licdn.com linkedin.com openx.net outbrain.com pubmatic.com rlcdn.com rubiconproject.com smartadserver.com taboola.com tapad.com
+tldv.io,tldv.io,control,0,ok,none,verified,cookieyes,False,True,34.98,0,64,11,4,0,0,0,0,0,0,0,0,0,0,0,0,
+pcl.com,craftlink.pcl.com,control,1,ok,none,verified,cookieyes,False,True,30.45,0,54,14,5,0,0,0,0,0,0,0,0,0,0,0,0,
+jetaviation.com,jetaviation.com,control,1,ok,none,verified,cookieyes,False,True,33.75,0,115,65,13,7,3,1,1,1,1,1,0,0,0,7,0,stackadapt.com
+wunderkind.co,wunderkind.co,control,0,ok,none,verified,cookieyes,False,True,32.34,2,213,65,18,3,3,1,1,1,0,0,0,0,0,9,0,
+pindrop.com,pindrop.com,accept,0,ok,banner_button,verified,cookieyes,False,True,30.67,2,65,62,8,0,0,31,31,10,19,6,12,6,11,11,0,bing.com doubleclick.net facebook.net google.com reddit.com redditstatic.com
+linq.com,linq.com,accept,1,ok,banner_button,verified,cookieyes,False,True,32.05,3,99,56,24,18,6,38,38,16,18,9,20,6,15,28,0,bing.com doubleclick.net facebook.net google.com hotjar.com licdn.com linkedin.com reddit.com redditstatic.com
+c3.ai,c3.ai,control,0,ok,none,verified,cookieyes,False,True,34.25,3,95,27,12,3,3,0,0,0,0,0,0,0,0,2,0,
+whatagraph.com,whatagraph.com,reject,0,ok,preference_center_toggles,verified,cookieyes,False,True,35.81,0,196,22,10,3,2,3,3,2,0,0,0,0,0,6,0,
+hcltech.com,dws.hcltech.com,reject,0,ok,banner_button,verified,cookieyes,False,True,31.31,0,29,11,3,0,0,2,2,1,0,0,0,0,0,0,0,
+pcl.com,craftlink.pcl.com,reject,0,ok,banner_button,verified,cookieyes,False,True,33.22,0,54,14,5,0,0,2,2,1,0,0,0,0,0,0,0,
+jetaviation.com,jetaviation.com,accept,1,ok,banner_button,verified,cookieyes,False,True,39.61,1,116,66,13,8,3,75,75,31,30,9,49,27,36,43,0,adnxs.com adsrvr.org casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com rubiconproject.com
+flywire.com,flywire.com,accept,1,ok,failed,verified,cookieyes,False,True,37.5,0,128,89,20,41,7,8,8,1,8,1,0,0,0,21,0,6sc.co
+legitscript.com,legitscript.com,accept,0,ok,banner_button,verified,cookieyes,False,True,33.2,7,171,79,26,10,5,203,110,30,28,8,17,10,13,29,5,bing.com doubleclick.net google.com hotjar.com hotjar.io licdn.com linkedin.com zoominfo.com
+tldv.io,tldv.io,control,1,ok,none,verified,cookieyes,False,True,35.09,0,63,11,4,0,0,0,0,0,0,0,0,0,0,0,0,
+flywire.com,flywire.com,accept,0,ok,failed,verified,cookieyes,False,True,35.11,0,137,98,20,50,7,12,12,2,12,2,0,0,0,21,0,6sc.co google.com
+incidentiq.com,incidentiq.com,accept,1,ok,failed,verified,cookieyes,False,True,37.03,1,191,124,31,70,14,16,16,5,15,4,0,0,0,36,0,6sc.co clarity.ms doubleclick.net googleadservices.com
+aprio.com,aprio.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,44.16,5,295,245,52,113,23,28,28,7,14,2,0,0,0,76,1,6sc.co linkedin.com
+flywire.com,flywire.com,control,1,ok,none,verified,cookieyes,False,True,39.12,0,127,88,20,41,7,8,8,1,8,1,0,0,0,21,0,6sc.co
+ecoonline.com,ecoonline.com,accept,0,ok,banner_button,verified,cookieyes,False,True,43.42,8,155,147,33,16,8,237,229,38,63,11,21,4,14,40,6,6sc.co bing.com doubleclick.net facebook.net google.com hotjar.com hotjar.io licdn.com linkedin.com reddit.com redditstatic.com
+incidentiq.com,incidentiq.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,39.19,1,178,111,31,57,14,17,17,6,16,5,0,0,0,36,0,6sc.co clarity.ms doubleclick.net googleadservices.com linkedin.com
+adelfibanking.com,adelfibanking.com,control,1,ok,none,verified,cookieyes,False,True,42.78,0,196,109,32,49,13,3,3,2,1,1,0,0,0,47,0,stackadapt.com
+jetaviation.com,jetaviation.com,accept,0,ok,banner_button,verified,cookieyes,False,True,38.0,1,116,66,13,8,3,80,80,33,35,11,54,32,41,48,0,adnxs.com adsrvr.org bidswitch.net casalemedia.com doubleclick.net facebook.net google.com licdn.com linkedin.com pubmatic.com rubiconproject.com
+comeup.com,comeup.com,control,1,ok,none,verified,cookieyes,False,True,31.91,0,73,20,9,2,1,0,0,0,0,0,0,0,0,2,0,
+incidentiq.com,incidentiq.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,34.08,1,177,110,31,56,14,17,17,6,16,5,0,0,0,36,0,6sc.co clarity.ms doubleclick.net googleadservices.com linkedin.com
+jetaviation.com,jetaviation.com,control,0,ok,none,verified,cookieyes,False,True,34.56,0,116,66,13,8,3,0,0,0,0,0,0,0,0,7,0,
+wunderkind.co,wunderkind.co,accept,1,ok,banner_button,verified,cookieyes,False,True,33.17,12,219,65,18,3,3,369,199,44,63,16,55,32,43,52,0,6sc.co ads-twitter.com bing.com clarity.ms doubleclick.net facebook.net google-analytics.com google.com googlesyndication.com licdn.com linkedin.com reddit.com redditstatic.com t.co twitter.com zoominfo.com
+linq.com,linq.com,reject,0,ok,banner_button,verified,cookieyes,False,True,33.66,2,99,56,24,18,6,3,3,2,0,0,0,0,0,13,0,
+pindrop.com,pindrop.com,reject,1,ok,banner_button,verified,cookieyes,False,True,34.09,1,65,62,8,0,0,2,2,1,0,0,0,0,0,0,0,
+ahrefs.com,ahrefs.com,control,0,ok,none,verified,cookieyes,False,True,32.44,1,167,31,15,15,9,2,2,2,2,2,0,0,0,19,1,t.co twitter.com
+synd.io,synd.io,reject,0,ok,failed,contradicted,cookieyes,False,True,38.52,1,208,99,30,29,8,5,5,2,0,0,0,0,0,37,0,
+hcltech.com,dws.hcltech.com,accept,1,ok,banner_button,verified,cookieyes,False,True,33.77,0,29,11,3,0,0,5,5,4,2,2,2,0,2,2,0,doubleclick.net google.com
+intigriti.com,intigriti.com,accept,1,ok,failed,verified,cookieyes,False,True,38.06,1,131,94,6,1,1,47,47,20,10,4,32,19,23,23,0,doubleclick.net licdn.com linkedin.com zoominfo.com
+tldv.io,tldv.io,reject,1,ok,banner_button,unknown,cookieyes,False,True,39.08,0,63,11,4,0,0,2,2,1,0,0,1,0,0,0,7,
+rmi.org,rmi.org,control,1,ok,none,verified,cookieyes,False,True,33.19,2,56,25,12,1,1,0,0,0,0,0,0,0,0,2,0,
+cin7.com,cin7.com,accept,1,ok,failed,verified,cookieyes,False,True,42.86,3,240,117,26,32,10,2,2,1,0,0,0,0,0,37,0,
+appliedsystems.com,appliedsystems.com,reject,0,ok,preference_center_toggles,verified,cookieyes,False,True,41.86,1,154,88,32,22,7,8,8,4,2,1,0,0,0,18,0,linkedin.com
+andersonpower.com,andersonpower.com,control,0,ok,none,verified,cookieyes,False,True,31.48,0,77,25,5,0,0,0,0,0,0,0,0,0,0,0,0,
+aprio.com,aprio.com,control,1,ok,none,verified,cookieyes,False,True,34.59,5,290,240,52,105,23,16,16,4,8,1,0,0,0,76,0,6sc.co
+flywire.com,flywire.com,reject,1,ok,failed,contradicted,cookieyes,False,True,31.81,0,123,84,20,37,7,8,8,1,8,1,0,0,0,21,0,6sc.co
+languageline.com,languageline.com,control,1,ok,none,verified,cookieyes,False,True,36.5,0,162,115,25,23,9,1,1,1,0,0,0,0,0,31,0,
+rmi.org,rmi.org,control,0,ok,none,verified,cookieyes,False,True,34.09,2,57,26,12,1,1,0,0,0,0,0,0,0,0,2,0,
+firemon.com,firemon.com,control,1,ok,none,verified,cookieyes,False,True,36.05,0,151,84,18,48,9,13,13,3,11,2,0,0,0,28,0,6sc.co clarity.ms
+idealindustries.com,idealindustries.com,control,1,ok,none,verified,cookieyes,False,True,32.56,0,54,21,5,0,0,0,0,0,0,0,0,0,0,0,0,
+flywire.com,flywire.com,reject,0,ok,failed,contradicted,cookieyes,False,True,36.73,0,142,103,20,55,7,8,8,1,8,1,0,0,0,21,0,6sc.co
+avidxchange.com,avidxchange.com,control,1,ok,none,verified,cookieyes,False,True,32.95,0,78,75,5,0,0,0,0,0,0,0,0,0,0,2,0,
+tldv.io,tldv.io,reject,0,ok,banner_button,unknown,cookieyes,False,True,38.94,0,63,11,4,0,0,2,2,1,0,0,1,0,0,0,7,
+panopto.com,panopto.com,accept,1,ok,failed,verified,cookieyes,False,True,35.62,4,187,117,41,54,16,9,9,1,9,1,0,0,0,54,0,6sc.co
+gocanvas.com,gocanvas.com,accept,1,ok,failed,verified,cookieyes,False,True,32.33,0,92,84,19,26,8,1,1,1,1,1,0,0,0,30,0,clarity.ms
+avidxchange.com,avidxchange.com,accept,1,ok,banner_button,verified,cookieyes,False,True,32.59,6,78,75,5,0,0,117,112,7,1,1,2,1,1,3,0,clarity.ms
+wunderkind.co,wunderkind.co,reject,1,ok,banner_button,verified,cookieyes,False,True,34.88,5,218,65,18,3,3,240,68,18,3,3,0,0,0,9,0,6sc.co google-analytics.com googlesyndication.com
+wunderkind.co,wunderkind.co,reject,0,ok,banner_button,verified,cookieyes,False,True,34.17,5,216,65,18,3,3,245,68,18,3,3,0,0,0,9,0,6sc.co google-analytics.com googlesyndication.com
+incidentiq.com,incidentiq.com,control,1,ok,none,verified,cookieyes,False,True,35.55,1,194,127,31,74,14,12,12,3,12,3,0,0,0,36,0,6sc.co clarity.ms googleadservices.com
+andersonpower.com,andersonpower.com,accept,0,ok,banner_button,verified,cookieyes,False,True,31.66,0,77,25,5,0,0,93,91,18,54,11,40,24,33,33,0,6sc.co bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com reddit.com redditstatic.com stackadapt.com
+impartner.com,impartner.com,reject,1,ok,banner_button,verified,cookieyes,False,True,32.92,3,90,26,10,4,2,98,29,10,6,2,0,0,0,5,2,facebook.net googlesyndication.com
+firemon.com,firemon.com,accept,0,ok,failed,verified,cookieyes,False,True,32.22,0,149,82,18,47,9,13,13,3,11,2,0,0,0,28,0,6sc.co clarity.ms
+synd.io,synd.io,accept,0,ok,failed,verified,cookieyes,False,True,35.12,1,214,105,30,32,8,5,5,3,3,1,0,0,0,37,0,clarity.ms
+gocanvas.com,gocanvas.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,32.48,2,90,82,19,25,8,15,11,5,3,2,0,0,0,30,0,clarity.ms linkedin.com
+rmi.org,rmi.org,accept,0,ok,banner_button,verified,cookieyes,False,True,31.83,2,57,26,12,1,1,36,36,13,23,10,29,18,22,24,0,ads-twitter.com bing.com doubleclick.net facebook.net google.com licdn.com linkedin.com stackadapt.com t.co twitter.com
+insuranceinsiderus.com,insuranceinsiderus.com,accept,0,ok,banner_button,verified,cookieyes,False,True,34.48,5,66,57,24,5,4,15,13,8,5,4,12,5,10,20,0,doubleclick.net google.com licdn.com linkedin.com
+c3.ai,c3.ai,accept,0,ok,failed,verified,cookieyes,False,True,33.27,3,96,27,12,3,3,0,0,0,0,0,0,0,0,2,0,
+aprio.com,aprio.com,control,0,ok,none,verified,cookieyes,False,True,38.42,5,300,250,52,114,23,17,17,4,8,1,0,0,0,77,0,6sc.co
+comeup.com,comeup.com,control,0,ok,none,verified,cookieyes,False,True,33.41,0,73,20,9,2,1,0,0,0,0,0,0,0,0,2,0,
+languageline.com,languageline.com,accept,1,ok,failed,unknown,cookieyes,False,True,34.89,1,163,114,25,23,9,1,1,1,0,0,0,0,0,31,0,
+jetaviation.com,jetaviation.com,reject,1,ok,banner_button,verified,cookieyes,False,True,32.66,0,106,56,10,3,2,3,3,2,1,1,0,0,0,1,0,googlesyndication.com
+idealindustries.com,idealindustries.com,accept,0,ok,banner_button,verified,cookieyes,False,True,30.5,0,54,21,5,0,0,31,31,11,16,5,17,9,17,17,0,bing.com clarity.ms doubleclick.net facebook.net google-analytics.com
+coralogix.com,coralogix.com,reject,1,ok,banner_button,verified,cookieyes,False,True,30.8,1,28,10,3,0,0,2,2,1,0,0,0,0,0,0,0,
+andersonpower.com,andersonpower.com,accept,1,ok,banner_button,verified,cookieyes,False,True,32.17,0,77,25,5,0,0,92,90,18,53,11,40,24,33,33,0,6sc.co bing.com clarity.ms doubleclick.net facebook.net google.com licdn.com linkedin.com reddit.com redditstatic.com stackadapt.com
+pindrop.com,pindrop.com,reject,0,ok,banner_button,verified,cookieyes,False,True,33.89,1,65,62,8,0,0,2,2,1,0,0,0,0,0,0,0,
+appliedsystems.com,appliedsystems.com,accept,1,ok,banner_button,verified,cookieyes,False,True,37.42,1,150,84,32,23,7,25,25,10,15,6,14,8,14,34,1,bing.com clarity.ms doubleclick.net facebook.net google.com linkedin.com
+insuranceinsiderus.com,insuranceinsiderus.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,39.69,6,67,58,24,5,4,5,3,2,0,0,0,0,0,10,0,
+archerirm.com,archerirm.com,reject,0,ok,failed,contradicted,cookieyes,False,True,34.38,3,211,132,31,38,8,12,12,3,9,1,1,0,0,34,0,6sc.co
+linq.com,linq.com,control,1,ok,none,verified,cookieyes,False,True,31.53,3,99,56,24,19,6,0,0,0,0,0,0,0,0,15,0,
+domaintools.com,domaintools.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,35.41,1,106,97,23,19,9,3,3,3,3,3,0,0,0,19,0,clarity.ms linkedin.com zoominfo.com
+roadmap.sh,roadmap.sh,accept,0,ok,banner_button,verified,cookieyes,False,True,33.52,0,197,25,12,10,5,13,11,5,4,1,8,2,6,19,0,clarity.ms
+hcltech.com,dws.hcltech.com,reject,1,ok,banner_button,verified,cookieyes,False,True,30.22,0,29,11,3,0,0,2,2,1,0,0,0,0,0,0,0,
+intigriti.com,intigriti.com,control,0,ok,none,verified,cookieyes,False,True,31.44,0,130,93,5,1,1,1,1,1,0,0,0,0,0,0,0,
+impartner.com,impartner.com,control,0,ok,none,verified,cookieyes,False,True,31.75,1,90,26,10,4,2,4,0,0,0,0,0,0,0,5,0,
+pcl.com,craftlink.pcl.com,control,0,ok,none,verified,cookieyes,False,True,30.56,0,54,14,5,0,0,0,0,0,0,0,0,0,0,0,0,
+jetaviation.com,jetaviation.com,reject,0,ok,banner_button,verified,cookieyes,False,True,34.69,0,106,56,10,3,2,3,3,2,1,1,0,0,0,1,0,googlesyndication.com
+timetreeapp.com,timetreeapp.com,control,1,ok,none,verified,cookieyes,False,True,32.11,0,83,29,11,6,2,0,0,0,0,0,0,0,0,10,0,
+hcltech.com,dws.hcltech.com,control,1,ok,none,verified,cookieyes,False,True,30.67,0,29,11,3,0,0,0,0,0,0,0,0,0,0,0,0,
+cin7.com,cin7.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,36.16,3,236,113,25,31,9,6,6,4,2,2,0,0,0,37,0,clarity.ms linkedin.com
+synd.io,synd.io,control,0,ok,none,verified,cookieyes,False,True,35.66,1,211,102,30,29,8,6,6,3,4,1,0,0,0,37,0,clarity.ms
+avidxchange.com,avidxchange.com,control,0,ok,none,verified,cookieyes,False,True,31.39,0,78,75,5,0,0,0,0,0,0,0,0,0,0,2,0,
+phorest.com,phorest.com,control,1,ok,none,verified,cookieyes,False,True,37.34,0,165,154,32,57,12,7,7,1,7,1,0,0,0,43,0,6sc.co
+insuranceinsiderus.com,insuranceinsiderus.com,reject,0,ok,preference_center_toggles,verified,cookieyes,False,True,34.69,5,64,57,24,5,4,7,3,2,0,0,1,0,0,10,0,
+comeup.com,comeup.com,accept,0,ok,banner_button,unknown,cookieyes,False,True,30.44,0,73,20,9,2,1,2,2,1,0,0,1,0,0,2,1,
+impartner.com,impartner.com,accept,0,ok,banner_button,verified,cookieyes,False,True,31.97,12,89,26,10,4,2,205,130,33,59,14,51,34,44,49,2,adnxs.com adsrvr.org bing.com clarity.ms doubleclick.net facebook.net google.com googleadservices.com googlesyndication.com licdn.com linkedin.com openx.net rubiconproject.com zoominfo.com
+c3.ai,c3.ai,reject,0,ok,generic_text,contradicted,cookieyes,False,True,30.64,3,96,27,12,3,3,0,0,0,0,0,0,0,0,2,0,
+comeup.com,comeup.com,reject,0,ok,banner_button,unknown,cookieyes,False,True,31.98,0,73,20,9,2,1,2,2,1,0,0,1,0,0,1,6,
+roadmap.sh,roadmap.sh,reject,1,ok,banner_button,verified,cookieyes,False,True,33.16,0,197,25,12,10,5,2,2,1,0,0,0,0,0,11,0,
+appliedsystems.com,appliedsystems.com,control,0,ok,none,verified,cookieyes,False,True,33.11,1,150,84,32,23,7,1,1,1,0,0,0,0,0,20,0,
+c3.ai,c3.ai,control,1,ok,none,verified,cookieyes,False,True,32.0,3,96,28,12,3,3,0,0,0,0,0,0,0,0,2,0,
+phorest.com,phorest.com,reject,1,ok,failed,contradicted,cookieyes,False,True,40.34,0,166,155,32,57,12,7,7,1,7,1,0,0,0,43,0,6sc.co
+roadmap.sh,roadmap.sh,control,0,ok,none,verified,cookieyes,False,True,33.41,0,197,25,12,10,5,0,0,0,0,0,0,0,0,13,0,
+idealindustries.com,idealindustries.com,control,0,ok,none,verified,cookieyes,False,True,30.3,0,54,21,5,0,0,0,0,0,0,0,0,0,0,0,0,
+impartner.com,impartner.com,accept,1,ok,banner_button,verified,cookieyes,False,True,34.75,14,90,26,10,4,2,198,123,33,53,13,51,34,44,49,2,adnxs.com adsrvr.org bing.com clarity.ms doubleclick.net facebook.net googleadservices.com googlesyndication.com licdn.com linkedin.com openx.net rubiconproject.com zoominfo.com
+coralogix.com,coralogix.com,control,1,ok,none,verified,cookieyes,False,True,31.95,1,28,10,3,0,0,0,0,0,0,0,0,0,0,0,0,
+domaintools.com,domaintools.com,control,0,ok,none,verified,cookieyes,False,True,34.97,2,105,96,23,17,9,2,2,2,2,2,0,0,0,19,0,clarity.ms zoominfo.com
+rmi.org,rmi.org,accept,1,ok,banner_button,verified,cookieyes,False,True,31.16,2,58,27,12,1,1,36,36,13,23,10,29,18,22,24,0,ads-twitter.com bing.com doubleclick.net facebook.net google.com licdn.com linkedin.com stackadapt.com t.co twitter.com
+incidentiq.com,incidentiq.com,accept,0,ok,failed,verified,cookieyes,False,True,34.17,1,193,126,31,72,14,14,14,5,13,4,0,0,0,36,0,6sc.co clarity.ms doubleclick.net googleadservices.com
+panopto.com,panopto.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,34.7,4,184,116,40,53,15,14,14,5,13,4,0,0,0,54,0,6sc.co bing.com clarity.ms linkedin.com
+legitscript.com,legitscript.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,36.47,9,172,79,26,10,5,176,84,24,14,4,0,0,0,12,3,bing.com hotjar.com hotjar.io zoominfo.com
+languageline.com,languageline.com,accept,0,ok,failed,unknown,cookieyes,False,True,38.64,3,166,115,25,23,9,1,1,1,0,0,0,0,0,31,0,
+languageline.com,languageline.com,control,0,ok,none,verified,cookieyes,False,True,35.94,0,161,114,24,22,8,0,0,0,0,0,0,0,0,31,0,
+intigriti.com,intigriti.com,accept,0,ok,banner_button,verified,cookieyes,False,True,38.39,1,131,94,6,1,1,47,47,20,10,4,32,19,23,23,0,doubleclick.net licdn.com linkedin.com zoominfo.com
+archerirm.com,archerirm.com,control,0,ok,none,verified,cookieyes,False,True,36.03,2,210,131,31,38,8,12,12,3,9,1,1,0,0,34,0,6sc.co
+teachingstrategies.com,teachingstrategies.com,control,0,ok,none,verified,cookieyes,False,True,42.42,1,142,88,33,30,14,18,18,8,9,4,13,7,9,43,2,bing.com clarity.ms t.co twitter.com
+legitscript.com,legitscript.com,accept,1,ok,banner_button,verified,cookieyes,False,True,42.39,9,172,79,26,10,5,202,110,30,28,8,19,10,14,29,3,bing.com doubleclick.net google.com hotjar.com hotjar.io licdn.com linkedin.com zoominfo.com
+idealindustries.com,idealindustries.com,reject,1,ok,banner_button,verified,cookieyes,False,True,32.58,0,54,21,5,0,0,2,2,1,0,0,0,0,0,0,0,
+ecoonline.com,ecoonline.com,control,0,ok,none,verified,cookieyes,False,False,52.05,1,142,134,31,13,6,1,1,1,0,0,0,0,0,30,1,
+idealindustries.com,idealindustries.com,reject,0,ok,preference_center,verified,cookieyes,False,True,49.81,0,54,21,5,0,0,3,3,1,0,0,0,0,0,0,0,
+cin7.com,cin7.com,control,0,ok,none,verified,cookieyes,False,True,48.59,3,238,115,25,31,9,1,1,1,0,0,0,0,0,37,0,
+linq.com,linq.com,accept,0,ok,banner_button,verified,cookieyes,False,True,42.72,2,99,56,24,19,6,38,38,16,18,9,18,6,13,28,2,bing.com doubleclick.net facebook.net google.com hotjar.com licdn.com linkedin.com reddit.com redditstatic.com
+archerirm.com,archerirm.com,control,1,ok,none,verified,cookieyes,False,True,43.42,1,207,128,33,42,10,11,11,4,8,2,1,0,0,34,0,6sc.co clarity.ms
+comeup.com,comeup.com,accept,1,ok,banner_button,unknown,cookieyes,False,True,35.08,0,73,20,9,2,1,2,2,1,0,0,1,0,0,2,1,
+ecoonline.com,ecoonline.com,control,1,ok,none,verified,cookieyes,False,False,41.94,1,139,131,31,13,6,1,1,1,0,0,0,0,0,30,1,
+gwi.com,gwi.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,45.7,1,188,180,51,44,17,15,15,7,12,4,0,0,0,44,1,6sc.co linkedin.com t.co twitter.com
+whatagraph.com,whatagraph.com,control,1,ok,none,verified,cookieyes,False,True,32.81,0,197,23,10,3,2,0,0,0,0,0,0,0,0,6,0,
+timetreeapp.com,timetreeapp.com,control,0,ok,none,verified,cookieyes,False,True,33.56,0,83,29,11,6,2,0,0,0,0,0,0,0,0,10,0,
+pindrop.com,pindrop.com,control,0,ok,none,verified,cookieyes,False,True,31.89,1,65,62,8,0,0,0,0,0,0,0,0,0,0,0,0,
+insuranceinsiderus.com,insuranceinsiderus.com,control,1,ok,none,verified,cookieyes,False,True,33.73,5,66,57,24,5,4,2,0,0,0,0,0,0,0,10,0,
+gocanvas.com,gocanvas.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,33.22,2,90,82,19,25,8,14,10,5,2,2,0,0,0,30,0,clarity.ms linkedin.com
+languageline.com,languageline.com,reject,0,ok,generic_text,unknown,cookieyes,False,True,35.34,1,163,114,25,23,9,5,5,3,3,2,0,0,0,31,0,hotjar.io linkedin.com
+vasion.com,vasion.com,accept,0,ok,banner_button,verified,cookieyes,False,True,33.39,1,172,122,27,30,8,43,43,13,21,10,12,6,11,32,0,bing.com doubleclick.net facebook.net google.com hotjar.com licdn.com linkedin.com reddit.com redditstatic.com zoominfo.com
+roadmap.sh,roadmap.sh,control,1,ok,none,verified,cookieyes,False,True,32.42,0,197,25,12,10,5,0,0,0,0,0,0,0,0,13,0,
+avidxchange.com,avidxchange.com,reject,0,ok,banner_button,verified,cookieyes,False,True,32.47,4,78,75,5,0,0,113,110,6,0,0,1,0,0,2,0,
+sirva.com,mortgage.sirva.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,31.12,0,68,30,10,5,3,16,16,6,15,5,21,15,18,25,0,bing.com clarity.ms facebook.com facebook.net stackadapt.com
+adelfibanking.com,adelfibanking.com,reject,0,ok,generic_text,contradicted,cookieyes,False,True,37.69,0,194,107,32,47,13,7,7,6,3,3,0,0,0,47,0,clarity.ms linkedin.com stackadapt.com
+wunderkind.co,wunderkind.co,accept,0,ok,banner_button,verified,cookieyes,False,True,32.48,14,217,65,18,3,3,358,184,43,62,15,55,32,43,52,0,6sc.co ads-twitter.com bing.com clarity.ms doubleclick.net facebook.net google-analytics.com google.com licdn.com linkedin.com reddit.com redditstatic.com t.co twitter.com zoominfo.com
+firemon.com,firemon.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,34.72,0,149,82,18,47,9,17,17,4,14,3,0,0,0,28,0,6sc.co clarity.ms linkedin.com
+timetreeapp.com,timetreeapp.com,accept,0,ok,failed,verified,cookieyes,False,True,31.67,0,83,29,11,6,2,0,0,0,0,0,0,0,0,10,0,
+teachingstrategies.com,teachingstrategies.com,accept,1,ok,failed,unknown,cookieyes,False,True,35.47,1,135,81,33,29,14,25,25,10,10,5,16,7,12,43,2,bing.com clarity.ms hotjar.io t.co twitter.com
+appliedsystems.com,appliedsystems.com,reject,1,ok,preference_center_toggles,verified,cookieyes,False,True,39.92,1,148,82,32,21,7,8,8,4,2,1,0,0,0,18,0,linkedin.com
+pindrop.com,pindrop.com,control,1,ok,none,verified,cookieyes,False,True,35.08,1,65,62,8,0,0,0,0,0,0,0,0,0,0,0,0,
+berkshiregrey.com,berkshiregrey.com,accept,1,ok,banner_button,verified,cookieyes,False,True,35.8,0,135,58,12,1,1,47,47,18,27,8,35,22,32,36,0,bing.com clarity.ms contentsquare.net doubleclick.net google.com licdn.com linkedin.com zoominfo.com
+adelfibanking.com,adelfibanking.com,control,0,ok,none,verified,cookieyes,False,True,43.97,0,198,111,32,49,13,3,3,2,1,1,0,0,0,47,0,stackadapt.com
+ecoonline.com,ecoonline.com,accept,1,ok,banner_button,verified,cookieyes,False,True,42.64,10,158,150,34,19,8,238,230,38,63,11,22,4,16,40,4,6sc.co bing.com doubleclick.net facebook.net google.com hotjar.com hotjar.io licdn.com linkedin.com reddit.com redditstatic.com
+domaintools.com,domaintools.com,accept,0,ok,failed,verified,cookieyes,False,True,37.74,1,108,99,23,19,9,2,2,2,2,2,0,0,0,19,0,clarity.ms zoominfo.com
+sirva.com,mortgage.sirva.com,reject,1,ok,generic_text,contradicted,cookieyes,False,True,33.28,0,67,29,10,5,3,14,14,4,14,4,20,14,17,24,0,bing.com clarity.ms facebook.net stackadapt.com
+andersonpower.com,andersonpower.com,control,1,ok,none,verified,cookieyes,False,True,30.59,0,77,25,5,0,0,0,0,0,0,0,0,0,0,0,0,
+gwi.com,gwi.com,reject,0,ok,failed,contradicted,cookieyes,False,True,43.17,1,187,179,51,44,17,16,16,7,13,4,0,0,0,44,1,6sc.co linkedin.com t.co twitter.com
+teachingstrategies.com,teachingstrategies.com,reject,1,ok,generic_text,unknown,cookieyes,False,True,35.95,1,157,103,33,36,14,8,8,6,8,6,0,0,0,43,4,bing.com clarity.ms google.com linkedin.com t.co twitter.com
+rmi.org,rmi.org,reject,0,ok,banner_button,verified,cookieyes,False,True,32.08,2,56,25,12,1,1,3,3,2,0,0,0,0,0,2,0,
+archerirm.com,archerirm.com,accept,0,ok,failed,verified,cookieyes,False,True,37.27,1,206,127,33,40,10,11,11,3,8,1,1,0,0,34,0,6sc.co
+berkshiregrey.com,berkshiregrey.com,control,0,ok,none,verified,cookieyes,False,True,36.56,0,135,58,12,1,1,0,0,0,0,0,0,0,0,4,0,
+intigriti.com,intigriti.com,control,1,ok,none,verified,cookieyes,False,True,35.62,0,130,93,5,1,1,1,1,1,0,0,0,0,0,0,0,

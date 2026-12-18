@@ -1,0 +1,37 @@
+site,name,arm,rep,status,action_method,consent_verified,cmp,onetrust_banner_visible,duration_s,failed_requests,pre_requests,pre_3p_requests,pre_3p_domains,pre_tracker_requests,pre_tracker_domains,post_requests,post_3p_requests,post_3p_domains,post_tracker_requests,post_tracker_domains,post_cookies_added,post_3p_cookies_added,post_tracker_cookies_added,post_tracker_cookies_present,cookie_expiry_refreshes,post_tracker_domains_list
+compliant.test,Compliant (mock),control,2,ok,none,verified,onetrust,True,30.98,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+compliant.test,Compliant (mock),control,1,ok,none,verified,onetrust,True,31.34,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+compliant.test,Compliant (mock),control,0,ok,none,verified,onetrust,True,31.51,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+leaky.test,Leaky (mock),reject,0,ok,banner_button,verified,onetrust,True,31.65,0,6,3,2,0,0,20,20,1,20,1,1,1,1,1,0,doubleclick.net
+leaky.test,Leaky (mock),control,2,ok,none,verified,onetrust,True,31.92,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+prefcenter.test,Preference-centre-only (mock),accept,0,ok,banner_button,verified,onetrust,True,31.95,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+prefcenter.test,Preference-centre-only (mock),reject,1,ok,preference_center,verified,onetrust,True,32.54,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+prefcenter.test,Preference-centre-only (mock),reject,2,ok,preference_center,verified,onetrust,True,32.72,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+optout.test,Opt-out US-style (mock),control,2,ok,none,verified,onetrust,False,39.84,0,31,28,6,25,4,29,29,2,29,2,0,0,0,3,1,adsrvr.org doubleclick.net
+optout.test,Opt-out US-style (mock),control,0,ok,none,verified,onetrust,False,40.01,0,34,31,6,28,4,26,26,2,26,2,0,0,0,3,1,adsrvr.org doubleclick.net
+optout.test,Opt-out US-style (mock),accept,2,ok,preference_center,verified,onetrust,False,40.71,0,31,28,6,25,4,29,29,2,29,2,0,0,0,3,1,adsrvr.org doubleclick.net
+optout.test,Opt-out US-style (mock),accept,0,ok,preference_center,verified,onetrust,False,40.82,0,34,31,6,28,4,27,27,2,27,2,0,0,0,3,1,adsrvr.org doubleclick.net
+leaky.test,Leaky (mock),reject,1,ok,banner_button,verified,onetrust,True,30.24,0,6,3,2,0,0,20,20,1,20,1,1,1,1,1,0,doubleclick.net
+leaky.test,Leaky (mock),control,1,ok,none,verified,onetrust,True,30.66,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+leaky.test,Leaky (mock),accept,1,ok,banner_button,verified,onetrust,True,30.73,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+prefcenter.test,Preference-centre-only (mock),control,0,ok,none,verified,onetrust,True,30.06,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+compliant.test,Compliant (mock),accept,0,ok,banner_button,verified,onetrust,True,30.65,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+leaky.test,Leaky (mock),reject,2,ok,banner_button,verified,onetrust,True,30.29,0,6,3,2,0,0,20,20,1,20,1,1,1,1,1,0,doubleclick.net
+prefcenter.test,Preference-centre-only (mock),reject,0,ok,preference_center,verified,onetrust,True,31.36,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+leaky.test,Leaky (mock),accept,0,ok,banner_button,verified,onetrust,True,29.86,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+prefcenter.test,Preference-centre-only (mock),control,2,ok,none,verified,onetrust,True,29.89,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+optout.test,Opt-out US-style (mock),reject,0,ok,preference_center,verified,onetrust,False,39.15,0,34,31,6,28,4,0,0,0,0,0,0,0,0,3,0,
+compliant.test,Compliant (mock),reject,0,ok,banner_button,verified,onetrust,True,29.73,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+prefcenter.test,Preference-centre-only (mock),accept,1,ok,banner_button,verified,onetrust,True,29.79,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+compliant.test,Compliant (mock),accept,1,ok,banner_button,verified,onetrust,True,29.76,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+leaky.test,Leaky (mock),accept,2,ok,banner_button,verified,onetrust,True,30.11,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+compliant.test,Compliant (mock),reject,1,ok,banner_button,verified,onetrust,True,29.99,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+compliant.test,Compliant (mock),reject,2,ok,banner_button,verified,onetrust,True,29.75,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+compliant.test,Compliant (mock),accept,2,ok,banner_button,verified,onetrust,True,29.57,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+prefcenter.test,Preference-centre-only (mock),accept,2,ok,banner_button,verified,onetrust,True,29.76,0,6,3,2,0,0,30,30,4,30,4,3,1,3,3,0,adsrvr.org doubleclick.net facebook.net google-analytics.com
+leaky.test,Leaky (mock),control,0,ok,none,verified,onetrust,True,29.61,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+prefcenter.test,Preference-centre-only (mock),control,1,ok,none,verified,onetrust,True,29.73,0,6,3,2,0,0,0,0,0,0,0,0,0,0,0,0,
+optout.test,Opt-out US-style (mock),reject,1,ok,preference_center,verified,onetrust,False,39.05,0,34,31,6,28,4,0,0,0,0,0,0,0,0,3,0,
+optout.test,Opt-out US-style (mock),reject,2,ok,preference_center,verified,onetrust,False,39.33,0,34,31,6,28,4,0,0,0,0,0,0,0,0,3,0,
+optout.test,Opt-out US-style (mock),control,1,ok,none,verified,onetrust,False,38.37,0,31,28,6,25,4,29,29,2,29,2,0,0,0,3,1,adsrvr.org doubleclick.net
+optout.test,Opt-out US-style (mock),accept,1,ok,preference_center,verified,onetrust,False,39.15,0,34,31,6,28,4,26,26,2,26,2,0,0,0,3,1,adsrvr.org doubleclick.net

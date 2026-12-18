@@ -1,0 +1,67 @@
+{
+  "sites_total": 4,
+  "sites_cmp_detected": 4,
+  "sites_banner_seen": 3,
+  "sites_reject_verified": 4,
+  "sites_accept_verified": 4,
+  "sites_usable": 4,
+  "action_methods_reject": [
+    [
+      "banner_button",
+      2
+    ],
+    [
+      "preference_center",
+      2
+    ]
+  ],
+  "classes": [
+    [
+      "opt_in (control\u2248reject<accept)",
+      2
+    ],
+    [
+      "reject_reduces_but_trackers_remain",
+      1
+    ],
+    [
+      "opt_out (control\u2248accept, reject stops)",
+      1
+    ]
+  ],
+  "runs_total": 36,
+  "runs_ok": 36,
+  "median_run_seconds": 30.855,
+  "median_reject_post_3p_requests": 0.0,
+  "median_reject_post_3p_domains": 0.0,
+  "median_reject_post_tracker_requests": 0.0,
+  "median_reject_post_tracker_domains": 0.0,
+  "median_reject_post_tracker_cookies_added": 0.0,
+  "median_reject_post_tracker_cookies_present": 0.5,
+  "median_reject_pre_3p_requests": 3.0,
+  "median_accept_post_3p_requests": 30.0,
+  "median_accept_post_3p_domains": 4.0,
+  "median_accept_post_tracker_requests": 30.0,
+  "median_accept_post_tracker_domains": 4.0,
+  "median_accept_post_tracker_cookies_added": 3.0,
+  "median_accept_post_tracker_cookies_present": 3.0,
+  "median_accept_pre_3p_requests": 3.0,
+  "median_control_post_3p_requests": 0.0,
+  "median_control_post_3p_domains": 0.0,
+  "median_control_post_tracker_requests": 0.0,
+  "median_control_post_tracker_domains": 0.0,
+  "median_control_post_tracker_cookies_added": 0.0,
+  "median_control_post_tracker_cookies_present": 0.0,
+  "median_control_pre_3p_requests": 3.0,
+  "sites_with_tracker_requests_after_reject": 1,
+  "sites_with_new_tracker_domains_after_reject": 1,
+  "top_domains_new_after_reject": [
+    [
+      "doubleclick.net",
+      1
+    ]
+  ],
+  "pre_window_relative_spread_median": 0.0,
+  "repeats": 3,
+  "sites_same_class_every_repeat": "4/4"
+}

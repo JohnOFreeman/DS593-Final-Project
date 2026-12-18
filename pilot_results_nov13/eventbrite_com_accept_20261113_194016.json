@@ -1,0 +1,2790 @@
+{
+    "website": "https://eventbrite.com",
+    "date": "2026-11-13T19:40:16.536894",
+    "intended_decision": "accept",
+    "actual_action": "unavailable",
+    "action_method": "manual",
+    "banner_detected": true,
+    "consent_option_found": false,
+    "before_consent": {
+        "total_requests": 204,
+        "different_hostname_requests": 203,
+        "unique_external_hosts": 43,
+        "cookies": [
+            {
+                "name": "csrftoken",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826066366.620491,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "stableId",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826066366.620619,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "tcm",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176767.633602,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "COOKIE_ID_picox_eventbrite_web",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152767,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "guest",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152767.761174,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "session",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "guest",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152767.906419,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1802392768,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "location",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1797208768,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-scripts.com",
+                "path": "/",
+                "expires": 1794618568.305578,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ttp",
+                "domain": ".tiktok.com",
+                "path": "/",
+                "expires": 1828312768.367093,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": 1794618568.383912,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "session",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "IDE",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1829176768.988499,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga_TQVES5V6SH",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176769.238556,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176769.239135,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "rkt.eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-analytics.net",
+                "path": "/",
+                "expires": 1794618569.662909,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-banner.com",
+                "path": "/",
+                "expires": 1794618569.669739,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_uetsid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794703169,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312769,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312769.754773,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221569.754858,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1802392770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392770.003544,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "apps.rokt-api.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_hp2_props.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828694370,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__obref",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770.360931,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__spdt",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_hp2_id.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828694370,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "apps.rokt.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hsforms.com",
+                "path": "/",
+                "expires": 1794618570.429595,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "brwsr",
+                "domain": ".pxf.io",
+                "path": "/",
+                "expires": 1826152770.51706,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "irtps",
+                "domain": ".pxf.io",
+                "path": "/",
+                "expires": 1794703170.517169,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_tt_enable_cookie",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ttp",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "IR_PI",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "IR_21676",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "brwsr",
+                "domain": ".ojrq.net",
+                "path": "/",
+                "expires": 1826152770.724036,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "tst",
+                "domain": ".pinterest.com",
+                "path": "/",
+                "expires": 1794789570.857076,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_pin_unauth",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_c",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828780770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_id",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828780770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_s",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618570,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_pinterest_ct_ua",
+                "domain": ".ct.pinterest.com",
+                "path": "/",
+                "expires": 1826152770.987662,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_hp2_ses_props.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618571,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": 1794618571.825099,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "ttcsid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312780,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ttcsid_C3DHGPITO1NMNN16MDBG",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312780,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:39:26.338725",
+                "phase": "before_consent",
+                "hostname": "eventbrite.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": false
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.480736",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.652208",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.654735",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.655710",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.657715",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.659110",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.660971",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.661973",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.662973",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.664978",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.666969",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.668971",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.668971",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.668971",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.670018",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.671019",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.671019",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.672138",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.672138",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.673050",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.673050",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.674175",
+                "phase": "before_consent",
+                "hostname": "cdntranscend.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.674175",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.675150",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.676244",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.677256",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.679253",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.679862",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.681914",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.683170",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.683170",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.683170",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.684463",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.684463",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.685015",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.685015",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.685015",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.685015",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.685015",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.686272",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.686272",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.686957",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.686957",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.687688",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.687688",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.688552",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.689154",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.690011",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.690011",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.691325",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.693338",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.694396",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.695316",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.695316",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.697322",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.698330",
+                "phase": "before_consent",
+                "hostname": "eventbrite-build.s3.amazonaws.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.939521",
+                "phase": "before_consent",
+                "hostname": "cdn.evbstatic.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.939521",
+                "phase": "before_consent",
+                "hostname": "cdn.evbstatic.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.941576",
+                "phase": "before_consent",
+                "hostname": "cdn.evbstatic.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.943586",
+                "phase": "before_consent",
+                "hostname": "cdn.evbstatic.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.945598",
+                "phase": "before_consent",
+                "hostname": "d1n9ior3u0lhlo.cloudfront.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.947358",
+                "phase": "before_consent",
+                "hostname": "d1n9ior3u0lhlo.cloudfront.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.950488",
+                "phase": "before_consent",
+                "hostname": "d1n9ior3u0lhlo.cloudfront.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.952778",
+                "phase": "before_consent",
+                "hostname": "d1n9ior3u0lhlo.cloudfront.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:26.954774",
+                "phase": "before_consent",
+                "hostname": "d1n9ior3u0lhlo.cloudfront.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:27.022303",
+                "phase": "before_consent",
+                "hostname": "cdntranscend.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "cdntranscend.eventbrite.com",
+                "method": "GET",
+                "resource_type": "stylesheet",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "eventbrite-build.s3.amazonaws.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.428476",
+                "phase": "before_consent",
+                "hostname": "cdntranscend.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.433178",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.433178",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.436534",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.googletagmanager.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.444229",
+                "phase": "before_consent",
+                "hostname": "s.pinimg.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "connect.facebook.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "cdn.heapanalytics.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "js.hs-scripts.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "utt.impactcdn.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "pixel.byspotify.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "bzrcdn.openai.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.453268",
+                "phase": "before_consent",
+                "hostname": "ad.doubleclick.net",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.460133",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465352",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465861",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465861",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465861",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465861",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.465861",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.467868",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "stats.g.doubleclick.net",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.469875",
+                "phase": "before_consent",
+                "hostname": "analytics.google.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "rkt.eventbrite.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "googleads.g.doubleclick.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "js.hs-analytics.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "js.hs-banner.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "js.hubspot.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "s.pinimg.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.477490",
+                "phase": "before_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.489817",
+                "phase": "before_consent",
+                "hostname": "connect.facebook.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.493344",
+                "phase": "before_consent",
+                "hostname": "bat.bing.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.494357",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.494357",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.495375",
+                "phase": "before_consent",
+                "hostname": "sl-11a463aaedf44600a99367660fd6fa70.ecs.us-east-1.on.aws",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.496388",
+                "phase": "before_consent",
+                "hostname": "connect.facebook.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.497448",
+                "phase": "before_consent",
+                "hostname": "www.facebook.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.499657",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.500667",
+                "phase": "before_consent",
+                "hostname": "cta-service-cms2.hubspot.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.502691",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "document",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.505707",
+                "phase": "before_consent",
+                "hostname": "www.facebook.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.509079",
+                "phase": "before_consent",
+                "hostname": "apps.rokt.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.509079",
+                "phase": "before_consent",
+                "hostname": "perf-na1.hsforms.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.510092",
+                "phase": "before_consent",
+                "hostname": "pixels.spotify.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.510092",
+                "phase": "before_consent",
+                "hostname": "t.contentsquare.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.510092",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.511574",
+                "phase": "before_consent",
+                "hostname": "bzrcdn.openai.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.511574",
+                "phase": "before_consent",
+                "hostname": "bzrcdn.openai.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.511574",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.511574",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.512909",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.512909",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.513491",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.513491",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.514685",
+                "phase": "before_consent",
+                "hostname": "eventbrite.pxf.io",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.514685",
+                "phase": "before_consent",
+                "hostname": "pixels.spotify.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.515708",
+                "phase": "before_consent",
+                "hostname": "cookiesync.us2.mparticle.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.523123",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.525134",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.525134",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.525134",
+                "phase": "before_consent",
+                "hostname": "analytics-ipv6.tiktokw.us",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.525134",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.527147",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.529158",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.529158",
+                "phase": "before_consent",
+                "hostname": "www.ojrq.net",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.531166",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.531166",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.533175",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.533175",
+                "phase": "before_consent",
+                "hostname": "t.contentsquare.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.535187",
+                "phase": "before_consent",
+                "hostname": "www.google.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.535187",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.537197",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.538205",
+                "phase": "before_consent",
+                "hostname": "ct.pinterest.com",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.538205",
+                "phase": "before_consent",
+                "hostname": "ct.pinterest.com",
+                "method": "GET",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.538205",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.540211",
+                "phase": "before_consent",
+                "hostname": "ct.pinterest.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.540211",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.540211",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.540211",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.540211",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.542218",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.542218",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.542218",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.542218",
+                "phase": "before_consent",
+                "hostname": "img.evbuc.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.548244",
+                "phase": "before_consent",
+                "hostname": "c.contentsquare.net",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.548244",
+                "phase": "before_consent",
+                "hostname": "static.hj.contentsquare.net",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.548244",
+                "phase": "before_consent",
+                "hostname": "ct.pinterest.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.548244",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.550251",
+                "phase": "before_consent",
+                "hostname": "k-aus1.contentsquare.net",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.552262",
+                "phase": "before_consent",
+                "hostname": "heapanalytics.com",
+                "method": "GET",
+                "resource_type": "image",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.554011",
+                "phase": "before_consent",
+                "hostname": "www.eventbrite.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.554011",
+                "phase": "before_consent",
+                "hostname": "bzr.openai.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.558642",
+                "phase": "before_consent",
+                "hostname": "bzr.openai.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.558642",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "POST",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.558642",
+                "phase": "before_consent",
+                "hostname": "analytics.tiktok.com",
+                "method": "POST",
+                "resource_type": "ping",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.561659",
+                "phase": "before_consent",
+                "hostname": "apps.rokt.com",
+                "method": "GET",
+                "resource_type": "font",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.561659",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.561659",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:39:42.561659",
+                "phase": "before_consent",
+                "hostname": "apps.rokt-api.com",
+                "method": "GET",
+                "resource_type": "script",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "after_consent": {
+        "total_requests": 3,
+        "different_hostname_requests": 3,
+        "unique_external_hosts": 1,
+        "cookies": [
+            {
+                "name": "csrftoken",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826066366.620491,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "stableId",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826066366.620619,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "tcm",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176782.83485,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "COOKIE_ID_picox_eventbrite_web",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152767,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "guest",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152767.761174,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "session",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "guest",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152767.906419,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_gcl_au",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1802392768,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "location",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1797208768,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-scripts.com",
+                "path": "/",
+                "expires": 1794618568.305578,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ttp",
+                "domain": ".tiktok.com",
+                "path": "/",
+                "expires": 1828312768.367093,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": 1794618568.383912,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzrcdn.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "session",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "IDE",
+                "domain": ".doubleclick.net",
+                "path": "/",
+                "expires": 1829176768.988499,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_ga_TQVES5V6SH",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176769.238556,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ga",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1829176769.239135,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "rkt.eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-analytics.net",
+                "path": "/",
+                "expires": 1794618569.662909,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hs-banner.com",
+                "path": "/",
+                "expires": 1794618569.669739,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_uetsid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794703169,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_uetvid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312769,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "MUID",
+                "domain": ".bing.com",
+                "path": "/",
+                "expires": 1828312769.754773,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "MR",
+                "domain": ".bat.bing.com",
+                "path": "/",
+                "expires": 1795221569.754858,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_fbp",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1802392770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "fr",
+                "domain": ".facebook.com",
+                "path": "/",
+                "expires": 1802392770.003544,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "apps.rokt-api.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_hp2_props.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828694370,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__obref",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770.360931,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__spdt",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "_hp2_id.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828694370,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "akaalb_Instance-1",
+                "domain": "apps.rokt.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hsforms.com",
+                "path": "/",
+                "expires": 1794618570.429595,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "brwsr",
+                "domain": ".pxf.io",
+                "path": "/",
+                "expires": 1826152770.51706,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "irtps",
+                "domain": ".pxf.io",
+                "path": "/",
+                "expires": 1794703170.517169,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_tt_enable_cookie",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_ttp",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "IR_PI",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "IR_21676",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "brwsr",
+                "domain": ".ojrq.net",
+                "path": "/",
+                "expires": 1826152770.724036,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "tst",
+                "domain": ".pinterest.com",
+                "path": "/",
+                "expires": 1794789570.857076,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_pin_unauth",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1826152770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_c",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828780770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_id",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828780770,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_cs_s",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618570,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "_pinterest_ct_ua",
+                "domain": ".ct.pinterest.com",
+                "path": "/",
+                "expires": 1826152770.987662,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_hp2_ses_props.1404198904",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618571,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": 1794618571.825099,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".bzr.openai.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "ttcsid",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312780,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "ttcsid_C3DHGPITO1NMNN16MDBG",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1828312780,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "RoktRecogniser",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152782,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__hstc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1810168782,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "hubspotutk",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1810168782,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__hssrc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__hssc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618582,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hubspot.com",
+                "path": "/",
+                "expires": 1794618583.010798,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_zitok",
+                "domain": ".www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152783,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": 1794618583.462011,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            }
+        ],
+        "requests": [
+            {
+                "timestamp": "2026-11-13T19:40:16.529594",
+                "phase": "after_consent",
+                "hostname": "ws.zoominfo.com",
+                "method": "GET",
+                "resource_type": "fetch",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:16.532889",
+                "phase": "after_consent",
+                "hostname": "ws.zoominfo.com",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            },
+            {
+                "timestamp": "2026-11-13T19:40:16.533897",
+                "phase": "after_consent",
+                "hostname": "ws.zoominfo.com",
+                "method": "POST",
+                "resource_type": "xhr",
+                "is_different_hostname": true
+            }
+        ]
+    },
+    "cookie_changes": {
+        "added": [
+            {
+                "name": "__cf_bm",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": 1794618583.462011,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "hubspotutk",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1810168782,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__cf_bm",
+                "domain": ".hubspot.com",
+                "path": "/",
+                "expires": 1794618583.010798,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_cfuvid",
+                "domain": ".zoominfo.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": true,
+                "secure": true,
+                "sameSite": "None"
+            },
+            {
+                "name": "_zitok",
+                "domain": ".www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152783,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Strict"
+            },
+            {
+                "name": "__hstc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1810168782,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__hssrc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": -1,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "RoktRecogniser",
+                "domain": "www.eventbrite.com",
+                "path": "/",
+                "expires": 1826152782,
+                "httpOnly": false,
+                "secure": true,
+                "sameSite": "Lax"
+            },
+            {
+                "name": "__hssc",
+                "domain": ".eventbrite.com",
+                "path": "/",
+                "expires": 1794618582,
+                "httpOnly": false,
+                "secure": false,
+                "sameSite": "Lax"
+            }
+        ],
+        "removed": [],
+        "changed": [
+            {
+                "before": {
+                    "name": "tcm",
+                    "domain": ".eventbrite.com",
+                    "path": "/",
+                    "expires": 1829176767.633602,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Lax"
+                },
+                "after": {
+                    "name": "tcm",
+                    "domain": ".eventbrite.com",
+                    "path": "/",
+                    "expires": 1829176782.83485,
+                    "httpOnly": false,
+                    "secure": false,
+                    "sameSite": "Lax"
+                }
+            }
+        ]
+    }
+}
