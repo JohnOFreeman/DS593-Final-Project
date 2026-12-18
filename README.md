@@ -22,6 +22,8 @@ The comparison is made *between visits* over the identical post-decision window.
 
 ## Setup (once)
 
+Requires Python 3.12 (tested with 3.12.3).
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -29,12 +31,11 @@ pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
-## Run the real crawl (~15 min for the 50 OneTrust sites)
+## Run the real crawl (~15 min for the 50 OneTrust sites; ~30 min with `--repeats 2`, as used for our results)
 
 ```bash
 python audit.py --sites OneTrust_Websites.xlsx --out results/onetrust_run1
 python analyze.py results/onetrust_run1 --figures
-python make_numbers.py results/onetrust_run1      # refreshes paper/numbers.tex + figures
 ```
 
 Useful flags:
@@ -61,6 +62,8 @@ python audit.py --sites site_lists/sites_cookiebot.csv --out results/cookiebot_r
 python analyze.py results/cookiebot_run1 --figures
 ```
 
+For CookieYes, run the same three commands with `cookieyes` in place of `cookiebot`.
+
 ## Validate on the local testbed (no internet needed)
 
 `testbed/mock_server.py` serves four fake OneTrust sites with known behaviour:
@@ -70,11 +73,17 @@ python analyze.py results/cookiebot_run1 --figures
 - `prefcenter.test`: the reject button exists only in the preference centre.
 - `optout.test`: US-style. There's no banner and trackers run by default.
 
+Start the mock server in one terminal and leave it running (it serves http+https on port 8765):
+
 ```bash
-cd testbed && python mock_server.py &      # serves http+https on :8765
-cd ..
-python audit.py --testbed --sites testbed/sites.csv --out results/testbed_validation \
-                --repeats 3 --har-dir results/testbed_validation/har
+cd testbed
+python mock_server.py
+```
+
+Then, in a second terminal from the project folder:
+
+```bash
+python audit.py --testbed --sites testbed/sites.csv --out results/testbed_validation --repeats 3 --har-dir results/testbed_validation/har
 python analyze.py results/testbed_validation --figures
 python validate_har.py results/testbed_validation
 # Cookiebot / CookieYes mock sites:
@@ -93,9 +102,12 @@ python audit.py --testbed --sites testbed/sites_other_cmps.csv --out results/tes
 | `analyze.py` | per-run / per-site CSVs, behaviour classes, Wilcoxon tests, figures |
 | `validate_har.py` | cross-checks the request log against the browser's HAR export |
 | `pilot_reanalysis.py` | quantifies the problems in the November pilot data |
-| `make_numbers.py` | writes LaTeX macros + figures for the paper |
-| `paper/make_report_figures.py` | draws Figures 2-4 of the final report from `results/` |
+| `compare_cmps.py` | builds the cross-CMP comparison (`results/cmp_comparison.*`) from each run's `per_site.csv` |
+| `run_crawl.bat` | Windows one-click: sets up the environment, runs the 50-site OneTrust study, then analyzes it |
+| `rerun_us_optout.bat` | re-runs only the reject visits on the 15 US-style CookieYes sites (their first run clicked the opt-out link but did not confirm it) |
+| `my_sites.csv` | small example site list for a quick trial |
 | `legacy_main.py` | the original November script, kept for comparison |
+| `tranco_947W2.csv` | site ranking used by the original November script |
 | `pilot_results_nov13/` | the original pilot output |
 
 ## What is stored (privacy)
@@ -108,11 +120,3 @@ The tool stores hostnames, HTTP methods, resource types, relative timestamps and
 - **"Tracker" is a heuristic.** It's a curated domain and cookie-name list, so a request to a listed domain isn't proof that anyone was tracked.
 - **Region matters.** OneTrust geolocates the visitor, and a US IP often gets an opt-out experience with no banner. The results describe the region the crawl ran from.
 - **Headless automation.** It may be detected by some sites, and bot defences can change what a page loads.
-
-## Final report
-
-The final report is `Freeman_DS593_Final_Report.pdf` in this repository. To redraw its Figures 2-4 from the saved results (no crawling needed):
-
-```bash
-python paper/make_report_figures.py
-```

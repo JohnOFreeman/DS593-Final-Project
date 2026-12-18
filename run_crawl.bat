@@ -12,7 +12,6 @@ echo [4/5] Crawling 50 OneTrust sites x 3 arms x 2 repeats (about 30 minutes). S
 %PY% audit.py --sites OneTrust_Websites.xlsx --out results\onetrust_run1 --repeats 2
 echo [5/5] Analyzing...
 %PY% analyze.py results\onetrust_run1 --figures
-%PY% make_numbers.py results\onetrust_run1
 echo.
 echo DONE. Results are in results\onetrust_run1 Done.
 pause
