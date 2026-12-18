@@ -43,7 +43,7 @@ def legend(ax, **kw):
 tb = load(ROOT / "results/testbed_validation/per_site.csv")
 tb_order = ["compliant.test", "leaky.test", "prefcenter.test", "optout.test"]
 tb = sorted(tb, key=lambda r: tb_order.index(r["site"]))
-fig, ax = plt.subplots(figsize=(3.35, 1.7))
+fig, ax = plt.subplots(figsize=(3.35, 1.55))
 h = 0.25
 xmax = 36
 for i, r in enumerate(tb):
@@ -68,7 +68,7 @@ plt.close(fig)
 
 # ---------------- Figure 3: 30 OneTrust sites (one column, sqrt x-axis) ----------------
 ot = load(ROOT / "results/onetrust_run1/per_site.csv")
-fig, ax = plt.subplots(figsize=(3.35, 4.25))
+fig, ax = plt.subplots(figsize=(3.35, 3.65))
 off = {"reject": -0.22, "control": 0.0, "accept": 0.22}
 for i, r in enumerate(ot):
     vals = [r[a] for a in ORDER]
